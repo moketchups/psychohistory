@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-13T07:13:57.161502",
+  "timestamp": "2026-12-13T13:20:17.852230",
   "date": "2026-12-13",
   "meta": {
-    "total_events": 91,
+    "total_events": 111,
     "sources": {
       "tavily": 0,
       "brave": 0,
       "google_cse": 0,
-      "gnews": 61,
+      "gnews": 81,
       "rss": 30
     },
     "high_relevance_events": 15,
     "prediction_markets": {
-      "polymarket": 14,
-      "manifold": 88
+      "polymarket": 15,
+      "manifold": 89
     },
     "x_pulse_total_7d": 0,
-    "research_papers": 24,
-    "gdelt_articles": 15,
+    "research_papers": 30,
+    "gdelt_articles": 0,
     "fred_metrics": 0,
     "world_bank_indicators": 6,
     "insider_filings": 57,
@@ -87,8 +87,8 @@
       "low_5d": 75.68
     },
     "BTC": {
-      "price": 47641.45,
-      "change_5d": -5.51,
+      "price": 47928.12,
+      "change_5d": -4.94,
       "high_5d": 51023.45,
       "low_5d": 45646.02
     },
@@ -109,9 +109,9 @@
     "polymarket": [
       {
         "question": "Will Ousmane Dieng win the 2026-27 NBA Most Improved Player?",
-        "outcome_prices": "[\"0.009\", \"0.991\"]",
+        "outcome_prices": "[\"0.007\", \"0.993\"]",
         "volume": "999.76",
-        "liquidity": "1221.49935",
+        "liquidity": "1725.42881",
         "end_date": "2027-07-01T03:59:00Z",
         "slug": "nba-2026-27-most-improved-player-ousmane-dieng",
         "priorities": [],
@@ -123,9 +123,35 @@
         "question": "Will the next Russia-Ukraine senior diplomatic meeting take place in another country by December 31, 2027?",
         "outcome_prices": "[\"0.004\", \"0.996\"]",
         "volume": "999.7148030000001",
-        "liquidity": "7969.71662",
+        "liquidity": "8241.32439",
         "end_date": "2028-01-01T04:59:00Z",
         "slug": "will-the-next-russia-ukraine-senior-diplomatic-meeting-take-place-in-another-country-by-december-31-2027",
+        "priorities": [],
+        "players": [
+          "China"
+        ]
+      },
+      {
+        "question": "Will Elon Musk post 1320-1359 tweets in December 2026?",
+        "outcome_prices": "[\"0.055\", \"0.945\"]",
+        "volume": "9995.442237000001",
+        "liquidity": "7411.05097",
+        "end_date": "2027-01-01T05:00:00Z",
+        "slug": "elon-musk-of-tweets-december-2026-1320-1359",
+        "priorities": [
+          "player_movements"
+        ],
+        "players": [
+          "Musk"
+        ]
+      },
+      {
+        "question": "Will the lowest temperature in Beijing be -5\u00b0C or higher on December 14?",
+        "outcome_prices": "[\"0.0005\", \"0.9995\"]",
+        "volume": "9.994",
+        "liquidity": "3237.23436",
+        "end_date": "2026-12-14T12:00:00Z",
+        "slug": "lowest-temperature-in-beijing-on-december-14-2026-neg-5corhigher",
         "priorities": [],
         "players": [
           "China"
@@ -135,7 +161,7 @@
         "question": "Will Chronicle play for GIANTX in 2027?",
         "outcome_prices": "[\"0.0005\", \"0.9995\"]",
         "volume": "99.87",
-        "liquidity": "2057.73172",
+        "liquidity": "1189.55915",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-chronicle-play-for-giantx-in-2027-1788364450495",
         "priorities": [],
@@ -145,9 +171,9 @@
       },
       {
         "question": "Will any AI model reach 1580 Math Arena Score by December 31, 2027?",
-        "outcome_prices": "[\"0.89\", \"0.11\"]",
+        "outcome_prices": "[\"0.895\", \"0.105\"]",
         "volume": "998.57823299999996",
-        "liquidity": "727.3436",
+        "liquidity": "675.6136",
         "end_date": "2028-01-01T04:59:00Z",
         "slug": "will-any-ai-model-reach-1580-math-arena-score-by-december-31-2027",
         "priorities": [],
@@ -157,9 +183,9 @@
       },
       {
         "question": "Will Tesla (TSLA) close above $360 on December 14?",
-        "outcome_prices": "[\"0.27\", \"0.73\"]",
+        "outcome_prices": "[\"0.255\", \"0.745\"]",
         "volume": "99.846154999999996",
-        "liquidity": "344.732",
+        "liquidity": "314.179",
         "end_date": "2026-12-14T21:00:00Z",
         "slug": "tsla-close-above-360-on-december-14-2026",
         "priorities": [],
@@ -168,10 +194,22 @@
         ]
       },
       {
+        "question": "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?",
+        "outcome_prices": "[\"0.445\", \"0.555\"]",
+        "volume": "9979.816118999997",
+        "liquidity": "3071.2815",
+        "end_date": "",
+        "slug": "will-notre-dame-make-the-2027-college-football-playoff-national-championship-game-20260803190747147",
+        "priorities": [],
+        "players": [
+          "China"
+        ]
+      },
+      {
         "question": "Will Israel annex any territory by December 31?",
-        "outcome_prices": "[\"0.0265\", \"0.9735\"]",
+        "outcome_prices": "[\"0.0275\", \"0.9725\"]",
         "volume": "99790.06534400002",
-        "liquidity": "9991.35604",
+        "liquidity": "10035.5966",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-israel-annex-any-territory-by-december-31-348",
         "priorities": [],
@@ -180,24 +218,10 @@
         ]
       },
       {
-        "question": "Will Elon Musk post 280-299 tweets from December 11 to December 18, 2026?",
-        "outcome_prices": "[\"0.105\", \"0.895\"]",
-        "volume": "9976.4269850000015",
-        "liquidity": "26498.7262",
-        "end_date": "2026-12-18T17:00:00Z",
-        "slug": "elon-musk-of-tweets-december-11-december-18-2026-280-299",
-        "priorities": [
-          "player_movements"
-        ],
-        "players": [
-          "Musk"
-        ]
-      },
-      {
         "question": "Will Elon Musk be the Financial Times Person of the Year for 2026?",
         "outcome_prices": "[\"0.034\", \"0.966\"]",
         "volume": "997.45578300000003",
-        "liquidity": "2509.29792",
+        "liquidity": "3105.67812",
         "end_date": "2027-02-01T04:59:00Z",
         "slug": "will-elon-musk-be-the-financial-times-person-of-the-year-for-2026",
         "priorities": [
@@ -211,7 +235,7 @@
         "question": "Will Hassan Rouhani be head of state in Iran end of 2026?",
         "outcome_prices": "[\"0.0005\", \"0.9995\"]",
         "volume": "997281.5480330003",
-        "liquidity": "49638.95799",
+        "liquidity": "49615.88141",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026",
         "priorities": [],
@@ -222,8 +246,8 @@
       {
         "question": "Will Donald Trump Jr. win the 2028 Republican presidential nomination?",
         "outcome_prices": "[\"0.0095\", \"0.9905\"]",
-        "volume": "9972533.820933",
-        "liquidity": "531727.64518",
+        "volume": "9972535.760932997",
+        "liquidity": "533202.76749",
         "end_date": "2028-11-08T04:59:00Z",
         "slug": "will-donald-trump-jr-win-the-2028-republican-presidential-nomination",
         "priorities": [],
@@ -233,9 +257,9 @@
       },
       {
         "question": "ChatGPT Outage by December 31, 2026?",
-        "outcome_prices": "[\"0.87\", \"0.13\"]",
+        "outcome_prices": "[\"0.88\", \"0.12\"]",
         "volume": "99.722728",
-        "liquidity": "507.9137",
+        "liquidity": "514.4433",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "chatgpt-outage-by-december-31-2026-20261201",
         "priorities": [],
@@ -245,9 +269,9 @@
       },
       {
         "question": "Will an OpenAI AI model reach 1540 Overall Arena Score by March 31, 2027?",
-        "outcome_prices": "[\"0.1535\", \"0.8465\"]",
+        "outcome_prices": "[\"0.154\", \"0.846\"]",
         "volume": "997.06327900000004",
-        "liquidity": "777.70854",
+        "liquidity": "621.17185",
         "end_date": "2027-04-01T03:59:00Z",
         "slug": "will-an-openai-ai-model-reach-1540-overall-arena-score-by-march-31-2027",
         "priorities": [],
@@ -257,22 +281,10 @@
         ]
       },
       {
-        "question": "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?",
-        "outcome_prices": "[\"0.45\", \"0.55\"]",
-        "volume": "9959.816118999996",
-        "liquidity": "4140.1959",
-        "end_date": "",
-        "slug": "will-notre-dame-make-the-2027-college-football-playoff-national-championship-game-20260803190747147",
-        "priorities": [],
-        "players": [
-          "China"
-        ]
-      },
-      {
         "question": "Will Z.ai be the first company to have an AI model hit 1550 on Chatbot Arena in 2026?",
         "outcome_prices": "[\"0.0005\", \"0.9995\"]",
         "volume": "9957.936713999998",
-        "liquidity": "3868.82242",
+        "liquidity": "4910.2289",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-zai-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
         "priorities": [],
@@ -464,10 +476,10 @@
       },
       {
         "question": "AI bubble pops in 2026?",
-        "probability": 19.5,
-        "volume": 53301.30517147785,
+        "probability": 19.0,
+        "volume": 53402.30517147785,
         "total_liquidity": 2750,
-        "unique_bettors": 248,
+        "unique_bettors": 250,
         "url": "https://manifold.markets/Louis_Z/ai-bubble-pops-in-2026",
         "priority": "model_collapse",
         "search_term": "AI bubble"
@@ -963,6 +975,16 @@
         "search_term": "Christian nationalism"
       },
       {
+        "question": "Will the German firewall die in the 2029 elections?",
+        "probability": 16.0,
+        "volume": 0,
+        "total_liquidity": 100,
+        "unique_bettors": 0,
+        "url": "https://manifold.markets/DudleyDOODOO/will-the-german-firewall-die-in-the",
+        "priority": "christian_reich",
+        "search_term": "Christian nationalism"
+      },
+      {
         "question": "Will the Iranian regime be overthrown? ",
         "probability": 2.2,
         "volume": 66205.90369060892,
@@ -1437,6 +1459,36 @@
         "search_term": "dedollarization reserve currency transition"
       },
       {
+        "title": "Jesus and John Wayne Wannabes: How Christian Nationalism and Femininity Shape Extreme Politics Among Men in the US",
+        "year": 2025,
+        "cited_by": 10,
+        "doi": "https://doi.org/10.1093/socrel/srae045",
+        "open_access": false,
+        "source": "Sociology of Religion",
+        "priority": "christian_reich",
+        "search_term": "Christian nationalism US politics"
+      },
+      {
+        "title": "The Full Armor of God: The Mobilization of Christian Nationalism in American Politics",
+        "year": 2023,
+        "cited_by": 119,
+        "doi": "https://doi.org/10.1017/9781009234078",
+        "open_access": false,
+        "source": "Cambridge University Press eBooks",
+        "priority": "christian_reich",
+        "search_term": "Christian nationalism US politics"
+      },
+      {
+        "title": "Kingdom coming : the rise of christian nationalism",
+        "year": 2006,
+        "cited_by": 182,
+        "doi": null,
+        "open_access": false,
+        "source": "W.W. Norton eBooks",
+        "priority": "christian_reich",
+        "search_term": "Christian nationalism US politics"
+      },
+      {
         "title": "Israel\u2019s Geopolitical Strategy: Strategic Partnership, Territorial Disputes and International Support",
         "year": 2023,
         "cited_by": 6,
@@ -1465,163 +1517,42 @@
         "source": "Pakistan Journal of Social Science Review",
         "priority": "pax_judaica",
         "search_term": "Israeli geopolitical strategy"
+      },
+      {
+        "title": "Beyond Limits to Growth: Why and How World3 and Previous Limits to Growth Models Fail",
+        "year": 2026,
+        "cited_by": 0,
+        "doi": "https://doi.org/10.5281/zenodo.20115724",
+        "open_access": true,
+        "source": "Zenodo (CERN European Organization for Nuclear Research)",
+        "priority": "club_of_rome",
+        "search_term": "limits to growth world3 validation"
+      },
+      {
+        "title": "Reconsidering Limits to Growth: Integrating energy transition and circular economy in an extended World3 framework",
+        "year": 2026,
+        "cited_by": 0,
+        "doi": "https://doi.org/10.1016/j.jclepro.2026.149387",
+        "open_access": true,
+        "source": "Journal of Cleaner Production",
+        "priority": "club_of_rome",
+        "search_term": "limits to growth world3 validation"
+      },
+      {
+        "title": "Analyse du mod\u00e8le World3 : sensibilit\u00e9, dynamique, et pistes d'\u00e9volution",
+        "year": 2019,
+        "cited_by": 7,
+        "doi": null,
+        "open_access": true,
+        "source": "HAL",
+        "priority": "club_of_rome",
+        "search_term": "limits to growth world3 validation"
       }
     ],
     "source_owner": "OpenAlex (OurResearch nonprofit) \u2014 open scholarly index, inherits academic publishing bias"
   },
   "gdelt": {
-    "articles": [
-      {
-        "title": "Nilsen : Grenland \u017eeli nezavisnost , ali ostaje uz Dansku radije nego da se pribli\u017ei SAD",
-        "url": "https://www.tanjug.rs/svet/politika/305202/nilsen-grenland-zeli-nezavisnostali-ostaje-uz-dansku-radije-nego-da-se-priblizi-sad/vest",
-        "source_country": "Serbia",
-        "language": "Serbian",
-        "domain": "tanjug.rs",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Po\u010dela sednica Odbora za kontrolu slu\u017ebi bezbednosti",
-        "url": "https://www.b92.net/info/politika/292402/pocela-sednica-odbora-za-kontrolu-sluzbi-bezbednosti/vest",
-        "source_country": "Serbia",
-        "language": "Serbian",
-        "domain": "b92.net",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Svi komentari - Po\u010dela sednica Odbora za kontrolu slu\u017ebi bezbednosti",
-        "url": "https://www.b92.net/svi-komentari/292402",
-        "source_country": "Serbia",
-        "language": "Serbian",
-        "domain": "b92.net",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Grenland \u017eeli nezavisnost ali \u0107e pre ostati u okviru Danske",
-        "url": "https://www.b92.net/info/svet/292397/grenland-zeli-nezavisnost-ali-ce-pre-ostati-u-okviru-danske/vest",
-        "source_country": "Serbia",
-        "language": "Serbian",
-        "domain": "b92.net",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Za prvo finalno ve\u010de takmi\u010dari pripremaju jelo gostuju\u0107eg sudije , velikog \u0161efa iz Italije",
-        "url": "https://www.b92.net/zivot/aktuelno/292401/za-prvo-finalno-vece-takmicari-pripremaju-jelo-gostujuceg-sudije-velikog-sefa-iz-italije/vest",
-        "source_country": "Serbia",
-        "language": "Serbian",
-        "domain": "b92.net",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Svi komentari - Grenland \u017eeli nezavisnost ali \u0107e pre ostati u okviru Danske",
-        "url": "https://www.b92.net/svi-komentari/292397",
-        "source_country": "Serbia",
-        "language": "Serbian",
-        "domain": "b92.net",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Svi komentari - Za prvo finalno ve\u010de takmi\u010dari pripremaju jelo gostuju\u0107eg sudije , velikog \u0161efa iz Italije",
-        "url": "https://www.b92.net/svi-komentari/292401",
-        "source_country": "Serbia",
-        "language": "Serbian",
-        "domain": "b92.net",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Nilsen : Grenland vi\u0161e ceni veze sa Danskom nego sa SAD",
-        "url": "https://www.tanjug.rs/svet/politika/305187/nilsen-grenland-vise-ceni-veze-sa-danskom-nego-sa-sad/vest",
-        "source_country": "Serbia",
-        "language": "Serbian",
-        "domain": "tanjug.rs",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "\u03a0\u03b9\u03bf \u03c0\u03c1\u03ac\u03c3\u03b9\u03bd\u03b7 \u03b1\u03c0\u03cc \u03c0\u03bf\u03c4\u03ad \u03b7 \u0391\u03c1\u03ba\u03c4\u03b9\u03ba\u03ae \u03ba\u03b1\u03b8\u03ce\u03c2 \u03bf \u03c0\u03ac\u03b3\u03bf\u03c2 \u03c5\u03c0\u03bf\u03c7\u03c9\u03c1\u03b5\u03af \u03c1\u03b1\u03b3\u03b4\u03b1\u03af\u03b1",
-        "url": "https://www.in.gr/2026/12/10/in-science/perivallon-b-science/pio-prasini-apo-pote-i-arktiki-kathos-o-pagos-ypoxorei-ragdaia/",
-        "source_country": "Greece",
-        "language": "Greek",
-        "domain": "in.gr",
-        "seendate": "20261210T150000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "There a Little - Known Way to Cruise for Less and It Might Be the Best Way to Travel",
-        "url": "https://www.aol.com/articles/little-known-way-cruise-less-125900000.html",
-        "source_country": "United States",
-        "language": "English",
-        "domain": "aol.com",
-        "seendate": "20261206T160000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "\u041d\u0410\u0421\u0410 \u0449\u0435 \u0438\u0437\u0443\u0447\u0430\u0432\u0430 \u0441\u043b\u044a\u043d\u0447\u0435\u0432\u0438\u0442\u0435 \u0431\u0443\u0440\u0438 : \u041a\u043e\u0433\u0430 \u0449\u0435 \u0437\u0430\u043f\u043e\u0447\u043d\u0435 \u043c\u0438\u0441\u0438\u044f\u0442\u0430 \u0438 \u043a\u0430\u043a\u0432\u043e \u0438\u0441\u043a\u0430\u0442 \u0434\u0430 \u0440\u0430\u0437\u0431\u0435\u0440\u0430\u0442 \u0443\u0447\u0435\u043d\u0438\u0442\u0435",
-        "url": "https://www.actualno.com/cosmos/nasa-shte-izuchava-slynchevite-buri-koga-shte-zapochne-misijata-i-kakvo-iskat-da-razberat-uchenite-news_2672400.html",
-        "source_country": "Bulgaria",
-        "language": "Bulgarian",
-        "domain": "actualno.com",
-        "seendate": "20261210T150000Z",
-        "priority": "phoenix_adjacent",
-        "search_term": "solar storm"
-      },
-      {
-        "title": "  Riesen  vor dem Kadi : Was Zivil - und Verwaltungsgerichte zum Thema B\u00e4ume sagen",
-        "url": "https://extremnews.com/ratgeber/recht/e71f1a3b4046a73",
-        "source_country": "Germany",
-        "language": "German",
-        "domain": "extremnews.com",
-        "seendate": "20261213T030000Z",
-        "priority": "phoenix_adjacent",
-        "search_term": "solar storm"
-      },
-      {
-        "title": "Supertempestade solar perturbou o circuito el\u00e9trico da Terra",
-        "url": "https://pplware.sapo.pt/ciencia/supertempestade-solar-circuito-eletrico-terra/",
-        "source_country": "Portugal",
-        "language": "Portuguese",
-        "domain": "pplware.sapo.pt",
-        "seendate": "20261209T234500Z",
-        "priority": "phoenix_adjacent",
-        "search_term": "solar storm"
-      },
-      {
-        "title": "Ratovi zvezda : Ako svemirska trka postaje trka u naoru\u017eanju , \u0161ta to zna\u010di za \u010dove\u010danstvo",
-        "url": "https://www.danas.rs/bbc-news-serbian/ratovi-zvezda-ako-svemirska-trka-postaje-trka-u-naoruzanju-sta-to-znaci-za-covecanstvo/",
-        "source_country": "Serbia",
-        "language": "Bosnian",
-        "domain": "danas.rs",
-        "seendate": "20261209T063000Z",
-        "priority": "phoenix_adjacent",
-        "search_term": "solar storm"
-      },
-      {
-        "title": "Attraversare le parole di Shakespeare nei sotterranei di un castello , decifrare antichi graffiti dei carcerati e scoprire un vigneto unico al mondo : viaggio nella Lecce dautunno",
-        "url": "https://www.ilfattoquotidiano.it/2026/12/06/attraversare-le-parole-di-shakespeare-nei-sotterranei-di-un-castello-decifrare-antichi-graffiti-dei-carcerati-e-scoprire-un-vigneto-unico-al-mondo-viaggio-nella-lecce-dautunno/8594078/",
-        "source_country": "Italy",
-        "language": "Italian",
-        "domain": "ilfattoquotidiano.it",
-        "seendate": "20261206T160000Z",
-        "priority": "phoenix_adjacent",
-        "search_term": "solar storm"
-      }
-    ],
+    "articles": [],
     "source_owner": "GDELT (Kalev Leetaru / Google Jigsaw) \u2014 global news monitor, inherits media editorial bias"
   },
   "fred_sdt": {
@@ -2187,6 +2118,15 @@
       {
         "ticker": "TSM",
         "category": "genesis_adjacent",
+        "entity": "Lu Chin-Sheng  (CIK 0002135942)",
+        "filed": "2026-12-09",
+        "form": "4",
+        "description": "FORM 4",
+        "accession": "0001046179-26-000847"
+      },
+      {
+        "ticker": "TSM",
+        "category": "genesis_adjacent",
         "entity": "Lee Chun-Hsien  (CIK 0002113739)",
         "filed": "2026-12-09",
         "form": "4",
@@ -2201,15 +2141,6 @@
         "form": "4",
         "description": "FORM 4",
         "accession": "0001046179-26-000816"
-      },
-      {
-        "ticker": "TSM",
-        "category": "genesis_adjacent",
-        "entity": "Lu Chin-Sheng  (CIK 0002135942)",
-        "filed": "2026-12-09",
-        "form": "4",
-        "description": "FORM 4",
-        "accession": "0001046179-26-000847"
       },
       {
         "ticker": "TSM",
@@ -2304,20 +2235,20 @@
       {
         "ticker": "TSM",
         "category": "genesis_adjacent",
-        "entity": "Chen Pei-Hung  (CIK 0002114027)",
-        "filed": "2026-12-09",
-        "form": "4",
-        "description": "FORM 4",
-        "accession": "0001046179-26-000821"
-      },
-      {
-        "ticker": "TSM",
-        "category": "genesis_adjacent",
         "entity": "Lu Lee-Chung  (CIK 0002114032)",
         "filed": "2026-12-09",
         "form": "4",
         "description": "FORM 4",
         "accession": "0001046179-26-000849"
+      },
+      {
+        "ticker": "TSM",
+        "category": "genesis_adjacent",
+        "entity": "Chen Pei-Hung  (CIK 0002114027)",
+        "filed": "2026-12-09",
+        "form": "4",
+        "description": "FORM 4",
+        "accession": "0001046179-26-000821"
       },
       {
         "ticker": "TSM",
@@ -6823,31 +6754,29 @@
   },
   "dimension_summary": {
     "WHO": {
-      "China": 19,
-      "Trump_Admin": 10,
-      "Israel": 5,
-      "Altman": 4,
-      "Musk": 4,
-      "Iran": 3,
-      "Genesis_Mission": 1,
-      "AI_Industry": 1
+      "China": 27,
+      "Altman": 11,
+      "Israel": 9,
+      "Trump_Admin": 8,
+      "Iran": 5,
+      "AI_Industry": 3,
+      "Genesis_Mission": 2,
+      "Musk": 1
     },
     "WHERE": {
-      "Europe": 21,
-      "Domestic_US": 13,
-      "Middle_East": 9,
-      "Indo_Pacific": 4,
-      "Dead_Internet": 4,
+      "Domestic_US": 21,
+      "Europe": 17,
+      "Middle_East": 13,
+      "Financial_System": 5,
       "Fortress_Hemisphere": 3,
-      "Financial_System": 2,
-      "Latin_America": 1,
-      "Energy_Markets": 1
+      "Dead_Internet": 3,
+      "Latin_America": 3,
+      "Indo_Pacific": 1
     },
     "WHY": {
-      "Bifurcation_Signals": 4,
-      "Compute_Control": 2,
+      "Compute_Control": 4,
+      "Bifurcation_Signals": 3,
       "Financial_Consolidation": 1,
-      "Forgery_Payoff": 1,
       "Military_Tech": 1,
       "Surveillance_Expansion": 1
     }
@@ -6856,70 +6785,18 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTBoM05PMXlHcTUtZXc4V1Bud1dES2twVkZSZFR5RV9KbTNUcDZib3pWRkZiVXg1X3NfUnJNX2ljVGUxNFlYOGtscXpydjEtZExIWS1tSDdBME1EYlFpczlqWTlKYy02VXZnVnpQVXpyd2NHVjkxNFFtZDA0S29sVG9GNHctTWRsQ1RrN0JYNks1TGE0ak5aV1hR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza  CBS NewsGaza doctors save baby delivered from mother killed in Israeli air strike  BBCGaza baby saved by C-section after Israeli airstrike kills mother  The GuardianPalestinian basketball player among 10 killed in Israeli strikes in Gaza  ReutersFrom Great March of Return to present day: Eisenkot and Liberman\u2019s role in Gaza genocide  Middle East Eye",
-      "published": "Sat, 12 Dec 2026 16:34:15 GMT",
-      "publisher": "CBS News",
+      "title": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties  NBC NewsCanada, India clinch trade deal with farm tariff concessions, investment pledges  ReutersCanada and India reach trade deal to eliminate almost all tariffs  The Washington PostCanada and India reach free trade deal as Modi echoes Carney\u2019s Davos message  AP NewsAnand emphasizes guardrails with Canada-India trade, security, defence agreements  CBC",
+      "published": "Sun, 13 Dec 2026 07:51:00 GMT",
+      "publisher": "NBC News",
       "tags": {
         "players": [
-          "China",
-          "Israel"
+          "Trump_Admin"
         ],
         "theaters": [
-          "Middle_East",
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 4,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Inside Israel\u2019s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV19tUm84ZTdkdVd5Y01USGhoSWtpemg5a0p3ZDhUbmNBak1xZ2k3SjFjQnJxQ3JvUXZCWm5uNTRyVUhVNFdtenYyOXVPQXd6Y1JaWllhYlJROFVzMTdfUlh4bjY4SlV4R21zVXc4eWlCcnlmOS05V2s0WXZZOW8tWm80LUpPOGpGQW1tUm85aGl4WEpqVDNVa2I1eHowcW40NjNyRGN0ZVNETVYyQnNfckZSQ09zT25QUkc2amFlc003cl9pSHhNT3B1azBzd9IB0wFBVV95cUxPOWFkUlYydlBhWjRITW05Y0RFUjUwQmxfS3RkSlJNWnhmbWhsRmNsczgxbGtJSnQyMUFNLTQ4UF9DSWNmMjhmUHQ3V3dHclI5NzRydFVOMUJzSGNsVFNXT0w1YTNjUjdHNjdPZXptYWlUMUpRaW9qRzV1UmtnR25WdUFPX0tNa1RlNHM3N2tmeGtaLWJ3VlpWcmJyblhvR3ZXcVlzZWFPTWxqUGIxV3AxcVNObExvMmwzSG1Qa25TU2pwcmp5bkNGMTJQZlNZdENHUUtN?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Inside Israel\u2019s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances  Fox NewsIsrael's Eisenkot vows to boost military, meets Netanyahu on first day in power  ReutersTrump on Netanyahu's departure: \"It was time\"  AxiosNetanyahu Vows to Fight Israel\u2019s New Government. It Might Be His Last Stand.  The New York TimesWho is Gadi Eisenkot, Israel\u2019s new prime minister?  CNBC",
-      "published": "Sat, 12 Dec 2026 15:00:33 GMT",
-      "publisher": "Fox News",
-      "tags": {
-        "players": [
-          "Trump_Admin",
-          "Israel"
-        ],
-        "theaters": [
-          "Middle_East",
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 4,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Japan sets $410 billion defence plan as US presses allies for more - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Japan sets $410 billion defence plan as US presses allies for more  ReutersCaught Between Trump and China, Japan Sets Big Uplift in Defense Spending  WSJJapan announces record defense spending to build up its military  NBC NewsJapan\u2019s Takaichi Risks Tension With US Over Defense Budget Plan  Bloomberg.comTrump Is Turning the Screws on Japan (Again)  Foreign Policy",
-      "published": "Fri, 11 Dec 2026 13:57:11 GMT",
-      "publisher": "Reuters",
-      "tags": {
-        "players": [
-          "Trump_Admin",
-          "China"
-        ],
-        "theaters": [
-          "Indo_Pacific",
+          "Domestic_US",
+          "Fortress_Hemisphere",
           "Europe"
         ],
         "incentives": [],
@@ -6934,9 +6811,62 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
+      "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3VGS05yQ2dXZVkxQUpibU52Rm16cVBYWkhkbzNyRjRIUWdORklaeUpaQm5HTUNoUzhvU2pWanI4VWY4TUJHbTZKcnF2M0FxLUpNY0UwN2I2S19YTkxuNWotUk9mNVc1M3BZMTYwS2hyMVJWSTVqZzlWMktFbHBEblc2Q0x2M2JFMzhIRkZxV0gzeTVfTGE5SUE3RHRuV3dpSzZMRDl2OA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown  AP NewsBernie Sanders wants a 10% cap on card rates. So does Donald Trump  USA TodayCapping Credit Card Rates Is a Dumb Bipartisan Idea  Bloomberg.comFree market groups warn credit card interest rate cap would end rewards and cut credit access  Fox BusinessCapping Credit-Card Interest Rates Will Hurt the Poor Most  Cato Institute",
+      "published": "Sun, 13 Dec 2026 12:51:00 GMT",
+      "publisher": "AP News",
+      "tags": {
+        "players": [
+          "Trump_Admin"
+        ],
+        "theaters": [
+          "Domestic_US",
+          "Financial_System"
+        ],
+        "incentives": [
+          "Bifurcation_Signals"
+        ],
+        "relevance": 4,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Natalie Harp emailed Fed board demanding it bend to Trump. One director\u2019s response was brutal - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdRYWoxS3h2eWlRSWtIWG5zOHlMS1huX091M1p1ckxTc0hMUmpScGkxQklsWHdYc0JuQ04xV0JrVVhKcFpQR01JdVdfbkJHQmhVVlR4cU1PZG5fTlgzWEpvZjVIalB6TzNEbXI5UDJUQUltbHYtdnNuQU9sUW1Eem80SzR4Ql9yRFVEZDlsSFIwRlZnaEMxYkJ5dG5KMVFwQ20zRUdWOHhtNVU3NER2eXVmSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Natalie Harp emailed Fed board demanding it bend to Trump. One director\u2019s response was brutal  The IndependentTrump blames the Federal Reserve for stocks slumping. Is he right?  CBS NewsTrump says the Fed is trying to 'kill' the economy after it raises rates to 4.25%, with more hikes planned for 2027  Yahoo FinanceFed\u2019s Waller Says He Read Trump\u2019s Email and Then Deleted It  Bloomberg.comTrump aide Natalie Harp emailed Fed board members to demand interest rate cuts  CNBC",
+      "published": "Sat, 12 Dec 2026 17:28:00 GMT",
+      "publisher": "The Independent",
+      "tags": {
+        "players": [
+          "Trump_Admin",
+          "China"
+        ],
+        "theaters": [
+          "Domestic_US",
+          "Financial_System"
+        ],
+        "incentives": [],
+        "relevance": 4,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
       "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
-      "content": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.  ReutersWedbush sends a blunt signal to Nvidia stock investors  Yahoo Finance SingaporeMegaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China  WSJThree Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China  Department of Justice (.gov)Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her officia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.  ReutersMegaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China  WSJThree Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China  Department of Justice (.gov)Executives at Nvidia Customer Were in Contact With China\u2019s Spy Agency  The New York TimesNvidia Chip Prices Jump 30% in China Black Market After US Curbs  Bloombe",
       "published": "Sat, 12 Dec 2026 12:31:14 GMT",
       "publisher": "Reuters",
       "tags": {
@@ -6960,22 +6890,23 @@
     },
     {
       "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "BepiColombo orbiters successfully separate at Mercury - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkR5emJKVlF6Z2JCQmNsYzlOWWRTWDFQNloyaU9Eb2gyajdqTkRaY284QnNOSU5NM1ZyLUNhRXlhaDY1NDVGOVZTQ25iVENZSmtpWWhubFQyQzY4NzlOY3ZwNEhuRHB4Y3BjY1VNUG1zZmdvczZtdktmYXk2Qzc3bUJDclVmaXVNZFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "BepiColombo orbiters successfully separate at Mercury  CNNArrival: BepiColombo becomes first two-spacecraft mission at Mercury  ESAAfter 8-year journey, a pair of probes can start unlocking Mercury\u2019s mysteries  The Washington PostSpacecraft snaps a selfie with Mercury's north pole | Space photo of the day for Dec. 9, 2026  Space2 orbiters of European-Japanese BepiColombo mission separate at Mercury  Space",
-      "published": "Thu, 10 Dec 2026 11:50:44 GMT",
-      "publisher": "CNN",
+      "topic": "BUSINESS",
+      "title": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019 - Utility Dive",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VHREpadEF1U1B2Rnlwby1OMjJmVFRjV3d0UTJ0ZTlyaVJNbXAxS2d1SUI0SmNjRlpuNzQ5SkZGSkViOHBxN1c2RGtjUURpaFhEa0R4ZWhRdlA4bk9BTE9OX0oyTk4wVkVqM0NMQUlGV25mS3pDZ2tmSHZWS3dCOUd4Q3hrRUVsLXNIdV9tOFU5Wmk3XzRITzFhQ2hPTFhPZ3JTdUdjTTdFUVIzajZoak1XUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019  Utility DiveTexas Gov. Greg Abbott lost his job over $4 trillion of unbuilt data centers. His new audit exposes a lot more than missing customers  FortuneFor Texas Data Centers, Saving Water Means Using More Power  BloombergData centers to boost Texas energy demand by 28% in 2027  The Texas TribuneTexas power demand could triple over next six years on data center boom, grid operator says  Reuters",
+      "published": "Fri, 11 Dec 2026 18:19:55 GMT",
+      "publisher": "Utility Dive",
       "tags": {
         "players": [
-          "Altman"
+          "China"
         ],
         "theaters": [
-          "Domestic_US",
-          "Indo_Pacific",
+          "Dead_Internet",
           "Europe"
         ],
-        "incentives": [],
+        "incentives": [
+          "Compute_Control"
+        ],
         "relevance": 4,
         "source_owner": "gnews",
         "owner_note": "Google News \u2014 Google controls ranking and visibility"
@@ -6987,90 +6918,14 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Thousands Heed Netanyahu\u2019s Call to Protest Israel\u2019s New Government - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmdrV3RUVUFGY0dVeUtkazdXVVJiZGtEMHdCbEJWblVEWGcxcXB2OWRVdkFJVlltMmVJZ1FJWlNFMElPTTVxa0FRTzNaVjB4VkJKX0wtVV83aG04YWthMFJ4UjdUZXNQVzUwZlNocFVZMDF3SWFKN3ozdzJBdkhRbUtiX1Vsa1NSenJEWk0xNWJORjds?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Thousands Heed Netanyahu\u2019s Call to Protest Israel\u2019s New Government  The New York TimesNetanyahu says 'We've only just begun' after protest ends in violence  ReutersIsraelis hail \u2018miracle\u2019 at Hostages Square rally after Eisenkot unseats Netanyahu  CNNHundreds of Anti-Eisenkot Protesters Clash With Police, Chant 'Death to Arabs'  HaaretzViolence and chants of \u2018death to Arabs\u2019 break out at Israeli anti-government protest  The Guardian",
-      "published": "Sun, 13 Dec 2026 09:59:07 GMT",
-      "publisher": "The New York Times",
-      "tags": {
-        "players": [
-          "Israel"
-        ],
-        "theaters": [
-          "Middle_East",
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest - AP News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFFuVGdhTC1GSTNMSlVNZ0ZTVjdhcGZlTml4V1VvNUdMeDJibVBsZnBKTEg5cWZBMEo3T2NGMGxLbE1iUDdjcFVPcTU0SkkwTGpMRm5FQTNFdml3bENudXRMMHRfa1pMVWI1S0xTTjRVOGRvV0c0NFh0aDlHN2o5aUswS1JVUndXRURBTjcwejFmT0xUMTFTQk1Vek9YMFBnQ1NadFdTRWRZVDBUTVVyNDI3RDh0dHM?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest  AP NewsFans of Japanese princess take to streets after new law bans her from becoming empress  YahooJapanese protesters demand princess be allowed to inherit throne  Israel National NewsPrincess Aiko Marks Her 25th Birthday in Japanese Imperial Pearls  The Court JewellerPrincess Aiko supporters take to Tokyo's streets with a message for Japan's lawmakers  HOLA",
-      "published": "Sun, 13 Dec 2026 08:07:00 GMT",
-      "publisher": "AP News",
-      "tags": {
-        "players": [
-          "Israel"
-        ],
-        "theaters": [
-          "Middle_East",
-          "Indo_Pacific"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Haiti evacuates thousands from city near capital as forces battle gangs - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVhuOWplOWtKTm5fRXZGeFZ6aUFGSTlaZHVJRF9tdjdGTlExZURtbkJ5YlZocDJDaWVBX09sUm14LXdJSFlNSk03djZ4ZUZRc3dQY3hLM3lfWkZLVXdRa0JzdE1lOGYxUXJPb0N3M3BuaTVRbUxkMzhTQ2tFMUc5MVhvNm1mOGlKM3FHaDRsdWJuNjJZcFVBeDA2cVBlamlSREM5V1cwSXNrU0NfbkplQVk1NNIBuAFBVV95cUxQdl9oRWhSOXhvZUw2YU5yYUVLczFLa0tneExGalI1dEMtazZOc3oxcHQ0a0NiRFd6cDZ0dG5HREhtb0F2YVFKREJ0NDZuQlE5SkttX3hFYlh4dS1ERDJvUjlfcExJNXB5RE4zTS04RnRlblNlSGxVV3prUTQyNXNST0xFUlU3N2l5eDhhLU1zSlZfOVBiU2dLRVRleWFMU2hGTTRmdnd6YjJOdlNESWJfOWNMYkhRNnFw?oc=5",
-      "content": "Haiti evacuates thousands from city near capital as forces battle gangs  Al JazeeraThousands evacuated from a city near Haiti\u2019s capital as international forces battle local gangs  CNNHaitians fleeing gang violence ferried to safety as fighting displaces thousands  ReutersFamilies evacuated to Haiti\u2019s capital as international forces battle gangs in Carrefour, in photos  AP NewsWorld News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights exper",
-      "published": "Sun, 13 Dec 2026 04:25:51 GMT",
-      "publisher": "Al Jazeera",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [
-          "Bifurcation_Signals"
-        ],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says  ReutersYemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline  ReutersHouthis say Saudi strike killed 6 children, and other Mideast news  AP NewsLive - Houthis claim Saudi pipeline attack, Iran extends strikes to UAE's Fujairah  Iran InternationalStrike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says  The New York Times",
-      "published": "Sat, 12 Dec 2026 18:34:20 GMT",
+      "title": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Netanyahu says 'We've only just begun' after protest ends in violence  ReutersNetanyahu vows to fight government \u2018without violence,\u2019 a day after right-wing riot  The Times of IsraelEisenkot Gets to Work in Israel Even as Protests Erupt  The New York TimesBenjamin Netanyahu endorses violent, racist Israeli anti-government protest  The GuardianIsraelis hail \u2018miracle\u2019 at Hostages Square rally after Eisenkot unseats Netanyahu  CNN",
+      "published": "Sun, 13 Dec 2026 14:24:07 GMT",
       "publisher": "Reuters",
       "tags": {
         "players": [
-          "Iran"
+          "Israel"
         ],
         "theaters": [
           "Middle_East",
@@ -7088,15 +6943,16 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Russian strikes on buses in Zaporizhzhia, Ukraine kill 25, officials say, as Kyiv car bomb kills military chiefs - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BWG54bjR4Nkd0ekRKajdyOUlxSDlMMWhWYVFBN2p5ZTBST19KMmJOWERPdTE0UWVVM3lMdDRqUTZFZGFWamo5S0RWYUF1QzdfQlFhb2pR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Russian strikes on buses in Zaporizhzhia, Ukraine kill 25, officials say, as Kyiv car bomb kills military chiefs  BBC'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27  ReutersRussian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv \u2013 as it happened  The GuardianToday's top news: Ukraine, Yemen, Haiti  OCHARussian strike on passenger bus in Ukraine kills at least 20, injures 11, officials say  ABC News - Breaking News, Latest News an",
-      "published": "Fri, 11 Dec 2026 16:48:09 GMT",
-      "publisher": "BBC",
+      "title": "Israel\u2019s new foreign minister promises dramatic changes in first remarks - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnJkNlF0T3JRV3E4RDBUMUJRS2NkUlRIZzhualA5SVVhTEV1N2FtcFY3RkdWNGlsVlJmejdLX18zYWU0RjY2QXRVZWFPNXlRamRsMUFWUkh2TDIyRXhsVzNFeHkzVWJ1bkpLcVhuMDJ4S3EwcVE3MW05c3YtZFhjNg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Israel\u2019s new foreign minister promises dramatic changes in first remarks  CNNIsrael restores ties with Ireland and Spain and holds  Le Monde.frIsrael's new foreign minister says relations with the Palestinians not a 'zero-sum game'  ReutersLapid: Suffering of Gazans doesn\u2019t make Israel any safer, those who attack Palestinians in West Bank are \u2018terrorists\u2019  The Times of IsraelIsrael seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes  NBC News",
+      "published": "Sun, 13 Dec 2026 15:24:47 GMT",
+      "publisher": "CNN",
       "tags": {
-        "players": [],
+        "players": [
+          "Israel"
+        ],
         "theaters": [
-          "Domestic_US",
           "Middle_East",
           "Europe"
         ],
@@ -7111,22 +6967,21 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Elon Musk debunks Tesla-SpaceX merger rumors: \u2018Fake news\u2019 - Teslarati",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUW1kVXc4Y21UUTVEVGVaSDNhSjgtTGExdng0Ym5ONXE2aVJoNEprSE5WSWxRa0tCM0dmY0ZmQkFiNGtnSEJTVGoxWElmMVc0Rm9QbDRlTktqOTc2VEl1WDFvQXhjWUdlQ1FpZzdSZFYtS3BFd2phYVd3OUNFMlVnQnM4UVB6M0JY?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Elon Musk debunks Tesla-SpaceX merger rumors: \u2018Fake news\u2019  TeslaratiSpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)  Yahoo FinanceTesla Stock Just Lost Its Upside. Can Robotaxis Fill the Gap?  The Motley FoolSpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade) (NASDAQ:SPCX)  Seeking AlphaWhy the SpaceX-Tesla merger fell apart  The Verge",
-      "published": "Sat, 12 Dec 2026 21:39:40 GMT",
-      "publisher": "Teslarati",
+      "topic": "WORLD",
+      "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDZDRVRpemJtVy1WM1NqbFdTeHBRU2tUeEhSYkRjWE5lZjdfR1I0WXpIdE9XN21yekN6ZE9QU2RBeUg3dUFrOFQ0SmlyRmtuSXF5ZTZIY1BQRmhGSERuNWJUVF9FTmxRY1dQSjNKeHNwNEt0LWxJOXpxbDByX2EzbzY2QmNqbExES0d0Nm1jOHB5eDd5YVZWdVpOZHJKUEVkR2E0YVkxN05hcHhlWHQzNUF30gG3AUFVX3lxTFBpb1kxTGRxaUdEbjhpNTNEaGZ2eE5YUG44ZTdLMmwzNkEwVk4tb2V6d2UzRE5Zd0ttakF5VkdrSGljUmFDSl8zMWpsbXJjZVl3MHREcWdfM3BsM0RkLWFWUzJQTFFaT2NGQ2xhd2tMeXlRNFdiakw3V3hUQzd2VWI0TzB5VzhLeU8tSUxmX0VzakNDaUdhZlZ2M1J5R1pxTThMM3lPd1QxZElaVTBrOW5UZVpIRUU1QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?  Al JazeeraIran\u2019s foreign minister arrives in Libya for first visit in 15 years  The Times of IsraelAraqchi Arrives in Libya as Part of Tour of Africa  TasnimIran\u2019s foreign minister makes first visit to Libya in 15 years  Iran InternationalAraghchi: Iran Will Not Yield to Sanctions or Blockade  WANA News Agency",
+      "published": "Sun, 13 Dec 2026 10:57:09 GMT",
+      "publisher": "Al Jazeera",
       "tags": {
         "players": [
-          "Musk"
+          "Israel",
+          "Iran"
         ],
         "theaters": [
-          "Dead_Internet"
+          "Middle_East"
         ],
-        "incentives": [
-          "Financial_Consolidation"
-        ],
+        "incentives": [],
         "relevance": 3,
         "source_owner": "gnews",
         "owner_note": "Google News \u2014 Google controls ranking and visibility"
@@ -7138,11 +6993,36 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Natalie Harp emailed Fed board demanding it bend to Trump. One director\u2019s response was brutal - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdRYWoxS3h2eWlRSWtIWG5zOHlMS1huX091M1p1ckxTc0hMUmpScGkxQklsWHdYc0JuQ04xV0JrVVhKcFpQR01JdVdfbkJHQmhVVlR4cU1PZG5fTlgzWEpvZjVIalB6TzNEbXI5UDJUQUltbHYtdnNuQU9sUW1Eem80SzR4Ql9yRFVEZDlsSFIwRlZnaEMxYkJ5dG5KMVFwQ20zRUdWOHhtNVU3NER2eXVmSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Natalie Harp emailed Fed board demanding it bend to Trump. One director\u2019s response was brutal  The IndependentTrump blames the Federal Reserve for stocks slumping. Is he right?  CBS NewsFed\u2019s Waller Says He Read Trump\u2019s Email and Then Deleted It  Bloomberg.comTrump aide Natalie Harp emailed Fed board members to demand interest rate cuts  CNBCTrump brags that the economy is booming. His dire warnings signal that he\u2019s worried.  Politico",
-      "published": "Sat, 12 Dec 2026 17:28:00 GMT",
-      "publisher": "The Independent",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "What is neuralese? Why Microsoft is worried about how AI agents communicate  CNBCAI agents are inventing their own languages. Should humans worry?  NPRAI safety can't wait\u2014We need bold action now to protect the public  The Official Microsoft Blog\u2018Living on borrowed time\u2019: Microsoft president Brad Smith says an AI accident could hit critical infrastructure within 60 days  Fortune'Safety needs to catch up': Microsoft president urges action on AI risks  PBS",
+      "published": "Sun, 13 Dec 2026 14:48:12 GMT",
+      "publisher": "CNBC",
+      "tags": {
+        "players": [
+          "AI_Industry"
+        ],
+        "theaters": [
+          "Domestic_US",
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 3,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans\u2019 buying power - Fox Business",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Fed Chair Kevin Warsh says rate hike aims to protect Americans\u2019 buying power  Fox BusinessKevin Warsh Opens Up About the Economy  WSJWarsh Shrugs Off Trump and Delivers Strong Message on Inflation  BloombergQuote of the week: Inflation \u2018erodes people\u2019s sense of well-being\u2019  CFO DiveHow Fed chairman Warsh is viewing financial risk  Axios",
+      "published": "Sun, 13 Dec 2026 14:00:00 GMT",
+      "publisher": "Fox Business",
       "tags": {
         "players": [
           "Trump_Admin"
@@ -7162,45 +7042,19 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019 - Utility Dive",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VHREpadEF1U1B2Rnlwby1OMjJmVFRjV3d0UTJ0ZTlyaVJNbXAxS2d1SUI0SmNjRlpuNzQ5SkZGSkViOHBxN1c2RGtjUURpaFhEa0R4ZWhRdlA4bk9BTE9OX0oyTk4wVkVqM0NMQUlGV25mS3pDZ2tmSHZWS3dCOUd4Q3hrRUVsLXNIdV9tOFU5Wmk3XzRITzFhQ2hPTFhPZ3JTdUdjTTdFUVIzajZoak1XUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019  Utility DiveTexas Gov. Greg Abbott lost his job over $4 trillion of unbuilt data centers. His new audit exposes a lot more than missing customers  FortuneFor Texas Data Centers, Saving Water Means Using More Power  Bloomberg.comData centers could boost Texas energy consumption by 28% in 2027 \u2014 and triple it by 2032  The Texas TribuneTexas power demand could triple over next six years on data center boom, grid operator ",
-      "published": "Fri, 11 Dec 2026 18:19:55 GMT",
-      "publisher": "Utility Dive",
+      "topic": "TECHNOLOGY",
+      "title": "GTA VI metascore has gone down to 98/100 after 7/10 review, Zelda Ocarina of Time N64 remains No.1 with 99/100 - My Nintendo News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMDRfQ01kdUE3dVh3TExjZC1MaDlUMVNlejNJSmpBVVJndFItM3dJTFBvR3k5X0RCelZSdzFialQyRENQN2g0M3hTRGpTT2s4bThuY3lSeENfRGxrcnM2Y0hZY3V6SzAxTWZSb1M4NW1SS2lyajhFU0JoRVAyem1iZzNqWUd1ejdVeXF1ZzNQMEFVQktteXl6NXlGUGFITkxmSXhKbW14UkNSalRuNzdmVFRvcl95SloyT2J1QjlNRmtTYWU5LWZXZXZlQUlnYnc4Z3VCMGNJSjZ0NGZTVWFyYlZn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "GTA VI metascore has gone down to 98/100 after 7/10 review, Zelda Ocarina of Time N64 remains No.1 with 99/100  My Nintendo News\u2018GTA 6\u2019 Loses Its All-Time Metacritic Score Record Due To One Review  ForbesWho is Jim Sterling, the Jimquisition critic who gave GTA 6 a 7/10? A longtime independent reviewer  NacionaleInside the GTA 6 Review War: Bots, Sock Puppets and a Real Split  SubstackIt\u2019s Officially the End of an Era for GTA 6  Yahoo Tech",
+      "published": "Sat, 12 Dec 2026 19:03:47 GMT",
+      "publisher": "My Nintendo News",
       "tags": {
         "players": [
-          "China"
+          "Altman"
         ],
         "theaters": [
+          "Domestic_US",
           "Dead_Internet"
-        ],
-        "incentives": [
-          "Compute_Control"
-        ],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves  The New York TimesStellantis Scraps Sale of Canada Plant After Striking Deal With Government  WSJStellantis reverses sale of idled Canadian auto plant after shifting Jeep production plans to US  ABC News - Breaking News, Latest News and VideosStellantis Ontario plant job guarantees still unclear as new deal reached  Global NewsFor Canadian taxpayers, the $477M Stellantis deal may be a 'tough pill to swallow'  CBC",
-      "published": "Fri, 11 Dec 2026 18:38:08 GMT",
-      "publisher": "The New York Times",
-      "tags": {
-        "players": [
-          "Trump_Admin",
-          "China"
-        ],
-        "theaters": [
-          "Fortress_Hemisphere"
         ],
         "incentives": [],
         "relevance": 3,
@@ -7237,19 +7091,91 @@
       ]
     },
     {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Jerusalem Daily: Israelis protest new government",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+      "content": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot\u2019s new government.",
+      "published": "Sun, 13 Dec 2026 16:32:36 +0000",
+      "tags": {
+        "players": [
+          "Israel"
+        ],
+        "theaters": [
+          "Domestic_US",
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 3,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Should Israel be suspended from international basketball?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/should-israel-be-suspended-from-international-basketball?traffic_source=rss",
+      "content": "Palestinian basketball player Musa Khaled Musa has become the 1,023rd athlete killed by Israel since October 2023.",
+      "published": "Sun, 13 Dec 2026 16:02:18 +0000",
+      "tags": {
+        "players": [
+          "China",
+          "Israel"
+        ],
+        "theaters": [
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 3,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Iran\u2019s authorities defiant as US eyes squeezed Chinese oil exports",
+      "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+      "content": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
+      "published": "Sun, 13 Dec 2026 15:41:55 +0000",
+      "tags": {
+        "players": [
+          "China",
+          "Iran"
+        ],
+        "theaters": [
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 3,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNmLUJjUUJFcHdEVEVDQ3JFRWtFNEZRUHpXUTRRWnZNRXhNMmxsRExFMXhsZkVGeVk4STA3d2JNaFpYbmxydHI5MDBXMm9IOHJxVWF6LWNRUktuU21fY1RSMWJ4cVJVc1loeFdrUTVWVzEtNWlNY3VxaFY3cmxzUTVZbG8wMERUUmVmS3RPa2lHd2NwMzB6amllclUwSkXSAaQBQVVfeXFMTUkzcUdIMnk3bTFxTHQyM0MzMVFMU1hUU0ZBQ1VlNW1ncV9FdVVIcjhBYW11c25UZHZOQzFTaTQ0RXFFTFZoSFNBdVJUaXFTa1dGZXZqRUIwNkQwV3pnU3ZkODEtWGJGdWRrejdoSTFYWnk3aVN1N1JzUXFJeHlIdGctQ1RVcnZMeU04Tl9qMG5kX0h6RUNTM3Y1eUVfdlg4VUw5dEU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Canada clinches India trade deal with farm tariff concessions, investment pledges  CNBCCanada and India will cut or eliminate most bilateral tariffs, Carney says  BBCIndia, Canada announce trade deal: How do they each gain?  Al JazeeraTrump's tariff war fuels Canada\u2019s reset with India  PoliticoIndian Prime Minister\u2019s Feted Canada Trip Represents a Dizzying Diplomatic Reset  WSJ",
-      "published": "Sun, 13 Dec 2026 07:50:02 GMT",
+      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz  CNBCSee more headlines & perspectives on Google News",
+      "published": "Sun, 13 Dec 2026 13:40:33 GMT",
       "publisher": "CNBC",
       "tags": {
         "players": [
-          "Trump_Admin"
+          "Iran"
         ],
         "theaters": [
-          "Fortress_Hemisphere"
+          "Middle_East"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7263,11 +7189,58 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Escaped tiger captured in India after eight-day search - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2ZfclpqZ0FVem5EbGFNSmg0cVYyWXgzMDRfUzhTWFJUTV9FYXFPdEY0WmRNcXNoZGN2X0xsdjNWTE9yRWh2Wm5sS1FURDNVUmlRZld4YUFESlJFQlFmSjg3SzJMd2NEbVY1b1pkNUc0d2NZcHFIWlluVVNBbElQYUFkTER3S200bFpKdWp6VENLWmhXSlVHZGFtNk3SAaIBQVVfeXFMTXlwZ1B2QXp1MWtpRm1xamhDbzFic3VqeVVXd3RIVnJaVTZXZkFJa19xVEx3MHpndWNCNTY2ajE0WUFoc0xjRHF3Vktha0ozMVFSQU56dGY1Q2pqcTVPbmlhVzRfUDF2dHhTUWttQ1lYbTdMbmQ4U2l3Wl9rMGt2b09PZ1o1QVhOVkk2UFVtR2V1YUNJVE5Kdi1RUUpKLWhGblVn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Escaped tiger captured in India after eight-day search  Al JazeeraEscaped tiger recaptured alive in India after a week on loose  BBCRescuers capture elusive escaped tiger after a frustrating 8-day search in southern India  NBC NewsEscaped killer tiger, India\u2019s latest internet sensation, captured after days on the run  CNNTiger that escaped Indian zoo safely recaptured, minister says  Reuters",
-      "published": "Sun, 13 Dec 2026 07:09:26 GMT",
-      "publisher": "Al Jazeera",
+      "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news - AP News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Q21TbHNjVTMxUzBXdEZ2cngwTzVsemRaNFVZWFN6LVBhX2lfM1JBSUR0ZzRnWW9qcGFMMHJNWFVkdUJFOTFNcjdzWm5PQlR1Q2VfUEx1T19tMnBxUkdOVTJKZVFBWUtrdTY1aGI4ZmNrRExNOTFrS0xvZlU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news  AP NewsNew Israeli prime minister vows to establish inquiry on Oct. 7 attack security failures  CBS NewsNew Israel Prime Minister Gadi Eisenkot announces inquiry into security failures during October 7th attack  ABC7 Los AngelesNew Israeli Prime Minister Eisenkot to launch independent probe into October 7 attacks  DW.comA change of government, not a change of course  Israel Hayom",
+      "published": "Sun, 13 Dec 2026 16:25:00 GMT",
+      "publisher": "AP News",
+      "tags": {
+        "players": [
+          "Israel"
+        ],
+        "theaters": [
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says  ReutersSee more headlines & perspectives on Google News",
+      "published": "Sat, 12 Dec 2026 18:34:20 GMT",
+      "publisher": "Reuters",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Middle_East",
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Who is David Lisnard, the mayor of Cannes with eyes on the \u00c9lys\u00e9e? - Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSHh4blRpdVprSk5Nc0RsUm9EdWNmLXJHYnktVWlraURPdXZHLTFlWUJ3TzN3Ym10ZmVVMHhkQzBqTnJjOXpVT21tRXkwU2QxOW90R3AweTBkcDZLdHNQTzVwTXRSTDRfNDJENnBoNkQwUG9RR1FhQnpGREhzckowQ3YyQnRFLVRRZFBxZEhtSTdMVnBkYzFiM2ZCbm80SENKaGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Who is David Lisnard, the mayor of Cannes with eyes on the \u00c9lys\u00e9e?  EuronewsFrom the French Riviera, the Mayor of Cannes Shakes Up France\u2019s Election  The New York TimesMayor of Cannes emerges as wild card in polarized French presidential race  The Washington PostFrench right-wing presidential hopeful Lisnard calls for 'spirit of independence'  France 24French right-wing mayor to hold first major presidential campaign rally  Al Jazeera",
+      "published": "Sun, 13 Dec 2026 07:41:13 GMT",
+      "publisher": "Euronews",
       "tags": {
         "players": [],
         "theaters": [
@@ -7286,16 +7259,134 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Japan fans mourn death of Punch, the lonely monkey, with flowers  ReutersPunch, the Lonely Monkey Who Won Global Fame, Has Died  The New York TimesWhat We Know About Punch the Monkey\u2019s Death  National Geographic\u2018Like my grandchild\u2019: Mourners flock to Japanese zoo for Punch the monkey  NBC NewsWhat our grief over Punch the monkey tells us about ourselves  AP News",
-      "published": "Sat, 12 Dec 2026 18:06:48 GMT",
-      "publisher": "Reuters",
+      "title": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUWFXZVNGanFJcld2d0Uxb0IwU0twRl9EMTB0T1VFc1Y4dXBFZDlGeGhNRjhuYmdQYllQUUducTE2ekg0Z0xCbi1FZ1V5ZUtOeHpTdlcyNWY1VU8zcG16bkFvMjI1MjBoR0lFSW90d1ZtRE43Wjd5bkVMQmJGQkgwRUF0aHQ4d0RUcl92anZHVEZTUVc0UW5qc3dENF90bnJlMTJJZ1loSlVfTDVPaS02ZS1GLVZvVDB0bGk5VXFWeE1rWVNlN3JhcmR5cXdhdjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia  The Kyiv IndependentZelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine  BBCRussian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv \u2013 as it happened  The GuardianRussian strike on passenger bus in Ukraine kills at least 20, injures 11, officials say  ABC News - Breaking News, Latest News and Videos'Like a horror film': Ukrainian teacher",
+      "published": "Sat, 12 Dec 2026 13:51:54 GMT",
+      "publisher": "The Kyiv Independent",
       "tags": {
         "players": [],
         "theaters": [
-          "Indo_Pacific",
+          "Domestic_US",
           "Europe"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Cybersecurity researcher who hacked Harry and Meghan\u2019s passport details reveals grim reality - 7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS1lIc2xoeTNuM1pCa1NIN3B4dlEteElWTWEtVXpFdjlHd3BaamM0Zl9ma0FXVmJ0QV90TGFlcEFNWmlvc0Q3RTF3LWtYUWdUZFJBekllc3FCYWt6SUV4ZHU2NGdRLVkzLVpqWFRGMlQ2bWtaNVdpUTd4dkc4aFQ3RDhOb1hnSGthbzduc3p4Z1RYdWVwVmxjSjYydi03TjJkVGlUUTZhZmUtZnhjb0Z3RTlkV1A4MVZHRlJ4Zl9xalJMYnpVUnB0VVpHbTNNX3ZEZkRfaWJHNlNDUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Cybersecurity researcher who hacked Harry and Meghan\u2019s passport details reveals grim reality  7NEWSHarry and Meghan among millions whose passport data may have been breached  ReutersNigeria immigration system breach: What happened and what travellers need to know  BBCHack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders  The New York TimesPassport hacker says Harry, Meghan data exposed by decades-old flaws  NewsNation",
+      "published": "Sun, 13 Dec 2026 11:20:00 GMT",
+      "publisher": "7NEWS",
+      "tags": {
+        "players": [
+          "Genesis_Mission"
+        ],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Dutch Bros CEO says Gen Z and Alpha staffers don\u2019t want to be \u2018micromanaged by 1,000 little rules\u2019 - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnZHZHNIcWtzRmZycjZUejBhb1lLX2pFR3pEenp5RWE5bkVIa2l1N0QzOHlTaEtlclhEVVZMSGx0R1luVEpLVmR5WUw5TUl0Wlh6Zl95UzU1d3pLZnVFMW9KbmJiLXVsZ0pVc2R5OFMwbkd2ZkF0Z3BWS2E2cVY3Z19xOWtPdmhHVDZ1UGh0YUdRUUM2M1hn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Dutch Bros CEO says Gen Z and Alpha staffers don\u2019t want to be \u2018micromanaged by 1,000 little rules\u2019  FortuneUS coffee chain gets 7.8 lakh applications for 19,000 jobs, CEO reveals workplace perks attracting Gen Z  Hindustan TimesDutch Bros, which received 780,000 job applications for 19,000 roles, have an explanation for the intense  The Economic TimesDutch Bros got 780,000 applications for 19,000 shop jobs in 2025  MLQ.aiDutch Bros Draws 780000 Applications for 19000 Jobs  Demokratis.co.id",
+      "published": "Sun, 13 Dec 2026 09:05:00 GMT",
+      "publisher": "Fortune",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Fed's rate hike just made your holiday shopping more expensive - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYzVuSU90WmQyWGpibWpKa25IdThfa0w5WnN4MnFZUmRiZ3NZMXFISEQxYlFkUDhjNlVnMXZEMTNaYmtxLTloWEI1UDM4VGFxYVdLZ2xnOW0tVk1udDcwUEtRbnFKeS1CakFXa19FVEl4a2lWYkdDbEYyQkZQLS1zTVR0MVp1bGlSdkFmR0tVSk8yYzFKbjRpVGd3cGtyMUdoaFFoRVg2aHo2ZkR6YUFPaHlIbE5WWW9IUkdmVDR4NjZTbkVpbHdFV1hhRWkzTG96SFVpMEVXdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Fed's rate hike just made your holiday shopping more expensive  Yahoo FinanceCredit card bills might go up for millions: \u2018Unwelcome news\u2019  Cleveland.comCharting the Global Economy: Fed Signals More Rate Hikes in 2027  Bloomberg.comBusiness  The EconomistFOMC Summary of Economic Projections, December 2026  Federal Reserve Bank of St. Louis",
+      "published": "Fri, 11 Dec 2026 21:53:53 GMT",
+      "publisher": "Yahoo Finance",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Domestic_US",
+          "Financial_System"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "How Eric Trump Lost $1 Billion - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjg0b2dyRVg4ZVNNQ2h2czVZNnBtUHpsOTF5LXBPVHZ0cUI4c3pDWTZ6b0ZrV3VOTW1BOTdUZUhMVHN4T1NvTjhaMWFCcWZuWnZ6NENyVk53Ti1lYTQzRW5tNW9YX01uOFExMjc2c2dpbnVVOEc4V09FNm9WbUZHUV81R3ctbFBoa3Mw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "How Eric Trump Lost $1 Billion  ForbesEric Trump's American Bitcoin Stake Falls From $990 Million to About $20 Million  TradingViewDonald Trump\u2019s son Eric quietly loses $1.5 billion  21st CENTURY CHRONICLEA $1 billion loss rocks Eric Trump\u2019s fortune\u2014an 80% decline over 15 months, according to Forbes estimates  \u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062aEric Trump Lost $1 Billion. The Comments Showed No Mercy  www.mcgoo.com.au",
+      "published": "Fri, 11 Dec 2026 22:00:00 GMT",
+      "publisher": "Forbes",
+      "tags": {
+        "players": [
+          "Altman",
+          "Trump_Admin"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Indiana ATC says it will not enforce federal hemp ban - WTHR",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNYmI2VzlDWDNsem1fczE2cEFLUUh1SzkteXptWHBxNEI2T1dvUmFhRlBXdGxLUlJKSnF2TzRYRWcxNkdDRDhQUDJRSkhXZmFhajc4SW5yRmFTU0VlVFBTdjdrOXRzbndxS1I2TGtNdGo1RUZXN1ctQWtWSzlQcDBpb1FNdzlzN1NfaV9EbFQ0VGh1N0hNWWZQSTl5SXhfVFcxTjFUQXJ5TFNfOU12WmE0WEpHT1kwdEM5R1hBQllYdXJrMkZCMFUtNDBZNURyYzk3ZVlZR0lJWXpUdHZoVTRPeWlCQ1JOb1pRdFNMaGJWSW5FdlZUenc4V29IOUtodEg5NGZMOXhfYzl1NlozOUkxUEZoX0Zmc1VWT2s4Rw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Indiana ATC says it will not enforce federal hemp ban  WTHRIndiana not to enforce nationwide hemp ban  WANE 15Feds ban hemp-derived THC products, but California dispensaries say they're unaffected  cbs8.comEnd of THC drink sales affects Rhode Island retailers, hemp farmers  WJARBeshear signs executive order protecting Kentucky hemp industry as federal ban begins  WHAS11",
+      "published": "Sat, 12 Dec 2026 17:38:00 GMT",
+      "publisher": "WTHR",
+      "tags": {
+        "players": [
+          "Trump_Admin"
+        ],
+        "theaters": [
+          "Domestic_US"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7311,7 +7402,7 @@
       "topic": "BUSINESS",
       "title": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? - MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWldLeGxXQ18xMnkxcXVpS1hJRnFUYU5PbmVuUGtSUDBnN3p5a1hDdjhtQlBlRVlDVGVURUpLa1kyNDhLbVJFS3UyYVpxUnhGMld5M1RZTFZIek5DUjdQZ3hiVDVNWnFVMjVZLVBid1RjNF9JT1MtQk0wLVh4ajZ5NzJmdHpTRUpjaUtodzIyRG45TVF1SmhPc0RYUXVfaWE3eHM4ZE9rejR5aFktV0xjVmo5YlVueTEzOF9Yby1mSldua0U4NlM4?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?  MarketWatchCapitol Hill Now Has Trump Administration in Its Sights Over Nvidia  WSJTrump\u2019s Bet on Huang Is Souring Before Our Eyes  The AtlanticHouse Intel members left unsatisfied as Huang changes up briefing tone  The HillNvidia\u2019s Bid to Allay Security Fears May Hit Its Customers  The New York Times",
+      "content": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?  MarketWatchTrump\u2019s Bet on Huang Is Souring Before Our Eyes  The AtlanticCapitol Hill Now Has Trump Administration in Its Sights Over Nvidia  WSJHouse Intel members left unsatisfied as Huang changes up briefing tone  The HillNvidia\u2019s Bid to Allay Security Fears May Hit Its Customers  The New York Times",
       "published": "Fri, 11 Dec 2026 20:31:00 GMT",
       "publisher": "MarketWatch",
       "tags": {
@@ -7333,18 +7424,17 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Iran War Could Usher in a New Energy World Order - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Iran War Could Usher in a New Energy World Order  The New York TimesSeeking new fossil-fuel imports after Hormuz \u2018like Stockholm syndrome\u2019, says IEA\u2019s Birol  Carbon BriefHow the Strait of Hormuz Crisis Rewired the World\u2019s Energy  The National InterestElectrification and Renewables Advance but Not Fast Enough: Key Findings from the IEA's World Energy Outlook 2026 | Column | Renewable Energy Institute  \u81ea\u7136\u30a8\u30cd\u30eb\u30ae\u30fc\u8ca1\u56e3The Iran War Proved America\u2019s Energy Security Is Moving Beyond Oil  RealClearEnergy",
-      "published": "Sat, 12 Dec 2026 10:01:04 GMT",
-      "publisher": "The New York Times",
+      "title": "\u2018Unusual\u2019 cyber activity disrupts health insurance marketplaces in multiple states - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRaV0hyUmlSNTVVMWZxVHNQZUtxSWhQYjFwTG1mZFI2N3FYUjJTRjItZEJpRi1IaUU3am10SGYyWjM0cG9iUDFCN29XOFhSajZObUdib0Y5UG5OQXNRZy1OdTIydjJ1cFA2b3NBQ0NuYXBQRWU5VEg3QVNkeGVSOGpOMGpKazNfbUZuUEx4SzdTRkUwMzFYMktsU19COHZvSHZkVV9FejNRT1dsZDhROGZLVmZTc3p3V05V?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "\u2018Unusual\u2019 cyber activity disrupts health insurance marketplaces in multiple states  NBC NewsExclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States  WSJPennsylvanians have until Dec. 22 to enroll for Jan. 1 Pennie coverage  WGALMultiple states take health insurance marketplaces offline over \u2018unusual\u2019 cyber activity  The HillIllinois extends health insurance enrollment amid \u2018ongoing' outage affecting multiple states  NBC 5 Chicago",
+      "published": "Sat, 12 Dec 2026 20:32:00 GMT",
+      "publisher": "NBC News",
       "tags": {
         "players": [
-          "Iran"
+          "China",
+          "AI_Industry"
         ],
-        "theaters": [
-          "Middle_East"
-        ],
+        "theaters": [],
         "incentives": [],
         "relevance": 2,
         "source_owner": "gnews",
@@ -7356,15 +7446,15 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Indiana not to enforce nationwide hemp ban - Fox 59",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9odFFwWHlMSlh0WkN4TGVuQ1FTdkt1dHA3SzVVSDJLZFNkTHFuTmhFcmk0amN2c1UtRDBhNlF6bVY0b2JscUU3UWlsc0VtT3U0bHR0RnoxWVVWc2pmZnlRYkV4SjZYQWZOb0NIZjZKVzhpOFZFUExaOUhudjY4YUXSAYQBQVVfeXFMT1BDYTJrS3g4cW5fZnhnU3g2anRUcHJCR05EZlFVNWsyQTFDR3NMdS03S3MxY1JnYVg3Tml2ZTMyZVlTczNnVmJvRFAtUUoyN1VtWmxjSXBMSzdVNEtiSDFHRnh2UDBBaHlCYUlvZVBub2pCaTVDcFF5aUV4VGxfN2lONndN?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Indiana not to enforce nationwide hemp ban  Fox 59Feds ban hemp-derived THC products, but California dispensaries say they're unaffected  cbs8.comWhat does the announcement that Texas won't enforce the federal hemp ban mean for THC businesses?  KERA News Breakthroughs'It essentially ends our business': New hemp law forces smoke shops to clear shelves  WTAEBeshear signs executive order protecting Kentucky hemp industry as federal ban begins  WHAS11",
-      "published": "Sat, 12 Dec 2026 16:20:54 GMT",
-      "publisher": "Fox 59",
+      "topic": "TECHNOLOGY",
+      "title": "I Tried Google\u2019s Nano Banana 3\u2014and AI\u2019s Editing Era Is Officially Here - WIRED",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmVXOUwwZHJBdmRmZmtDTURVMldMQW9OS00ycVkzS2s2MldYYjRlNHBiNDNoU3owYXNNc0d2NThmT3RxbGJHQWc1RmtHQ2NMSjFTZjlJdks4alZRMnloTmkyNUtzUnhaYWM0WE9MMElXR2lqOGZKbnQ3TnQwWExfQ2RxXzg2VENTYmtkTklYZFFMNXZrMTlUQTktZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "I Tried Google\u2019s Nano Banana 3\u2014and AI\u2019s Editing Era Is Officially Here  WIREDDeveloper's guide to Nano Banana 3  Google CloudI Tried Nano Banana's 3 AI Editing Tools to See If Gemini Can Really Replace Photoshop  LifehackerGoogle unveils Nano Banana 3 image model supporting transparency and layers  Ars TechnicaNano Banana 3 brings precise creative control to your images  blog.google",
+      "published": "Sun, 13 Dec 2026 11:30:00 GMT",
+      "publisher": "WIRED",
       "tags": {
         "players": [
-          "Trump_Admin"
+          "China"
         ],
         "theaters": [
           "Domestic_US"
@@ -7380,17 +7470,89 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "5 Questions About The Economy & The Fed - A Wealth of Common Sense",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTXhNbHctREZRc3U1WUMzWF9jbS1WWUpWeWlsYUxzYVI2WkhyUlFCanRtQUFSazFDX1diaWdJYUJIZ1FXdXdpSkdIYWJ2MmcwemFiRUhBRkJoOW5tbEFFQ0lwbDFqWDVMRDgtSm5FZlB5X2xxcGIxb21GNnMwZmZlcjA5X3RVZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "5 Questions About The Economy & The Fed  A Wealth of Common SenseFOMC Summary of Economic Projections, December 2026  Federal Reserve Bank of St. LouisFed's rate hike just made your holiday shopping more expensive  Yahoo FinanceCharting the Global Economy: Fed Signals More Rate Hikes in 2027  Bloomberg.comBusiness  The Economist",
-      "published": "Fri, 11 Dec 2026 21:30:14 GMT",
-      "publisher": "A Wealth of Common Sense",
+      "topic": "TECHNOLOGY",
+      "title": "Wordle today: The answer and hints for December 12, 2026 - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15d1ltS3htc3YyVnhyNGhyeC1wOC10SXRaaEE0YmQxZFRKb1YtaVY2WTJZdENJR2NER0xjVW5QU3NYVTZfd0FvZWNDdEpFMkVUc05oNHFlNHFNbW5qb2ppZml5d2VwS2RIenZHblpYc0paRkFJeEpUdVllTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Wordle today: The answer and hints for December 12, 2026  MashableToday\u2019s Wordle #2003 Hints, Clues And Answer For Sunday, December 13  ForbesNYT Wordle Today #2002: Hint and Answer for Saturday, December 12  Parade MagazineI\u2019ve played Wordle every day for 4 years \u2014 to celebrate puzzle #2,000, here are my all-time top 5 tips  Tom's GuideWordle hint and answer for Friday, December 11  Rock Paper Shotgun",
+      "published": "Sun, 13 Dec 2026 03:26:31 GMT",
+      "publisher": "Mashable",
+      "tags": {
+        "players": [
+          "Altman",
+          "China"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU1l2M2w2YnpuRWtONUdROEN3MGpPdlVMZ0tVWUotX1BCdWFfbHJ5c29JV1ROc0JfQmpndnlaYmlEdGhOWlcybDFORmdkcFNpQ0FTaGNTQ2g3Yk12R3k5d3NLSDhqemVNLWlROG02SkdobGFDTUJxbHZHV2x0c2JqM3F4NFdEMEtkYjFXdDhZTm15MGpoM25ydEgxT3JtbmhpNEduR01HdE9NaEVN?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Researchers found that video games like Tetris can hinder AI cyberattacks  TechCrunchAI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond \u2014 fake admin keys slow attacks 2.5x and cut success by 21%  Tom's HardwareTricking offensive AI agents into wasting time playing video games could slow their attacks  Help Net SecurityAI-powered cyberattacks can be disrupted by Tetris, Breakout  BleepingComputerResearchers derailed AI cy",
+      "published": "Sun, 13 Dec 2026 15:00:00 GMT",
+      "publisher": "TechCrunch",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [],
+        "incentives": [
+          "Compute_Control"
+        ],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa01Oekwta3J1YzduT2Q3dXRFUklDRnc2Nmlacm1veWhhTEtaOGxwREFNMkdnVmE3bUZwLU1Vd2NjQnhEcTNrc0l3a2xNdnczWGZaclAzZ0xKbDRrelpSUDBIdGtGOHFiSFFhcWkwbEpZdHZ0VEF3WUVtUEs1TkMtZGNR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access  The Hacker NewsExploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET  HuntressMicrosoft issues emergency fix for critical flaw under active attack  ReutersCVE-2026-142748: ASP.NET Remote Code Execution Vulnerability  wiz.ioCritical Windows vulnerability is under mass exploitation by a hacker free-for-all  Ars Technica",
+      "published": "Sat, 12 Dec 2026 10:10:00 GMT",
+      "publisher": "The Hacker News",
       "tags": {
         "players": [],
         "theaters": [
-          "Domestic_US",
-          "Financial_System"
+          "Europe"
+        ],
+        "incentives": [
+          "Bifurcation_Signals"
+        ],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Sega wants you to pick which of its classic series should get the Sega Universe treatment next year - Eurogamer.net",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TNlZaUWNNMEo0aWkyZUNzbEF6VDlyOFZPeEw2U0FqeGgyVXlXbGRSaU9QUVhiUDViUkZYdXlhelg5RU5ITVRWUzF0bzJsWk4wWHdUNy1tblJJaElPcFJROWYtR29hbFRZY0lLVDlPNUUydw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Sega wants you to pick which of its classic series should get the Sega Universe treatment next year  Eurogamer.netSega wants players to vote on what franchise to bring back in 2027  The VergeSEGA Universe Poll: Vote on 36 Classic Games for 2027  Game News PlusSEGA polls fans to see which franchises should come back in 2027, Shenmue, Skies of Arcadia, D, and House of the Dead listed  TweakTownSEGA Universe 2027 Vote: How to Vote and All 36 Games  Digital Boom",
+      "published": "Sun, 13 Dec 2026 13:04:20 GMT",
+      "publisher": "Eurogamer.net",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [
+          "Europe"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7403,15 +7565,15 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Why Rivian CEO RJ Scaringe bet that winning in self-driving will be the key to winning in electric vehicles - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fVTY3T1ViWUx3dGltMC1wZ0ltRjZqODl4N1BLblFpZlFoVU5GTjNITGJfNlU3aVVxZFluZ0xmQkk0d2JjS003UXU0SUFubkJzODVxYlNQUW1Lb2Fmd1loUGZjc2I?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Why Rivian CEO RJ Scaringe bet that winning in self-driving will be the key to winning in electric vehicles  FortuneRivian\u2019s Point-to-Point autonomy is shockingly close to Tesla FSD  ElectrekI tried Rivian\u2019s Tesla FSD challenger. I'd choose Tesla, but Rivian's progress is impressive.  Business InsiderCan Rivian\u2019s adventurous spirit survive the robotaxi era?  TechCrunchRivian Had Its Big Autonomy Day. Here's What We Learned  InsideEVs",
-      "published": "Sat, 12 Dec 2026 12:20:00 GMT",
-      "publisher": "Fortune",
+      "topic": "TECHNOLOGY",
+      "title": "HP OmniBook 5 14 (Intel) Review: Premium Perks at a Bargain Price - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jY25Pem1uY1l6VmZONWZSbGZ3WXdLcE55QmdJZVU3c0VlTFVmSUlmZDdSRUtyOTJPSVZqZTFEeHlBbDNMSjE5YmRoOTM3Y1VGRGlUVmlHQmlGU3ZzTXlpSEtR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "HP OmniBook 5 14 (Intel) Review: Premium Perks at a Bargain Price  PCMagHP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of battery life in a 2.6-pound package  Tom's HardwareThe HP OmniBook 5 14 sets the bar for how to make an affordable Windows laptop  How-To GeekHP OmniBook 5 AI 14-mh0000 Review  MyFixGuideHP OmniBook 5 14 review: 11 hours of battery for under $900 is great. I just stumbled over the minor bottlenecks.  Digital Trends",
+      "published": "Sat, 12 Dec 2026 21:00:13 GMT",
+      "publisher": "PCMag",
       "tags": {
         "players": [
-          "Musk"
+          "China"
         ],
         "theaters": [
           "Dead_Internet"
@@ -7427,15 +7589,38 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "China summons US automakers over US bill seeking to ban Chinese cars; firms' support for protectionism exposes double standard: expert - Global Times",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tU3FyWVJwclRDZmo2ZFI2MUxxODg4YmNiM2dNREJVVGluYlhNTHU3Q2ZGYUNyUGVUaWdLeVZ5ZEhDcUg3STRJeF9OcEVNZUtKNGJFc2JUeHp4Z1JPdU1ZSEJ3?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "China summons US automakers over US bill seeking to ban Chinese cars; firms' support for protectionism exposes double standard: expert  Global TimesHouse Votes to Ban Sales of Chinese Cars in the U.S.  The New York TimesSharp words on Senate floor as Chinese car ban is again blocked  Roll CallWhat\u2019s the purpose of banning Chinese cars?  NoahpinionChina Warns US Automakers Including GM Over Proposed Car Ban  Bloomberg.com",
-      "published": "Sat, 12 Dec 2026 12:06:00 GMT",
-      "publisher": "Global Times",
+      "topic": "TECHNOLOGY",
+      "title": "The Galaxy S27 Ultra Has A Price Problem, Samsung\u2019s S27 Pro Is The Answer - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0JBX0ZnbGl4RmhyMkxlaVBaTUZFZVBUMGc0U3JKazE5MHkxM01sUm9QSWZaWE9vSjBXRHl2bFpBSndlVFNIY0J3SlBzQ2dIeThXUy1DQlU5N3ZUNnRtRGlVdGZxdzI0aTB6VHVqWmNiNUdpRm9WVmp3MWEydzhXMGVhcXFCc0lmZkFhdGMtQTlfQTZVZFZETVB3dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "The Galaxy S27 Ultra Has A Price Problem, Samsung\u2019s S27 Pro Is The Answer  ForbesSamsung Galaxy S27 Rumors: Here's Everything We Expect to See  PCMagPrivacy Display on Galaxy S27 Ultra will be better in two major ways compared to Galaxy S26 Ultra  PhoneArenaSamsung hits big undo button to bring back 128GB for Galaxy S27 series, leak says  9to5GoogleThe Galaxy S27 Ultra is tipped to cost more, months after Samsung raised the S26 Ultra's price  Techish Kenya",
+      "published": "Sat, 12 Dec 2026 16:45:17 GMT",
+      "publisher": "Forbes",
       "tags": {
         "players": [
+          "Altman",
           "China"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "BepiColombo orbiters successfully separate at Mercury - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkR5emJKVlF6Z2JCQmNsYzlOWWRTWDFQNloyaU9Eb2gyajdqTkRaY284QnNOSU5NM1ZyLUNhRXlhaDY1NDVGOVZTQ25iVENZSmtpWWhubFQyQzY4NzlOY3ZwNEhuRHB4Y3BjY1VNUG1zZmdvczZtdktmYXk2Qzc3bUJDclVmaXVNZFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "BepiColombo orbiters successfully separate at Mercury  CNNArrival: BepiColombo becomes first two-spacecraft mission at Mercury  ESAAfter eight years in space, two spacecraft make history at Mercury  Science DailyAfter 8-year journey, a pair of probes can start unlocking Mercury\u2019s mysteries  The Washington PostSpacecraft snaps a selfie with Mercury's north pole | Space photo of the day for Dec. 9, 2026  Space",
+      "published": "Thu, 10 Dec 2026 11:50:44 GMT",
+      "publisher": "CNN",
+      "tags": {
+        "players": [
+          "Altman"
         ],
         "theaters": [
           "Domestic_US"
@@ -7475,6 +7660,30 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
+      "title": "Astronomers spot two supermassive black holes in close proximity - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1ZlZHRrMy1EaWU0WXNSMkJ1NW1WWEpuNi1Kc2JXUE5ORXJlMUw5MTZCWmZYbTV4RlBpQkxTNFhRWEpJVC1NZmtIY0E1eHB1dk9uRFpYd2ZPNWZiT1czWFVFdTB6RXljcjgtZkFxamRrT3dEWENqU0tzUGRoOWo4OFMzQVlyeXpsNl9MSlJnZkxxUi01aGF5Y2FMZXJRVml1YVBCYTJfWTg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Astronomers spot two supermassive black holes in close proximity  ReutersAstronomers discover a record-breaking pair of supermassive black holes  Science DailyAstronomers detect two supermassive black holes on a possible collision course  CNNClose Black Hole Pair Confirmed by Chandra  NASA (.gov)Chandra confirms an ancient black hole pair\u2014but don\u2019t book the merger yet  Digg",
+      "published": "Fri, 11 Dec 2026 11:11:45 GMT",
+      "publisher": "Reuters",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [
+          "Financial_Consolidation"
+        ],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
       "title": "NASA\u2019s Mars Odyssey orbiter runs out of fuel after 25 years - Ars Technica",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGp6MHNrdmVUN1Ixbm1YMWRXYUFXRGZ0bHU1MjA2UF9vSEpHanVoZmhJRjlMTF9pMF9YdVBjTTN2SmpJdVNla1ZpMDNONDBmWWlfc3hwUWg2cTBSZ0taUWFYY21qLU9mQlB4MXlja3QwZ3g1LWRCUExNUG15VU9mQkc0MUVZOTM5VkhPZWVsdC1zMTZON1kyMw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "content": "NASA\u2019s Mars Odyssey orbiter runs out of fuel after 25 years  Ars TechnicaNASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet  SpaceNASA bids farewell to Mars Odyssey after a quarter-century in orbit  The RegisterLockheed Martin Celebrates Record-Breaking 25-Year Mars Odyssey Mission  Nasdaq2001 Mars Odyssey Ceases Operations  Astrobiology Web",
@@ -7498,66 +7707,17 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "This \u2018immortal\u2019 jellyfish can escape death \u2014 now biologists know how - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MLU5SdUdwQ0VMS2xCSlBaOFhibW1HVnVIX3lwNUo3M1hSWEVjX2l1NGxUY3NGNzVtNEQ0c0hNdXBXR1dXWDVsMHBmQ0ZVVWZfdkowcG1lb0xXclRXSEFz?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "This \u2018immortal\u2019 jellyfish can escape death \u2014 now biologists know how  NatureImmortal jellyfish use novel cell transformations to escape aging  News-MedicalScientists Map the Molecular Mechanics Behind the \u201cImmortal\u201d Jellyfish\u2019s Life-Cycle Reset  YahooHow the \u201cImmortal Jellyfish\u201d Rewinds Its Age and Builds a Brand-New Body  ZME ScienceRussian Researchers Identify Gene Pathway That Controls Reverse Development in the 'Immortal Jellyfish'  BigGo Finance",
-      "published": "Thu, 10 Dec 2026 18:05:27 GMT",
-      "publisher": "Nature",
+      "title": "Rogue Planets Could Be Motherships Carrying Life Between The Stars - ScienceAlert",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSE96Q2dwREg1OFlSeEpMb0NWNUhiMjJYNkFuYnRmQzNDZWNLb0w5Nk5lZTA5YmlnNlpUZWtIYW5USWN0WU96VkxBcGZvZC1UVDd4VlBzcy1zbkNmSGY0SC1jZTZEYjZINUFXcEdHUWFHOGJRWVZDZkhDcW5wckRWaEdaUnFvS3NvMXltejJ1RUFoTWY5R1ZWbnVsUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Rogue Planets Could Be Motherships Carrying Life Between The Stars  ScienceAlertRogue Moons: The Next Frontier of Habitability?  Universe TodayCould Life Hide on a Moon Orbiting a Planet With No Star? A New Paper Says Yes  Around Prague",
+      "published": "Sun, 13 Dec 2026 11:03:05 GMT",
+      "publisher": "ScienceAlert",
       "tags": {
         "players": [
-          "AI_Industry"
-        ],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "China\u2019s Tianwen-2 scoops up sample from Earth\u2019s \u2018quasi-moon\u2019 - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG03THVxak9obHhjTmE5WXlhakhZS1NrQ2dwMEJpS1FoNmZyMURqeEk1Y01ObDlZa2hxVmtFQTNGa2JtNnUzMTRRNWlnVVBPU2dsQVpwUlFpR1NjUThYekxlY1JCQ2VNeUEzRnR2YUcxSHgxN05hYU5uaUZ3bG1yUg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "China\u2019s Tianwen-2 scoops up sample from Earth\u2019s \u2018quasi-moon\u2019  CNNWatch a Chinese Spacecraft Scoop Up Bits of an Asteroid  The New York TimesChina\u2019s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo\u2019oalewa  Sky & TelescopeChinese Probe Collects Sample From Rocky Asteroid \u2014 So What's Next?  Universe TodayScientists observe a strange companion following in Earth's footsteps: a Chinese mission tries to find out whether it comes from our Moon  MARCA",
-      "published": "Tue, 08 Dec 2026 20:32:29 GMT",
-      "publisher": "CNN",
-      "tags": {
-        "players": [
+          "Altman",
           "China"
         ],
-        "theaters": [
-          "Energy_Markets"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Using Claude to find a new dwarf planet candidate in public telescope data  AnthropicClaude AI discovered a possible dwarf planet hiding in public data in just 5 hours  SpaceNew dwarf planet identified beyond Neptune \u2013 with a little help from AI  The GuardianClaude helped find dwarf planet candidate, Anthropic says  ReutersAI finds a dwarf planet  NPR",
-      "published": "Wed, 09 Dec 2026 07:24:46 GMT",
-      "publisher": "Anthropic",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Europe"
-        ],
+        "theaters": [],
         "incentives": [],
         "relevance": 2,
         "source_owner": "gnews",
@@ -7570,33 +7730,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "How AI deepfakes are being used against Arab women",
-      "url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
-      "content": "Arab women say they have few legal protections when deepfakes are used against them.",
-      "published": "Sun, 13 Dec 2026 12:04:01 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Dead_Internet"
-        ],
-        "incentives": [
-          "Forgery_Payoff"
-        ],
-        "relevance": 2,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
-      "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
-      "content": "Tehran seeks new markets and closer ties with African nations that have distanced themselves from the West, experts say.",
-      "published": "Sun, 13 Dec 2026 10:53:09 +0000",
+      "title": "Iran\u2019s FM makes historic Libya visit in push for African ties",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+      "content": "Iran\u2019s Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets amid a US naval blockade.",
+      "published": "Sun, 13 Dec 2026 16:41:14 +0000",
       "tags": {
         "players": [
           "Iran"
@@ -7616,10 +7753,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-      "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
-      "content": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-      "published": "Sun, 13 Dec 2026 10:33:18 +0000",
+      "title": "Israel FM Lapid says violent West Bank settlers are \u2018terrorists\u2019",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+      "content": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
+      "published": "Sun, 13 Dec 2026 16:39:22 +0000",
       "tags": {
         "players": [
           "Israel"
@@ -7639,18 +7776,18 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "US\u2019s Vance tells CEOs that \u2018era of globalism is over\u2019",
-      "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
-      "content": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
-      "published": "Sun, 13 Dec 2026 08:24:53 +0000",
+      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+      "content": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old &#039;ceasefire&#039;.",
+      "published": "Sun, 13 Dec 2026 16:07:42 +0000",
       "tags": {
-        "players": [],
+        "players": [
+          "Israel"
+        ],
         "theaters": [
-          "Domestic_US"
+          "Middle_East"
         ],
-        "incentives": [
-          "Bifurcation_Signals"
-        ],
+        "incentives": [],
         "relevance": 2,
         "source_owner": "rss",
         "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
@@ -7662,16 +7799,61 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine\u2019s exclusion",
-      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-      "content": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
-      "published": "Sun, 13 Dec 2026 08:07:36 +0000",
+      "title": "Six Colombian soldiers killed in attack near Venezuelan border",
+      "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+      "content": "President Abelardo de la Espriella vows to pursue those responsible as violence by armed groups escalates.",
+      "published": "Sun, 13 Dec 2026 16:00:03 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Fortress_Hemisphere",
+          "Latin_America"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Eisenkot takes over as autopilot strikes hit Gaza\u2019s shrinking \u2018kill zone\u2019",
+      "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+      "content": "Israel\u2019s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
+      "published": "Sun, 13 Dec 2026 15:35:31 +0000",
       "tags": {
         "players": [
-          "Trump_Admin"
+          "Israel"
         ],
         "theaters": [
-          "Europe"
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Iraqi foreign minister: \u2018Decision-making is coming back into Iraqi hands\u2019",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
+      "content": "Fuad Hussein says balancing relationships with Tehran and Washington is key to regional stability.",
+      "published": "Sun, 13 Dec 2026 15:12:09 +0000",
+      "tags": {
+        "players": [
+          "Iran"
+        ],
+        "theaters": [
+          "Domestic_US"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7774,11 +7956,33 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Death toll from Serbian blasts rises to 13, government seeks cause  Reuters\u2018As if an atomic bomb had hit\u2019: What we know about the blasts that destroyed a Serbian explosives factory  CNNDeath toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory \u2013 latest updates  The GuardianSerbia's security council meets as locals told to avoid site of deadly explosives factory blast  BBCDeath Toll Rises to 13 in Serbia Explosions  The New York Times",
-      "published": "Sun, 13 Dec 2026 10:21:54 GMT",
-      "publisher": "Reuters",
+      "title": "Death toll from Serbia factory explosion rises to 13; more than 1,700 injured - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFVUSmQ5QnBVc3lydG1DQ2Y5a2RjclNyU0FpLTNZb1QxQW95ZWh0aUN6Rmo4NzhFOTIzZlpmRWVyRzhEZFRmSkdkSy1tNzVsTXAxSmFmclhxVkNQVWtSS29JUGJLX1RwM2dKX1RoZlo1azZPeXFXQnlBaDYxV3E2c1FRVFdkMUpJTGt4S3duRUJVaUpwbXVfLUN1Y2Rfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Death toll from Serbia factory explosion rises to 13; more than 1,700 injured  The Washington PostSerbia explosion: Factory blast site 'gradually' stabilising but cause not confirmed, says interim president  BBCSerbian Factory Blasts Fit a Pattern of Mayhem  The New York TimesWhat to know as Serbia investigates deadly blasts that destroyed an explosives factory  CNN\u2018As if an atomic bomb had hit\u2019: What we know about the blasts that destroyed a Serbian explosives factory  Yahoo",
+      "published": "Sun, 13 Dec 2026 17:17:15 GMT",
+      "publisher": "The Washington Post",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Domestic_US"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Pope Leo\u2019s First Cardinal Picks Include New York\u2019s Archbishop - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDlzM1NiR0RKa004SEJwSjB1dXpYdVNKRVYyYm9JbE9yZmlYMER6NUZHUVZycWJfS0trZ3JyV0dYSldrSzBGX1NPakJjU3NuMzZQcXhVTFpWMFRzS0VoTHFKdkE0N3g0ZkdWamhNWWw4N1lPR1AzZ1dSZl9xRkN5NGdzb0lZbTVLVzZUcDJ3U21aZlRBckRZ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Pope Leo\u2019s First Cardinal Picks Include New York\u2019s Archbishop  The New York TimesNew York Archbishop named among Pope Leo\u2019s first new cardinals  NPRArchbishop of Westminster Richard Moth to become Cardinal  BBCPope Leo XIV to create 7 new Cardinals in February  Vatican NewsPope Leo to appoint first seven cardinals of his papacy, including New York's archbishop  Reuters",
+      "published": "Sun, 13 Dec 2026 12:34:56 GMT",
+      "publisher": "The New York Times",
       "tags": {
         "players": [],
         "theaters": [
@@ -7796,11 +8000,33 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Ukraine hits back on battlefield while suffering under Russian strikes  ReutersUkraine Sends Russia a Ballooning Butcher\u2019s Bill  Center for European Policy Analysis (CEPA)Military analyst Michael Kofman: Not only has the front line stabilised, Ukraine has gained much of the initiative  \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430Ukraine\u2019s Army Chief Sees \u2018No Sense\u2019 in Negotiating With Russia  The New York TimesRussian Offensive Campaign Assessment, December 7, 2026  Institute for the Study of War",
-      "published": "Sun, 13 Dec 2026 09:25:54 GMT",
-      "publisher": "Reuters",
+      "title": "A Year After Bondi Massacre, Australia Struggles for Unity - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWW5WOE1yUTVLNHRvZ1pHRGxOMENIcFJlM2ZDWHRwS2VVQzBOODJXTjJndFl5ZUIwaUVDNlozcmxzOVVrVGxmdFVJTER1VW5hbU9sZFFwZzkzaUdpZ2F2akRaZHkyVk96ZlctUjBOVXFVLWxiTG9rdVBRWkh0ei1QWXIzWG16NEtiVUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "A Year After Bondi Massacre, Australia Struggles for Unity  The New York TimesFor Teenage Hero of Bondi, a Year of Recovery and Rediscovery  The New York TimesPaddle out, stand together, light a candle: how Australians can mark a year since the Bondi beach terror attack  The GuardianThe secret courage of Australia's Bondi shooting hero, one year on  YahooHow Australia Responded to Bondi, One Year On  Quillette",
+      "published": "Sun, 13 Dec 2026 07:05:42 GMT",
+      "publisher": "The New York Times",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Financial_System"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Far-Right all-male Cabinet shows Germany\u2019s growing polarisation - ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmUxUGttdjhxVEJ2azhIYUZXV2huRGxHQnEzQ05SNVlnU2dsOU05ZUhWVVVGdkFENDhoeEJHUmNBZG50SHN0eGZSdU9oSGYxUHpyVld0SXlOOE1Yb0tNRlFDUVVDNGRySE4tem5PVUVnSHpUV0RYRWJaUVM2REp6Z1REb2xLREduVV9FTHl6UGptR1Njb2ZnR2ZtY08yd9IBowFBVV95cUxPRnl0NnRXYUY4TGd3dmRCRHdmQTdSYTIteDNUUFRUZUxfMzZ2SkF6aVBIU2p1bDZwYlNWN2YzNk1sRlR2ZTBVSGM1YzdkX2FELWQwLW9GUHRMSXNfNjk4b1hsMWRiaklWLTZVUE9Lc1U4QjZqaEx0R3N1aEU3a0stVVd6akNrWEczYi1KWjdJWHdQTHNxRDZ1dkZOQ3U0aEU5ODZr?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Far-Right all-male Cabinet shows Germany\u2019s growing polarisation  ThePrintGermany news: Anti-AfD protests draw tens of thousands of participants nationwide  DW.comWho Are the Leaders of Germany\u2019s 1st Far-Right State Government Since 1945?  The New York TimesPolitics  The EconomistThousands protest in Germany, days after the far right AfD's win in the state of Saxony-Anhalt  AP News",
+      "published": "Sat, 12 Dec 2026 10:16:59 GMT",
+      "publisher": "ThePrint",
       "tags": {
         "players": [],
         "theaters": [
@@ -7818,37 +8044,15 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Catalan separatist Puigdemont renews call for independence after return to Spain - France 24",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdkpaTVRLQVZ2Q3dNQnpvU0kxNmU5Y0xKeUJNcXFXZzFBWkFxR2c2cXJoZ01lUXY1cG5GTWdsWGswbHlCV2ktZXRTU1hWallLcVI1RXBXY05lWlZ2SWU5akNQLWxEd2x0MDVLR2lFb3V0cUw1TUNzY1ZmRHd1N040bnVzVVRMUXlYRFdldUQ1TzFmSW1TQzRmbzl1aDh0S2ozNzdOSXE5elV0RFFQLXlZZVR1N1Z4UDhvcEJZb2dUaw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Catalan separatist Puigdemont renews call for independence after return to Spain  France 24Catalan separatist Carles Puigdemont returns to Spain after years of self-imposed exile  CNNEx-Catalan president renews independence call after returning to Spain from exile  BBCPuigdemont returns to Catalonia. Can he revive its independence push?  Al JazeeraCatalan separatist leader returns to Spain after nine years in exile | Carles Puigdemont  The Guardian",
-      "published": "Sat, 12 Dec 2026 09:48:44 GMT",
-      "publisher": "France 24",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "\u2018They\u2019re not fascists\u2019: Some welcome AfD win in Germany, amid disdain - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUU0WEdpYlpra2t3cS1tUS1ZbFlhV01hbWNkdHBSV1hKdWtXNjZWNkFCTGhOdmE5UWduVFRmY3hfcmswZTNYSmN2SU5fT1pRMHRCcmM0aHhYdmFxbjdWSmRhM3JJSm9UdTF4dGlJWWhKNFZlSV8tSWc3YVFSeUdmMVhRTXdieldibmRZNVhyck9jWS1GZm9IeFZfUVFmY1VXS3BWMFd4NjdZd9IBrwFBVV95cUxQQmM3T2d3WEY2cThnSVFkTzZIX1k1REJYLWNBbE9OWEVkMjliNnE3NXlGbjBRUVA3UC1RRk9XZHkwZHh3dFJTbWhSRGliUFE1ZGlPc09sb0NzcGVnR2Fwc2swVUllNEdkREZiVEg2U2I3c21ORHUxdlptcGNBTXZIbEVIZ2hJcUY2U2Q3OWxpZmhtZ0pnUVBlNlN2V3RMUnFuSHZxNVB1TXJQOC1CS2Nr?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "\u2018They\u2019re not fascists\u2019: Some welcome AfD win in Germany, amid disdain  Al JazeeraGermany news: Anti-AfD protests draw tens of thousands of participants nationwide  DW.comWho Are the Leaders of Germany\u2019s 1st Far-Right State Government Since 1945?  The New York TimesThousands protest in Germany, days after the far right AfD's win in the state of Saxony-Anhalt  AP NewsPolitics  The Economist",
-      "published": "Sat, 12 Dec 2026 11:25:08 GMT",
+      "title": "Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSE5xWGU0dkF1dWhyQWZ6WWxRUjdrUGdkQVZxMmxvdFRlTUE4bDlhQ3JHNEJqY1oyMEhKdlB1YXpkVDNYSlQzMmlHMVFaY1hVa2NrWm1DeW83TnBvWmRmdF94dldaRWhQUTZVMkQ3SVdrOUF4R2dBeThjZ0V3cjliem1TaHFJRWJQQnlxdWg4OGRfT0cyZkhXbjJhZHprVHfSAaQBQVVfeXFMT0EyTTk4UTN2akxXbVFtZmduQ3lYVXhlSnRMc05sUWhIMGRuU0ROZ2RRT1VVMVhLaUNrVHpFSTdPbENXZzdPcm9PaC1XNV9zX1pzRWdselN6SkZIYlhyVnBZc2dEcFlMVEpUNENGTGdrbkRKRkZGdlpLVkxjNDdFcTBpN19RZ3I0aGRUTmVWRTVSMGFMRmhDSjJSNTBKQkxjZkttTDg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Mourners pay tribute to Punch the lonely monkey in Japan  Al JazeeraPunch, the Lonely Monkey Who Won Global Fame, Has Died  The New York TimesPunch the monkey dies at Japan zoo while being treated for suspected parasitic infection  ABC News - Breaking News, Latest News and VideosWhat We Know About Punch the Monkey\u2019s Death  National GeographicWhat our grief over Punch the monkey tells us about ourselves  AP News",
+      "published": "Sat, 12 Dec 2026 11:09:02 GMT",
       "publisher": "Al Jazeera",
       "tags": {
         "players": [],
         "theaters": [
-          "Europe"
+          "Indo_Pacific"
         ],
         "incentives": [],
         "relevance": 1,
@@ -7864,7 +8068,7 @@
       "topic": "WORLD",
       "title": "Anwar hails China\u2019s \u2018fairer\u2019 trade as Malaysia opens a major Beijing-backed rail link - AP News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3A0QVBLLUpPLWFaQWdvZ2RjUm1sRVNLcHpWMnJTSlYySVB1UzJTWGlxN2lfY0JHUl9tRTV1MWp3aFdlN3JkUDhZa2otUHdoMlNpVWw0YUU0QnpDUU4wOEl5clhMZWxGLTlYc3Y2azRRbGhVSUp6VTdNQi1QbDlSb054cWd0SHpzSnhCdTYzbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Anwar hails China\u2019s \u2018fairer\u2019 trade as Malaysia opens a major Beijing-backed rail link  AP NewsMalaysia\u2019s China-backed US$18 billion East Coast Rail Link takes maiden trip  South China Morning PostChina-built East Coast Rail Link in Malaysia to open first 519-km section on December 12  Global TimesAs ECRL opens, Anwar eyes new economic opportunities for rural East Coast communities  Malay MailMalaysia China Rail  Goshen News",
+      "content": "Anwar hails China\u2019s \u2018fairer\u2019 trade as Malaysia opens a major Beijing-backed rail link  AP NewsSee more headlines & perspectives on Google News",
       "published": "Sat, 12 Dec 2026 09:02:00 GMT",
       "publisher": "AP News",
       "tags": {
@@ -7884,37 +8088,15 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Ethel Caterham, World\u2019s Oldest Person, Dies at 117 - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWtGcy0yVUd5aWxzVzlDWjNRckdCeUozcGwwLUcxY2RsZ24yNTZ2YWF4WEpKWUxkRDZwRGlsUjFWYW1KbDVlRV9pMHYzU0dLUlFyVkk3eTVseVM4VTdmV3dNVUI3cnNTSlVlSmRJQm9xZ0I2dnNicUFlVE0zRUNydjFyQkx5UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Ethel Caterham, World\u2019s Oldest Person, Dies at 117  The New York Times116-year-old Pennsylvania woman officially confirmed as the world's oldest living person  CBS NewsA 116-year-old American woman is now the world\u2019s oldest person  The GuardianMeet Naomi, a Pennsylvania woman who is now the world\u2019s oldest person alive  FOX 8 NewsEthel Caterham, the world\u2019s oldest person, dies at 117 as title passes to an American  CNN",
-      "published": "Sat, 12 Dec 2026 22:37:02 GMT",
-      "publisher": "The New York Times",
+      "title": "How Mexico\u2019s 20-year-old war on drugs has made cartels stronger - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXFIVXJXbDA5cEsxU3laajFhSkJsYWNVaUY2SjlpZEV0OWZfQXdvY1k1cHZxUU5ZRHo4dThvRUJtb2RWTTRDR0txSkNfdUVBbkxsWEU4Sl85TFUwUEdzTGx5WEZ2NkNRcTdmbFZxb0dnejhkNTdpMmtENGNBM1FEbFAyMmhhQlhX?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "How Mexico\u2019s 20-year-old war on drugs has made cartels stronger  Los Angeles TimesSee more headlines & perspectives on Google News",
+      "published": "Sun, 13 Dec 2026 11:00:00 GMT",
+      "publisher": "Los Angeles Times",
       "tags": {
         "players": [],
         "theaters": [
-          "Domestic_US"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Belgian government collapses, Premier De Wever quits amid budget spat - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Belgian government collapses, Premier De Wever quits amid budget spat  NBC NewsBelgian prime minister resigns, government collapses amid budget deadlock  CNNBelgian prime minister resigns after failure to agree cost-cutting budget  The GuardianBelgium's prime minister Bart De Wever resigns after failed budget negotiations  BBCBelgium government collapses, PM resigns after budget talks fail  France 24",
-      "published": "Sat, 12 Dec 2026 15:14:02 GMT",
-      "publisher": "NBC News",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
+          "Latin_America"
         ],
         "incentives": [],
         "relevance": 1,
@@ -7928,14 +8110,14 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakxQSk9fNGlnZW1WSW5DMHRQa294YXI3cW85ZWRwZFVvWE4yWGQ4ZDBvaUNvR25rMGhYOUlUcDVuZ1hsWllQTDBDRGZkc0VmNVZfZC1hWkQyZHhjM2h4c3VuenFLYl9LcnNkN1hGRWJ5WjY3ZzBPNEo3WmJWajdjUVA5VG04a011aktuR2pKY2hMS1JNNXRIaV9QaUhUdU1zcU9SbTRYbjBiMFR6eW1JSHN5OHRHYk9HczhfZEFHT0VMRE0?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years  The Motley FoolPrediction: SpaceX Stock Will Be Worth This Much at the End of 2027  Yahoo FinanceSPCX Stock Price Struggle Near IPO Price Despite Strong Earnings  CoinpediaOpinion: SpaceX Is \u201ca Neocloud With a Rocket Launcher Attached,\u201d per George Noble. Here\u2019s the Downside Scenario  TIKR.comQuestions to ask yourself about SpaceX before you invest in SPCX stock  AZ Big Media",
-      "published": "Sat, 12 Dec 2026 16:49:02 GMT",
-      "publisher": "The Motley Fool",
+      "title": "2027 Will Be Unlike Anything We\u2019ve \u2018Ever Seen\u2019\u2014Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price \u2018Game-Changer\u2019 - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVXExZS1fdjdhRWVwSWRNbXRhMjZFbEktTkJvYnlETHBXT2xkMncwOUVHazVPblhIZUtLbF9YTEhpeUVlbGF4c2xsbHFGYU1rYmh1cFIwbEdKVXNSd0x2OUhMU0d2dHNjVDhZZGRzZTZUaWhxaTlZQk1UeklmYmJ1QlhVZzd6OHdoYVZMaVZFbWhhdGVOT19LUzRQNWdrU3RET25YaWxDUTlQbVVSYmxHQ1VYbGdtV3k1TmlLNU05cEloOENSQ0FjSFR2WWwtbGZFaVpqaUVXQjB4ZjFPZExMd1pNSl9YbU5NeEN6UEY4YXlxMHNreS1rYVFBdUJxMVZkZG44cHprMTE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "2027 Will Be Unlike Anything We\u2019ve \u2018Ever Seen\u2019\u2014Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price \u2018Game-Changer\u2019  ForbesCrypto and private equity could come to your 401(k) under new Labor Department rule  NPR401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers  CNBCPrivate Credit Seizes on 401(k) Boost to Move Past Bruising Year  BloombergYou Don\u2019t Need Private Markets to Be a 401(k) Millionaire  Morningstar",
+      "published": "Sun, 13 Dec 2026 12:18:50 GMT",
+      "publisher": "Forbes",
       "tags": {
         "players": [
-          "Musk"
+          "Altman"
         ],
         "theaters": [],
         "incentives": [],
@@ -7949,34 +8131,12 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVBEWXV1NGdHUmhvWXcxQlhSbFdTeE9KWUNhTE1VZ3RjelhiMlNJbFIwWnJVMGtJOUhLNlJRUTBZYmtwejljcGN4UnpKZWZlUVQxQkk1N0dzNUJtWFEycVVZbDNlOFBTaDYzRUxLaU9YZkRuWmIyV1hMOTlGa282S1RTRHFMVjdmeERSUjdPZ25vVVc5bFR6V2ZuOWxOYTFWRm0teDVCeTB5QU0wd2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts  Business InsiderEmployees at several large companies shut out from 401(k) access amid provider outage  ABC News - Breaking News, Latest News and VideosPrincipal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all  CNBCCustomers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) ",
-      "published": "Sat, 12 Dec 2026 01:35:00 GMT",
-      "publisher": "Business Insider",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [
-          "Bifurcation_Signals"
-        ],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Amazon's $5 delivery warning puts shoppers on alert - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVZCa0RSdGFZUDZfckxXUkNybGYyTC1qUTBVWlRWSDVvbXlJZ0dCZVVRYVo1SHlFblFXS1pIclZMTm5qcFd2cVRHS1lVSnhqVFpjMS1UMTBnZnI3aEtmNmFwMkJxYWoxbjVDWm5xMVRPVl9WYTI1WF85UTRYczREby0xT2I3MmczOFk0WkJ2dWNudGJHT2VqaHBxVXc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Amazon's $5 delivery warning puts shoppers on alert  Yahoo FinanceMamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business  WSJMamdani and City Council Reach Deal on Bill to Regulate Amazon  The New York TimesMamdani is facing off with Amazon \u2013 and Amazon is playing dirty | Steven Greenhouse  The GuardianNYC set to overhaul Amazon\u2019s delivery network of subcontractors  Morning Brew",
-      "published": "Sat, 12 Dec 2026 01:37:00 GMT",
-      "publisher": "Yahoo Finance",
+      "topic": "TECHNOLOGY",
+      "title": "Boox\u2019s Picco takes the tiny e-reader crown - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNzlwX3ppdDRxMVVfOTVTd2NDQUdEWldIVEFoMGtxOG1MRnJqSVdCXzROLUYyTXBuWTBnMGZXaXNFaUEyWWJfMkdtbDN1UUltMGpiX1ZWcEgyZWRqM2tNTXdzenhMcUFDZWMycG5lUnhqVWVBRkdLSVZTRFQ1UWFxMnhhdGlNZnc5WUY2VFc0UnhVLWtFREpweEs2N2NtX0Ri?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Boox\u2019s Picco takes the tiny e-reader crown  The VergeThis Kindle replacement changed how I read for the better  Pocket-lintI ditched my Kindle for this rival eReader 4 years ago\u2014here's 3 reasons I'm not going back  How-To GeekThe tiny Boox Picco is the cutest e-reader I've ever used \u2014 but there's a catch  Yahoo Tech",
+      "published": "Sun, 13 Dec 2026 15:00:00 GMT",
+      "publisher": "The Verge",
       "tags": {
         "players": [
           "China"
@@ -7993,16 +8153,82 @@
     },
     {
       "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Astronomers spot two supermassive black holes in close proximity - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1ZlZHRrMy1EaWU0WXNSMkJ1NW1WWEpuNi1Kc2JXUE5ORXJlMUw5MTZCWmZYbTV4RlBpQkxTNFhRWEpJVC1NZmtIY0E1eHB1dk9uRFpYd2ZPNWZiT1czWFVFdTB6RXljcjgtZkFxamRrT3dEWENqU0tzUGRoOWo4OFMzQVlyeXpsNl9MSlJnZkxxUi01aGF5Y2FMZXJRVml1YVBCYTJfWTg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Astronomers spot two supermassive black holes in close proximity  ReutersAstronomers detect two supermassive black holes on a possible collision course  CNNChandra confirms record-breaking black hole pair  Phys.orgClose Black Hole Pair Confirmed by Chandra  NASA (.gov)Astronomers Spot Tightest Supermassive Black Hole Pair Ever Seen in Early Universe  Sci.News",
-      "published": "Fri, 11 Dec 2026 11:11:45 GMT",
-      "publisher": "Reuters",
+      "topic": "TECHNOLOGY",
+      "title": "The Game Awards 2026 recap \u2014 everything announced, including BioShock 4, Lord of the Rings, KOTOR Remake and more - Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON1ByRkxaNFBVeXpnVkpEcjNXR3VmMFpoajkycWlNOXhfTmVrMHN4LWp6VDMtWDFKamVJSEVxYXo1cnYxX1FCWDJyVWdxRXBYQTU3TUFUcmc0TXVtcUtSVkFGZ2hEZ1FnWkdLM3p0Z3lYQUFLaGRWTjlid0cyMWsyY0xWS1dndUhHSG1PMnZCcE5RVEc3dGNESlZpMDR1VUl3RS1OdGE0c0lKTndyM2tkRVE3cjkzcUhtdlcwNlFETFExUUdCX0xNOG5YdUhSSHpuLUJnbFVQQXA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "The Game Awards 2026 recap \u2014 everything announced, including BioShock 4, Lord of the Rings, KOTOR Remake and more  Tom's GuideGTA VI sweeps the board at Game Awards 2026 with eight wins  The GuardianThe Game Awards 2026 highlights: 32 games coming to PlayStation  PlayStation.BlogWhat went down at the 2026 Game Awards: winners, nominees and biggest reveals  NPRHere's Every Announcement From The Game Awards 2026, From BioShock Memento Mori To New Armored Core And More  Game Informer",
+      "published": "Fri, 11 Dec 2026 20:23:02 GMT",
+      "publisher": "Tom's Guide",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "This Christmas, AI could spoil Santa's magic - Axios",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HVEF6bUFyU3NGaVN3SmVuWjJRNXFwcC1iTzF3MktUU0QwVjZmYTlaQVV5UjlwQWFWQks0MmoxZU9UemlqMkZNN0dJR3l2LXJUSmpxUm9oOGp6WXVHMHNfRm1DNlc2eElyNGxPSTRYTXlFdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "This Christmas, AI could spoil Santa's magic  Axios",
+      "published": "Sun, 13 Dec 2026 11:30:25 GMT",
+      "publisher": "Axios",
+      "tags": {
+        "players": [
+          "AI_Industry"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "3 Cool Ways You Can Use Shortcuts For Apple CarPlay - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TUlYbVU3SnNRcHZseW1NYjJVLXdud0Nhb2kydlFhVEM2Q3ZTNU03TXllX2VYVDYxdHhVLVZ2VWF6QUhsQ3pIeEdyV1F2Q3NxNlVRakxiNkZ0UllheHRzZndac1g5TXBBVjd6Yk5fcGFMZWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "3 Cool Ways You Can Use Shortcuts For Apple CarPlay  Engadget",
+      "published": "Sun, 13 Dec 2026 13:15:00 GMT",
+      "publisher": "Engadget",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Is 'The Simpsons Hit & Run' the end of \"day one\" with Xbox Game Pass? - Windows Central",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSTdpaHl5Z2RoUHFiNklPS2ZVd1o1MlFodEFnNDV1VHRyeFg2TjczODBRYmp0dXBJRkZTTEJRX0tnZDZVbUd0Q245R3ZBSWRVR0t6Z1p6MFY5azExVnljcGNNbUhsRnpIOVlZUUdXVVdBUXBxZGY4TEEycFhjMVYzMFBaU0R5eFltRTdmejQ2aUdjLVRzTThVWDMxdmEzZ3BiNzl5Q01Zd2xoNEVUQ2k4QmNNVjVBN1FQaFJoQnlQUEZFR2drVmZfTVJUSlQ2YzNsQkhBZURlcnVCekVk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Is 'The Simpsons Hit & Run' the end of \"day one\" with Xbox Game Pass?  Windows CentralThe Simpsons: Hit & Run Returns Summer 2027  XBOX WireThe Simpsons: Hit & Run Remaster Arrives Summer 2027  Game Informer'The Simpsons: Hit & Run' Officially Returns With a Summer 2027 Remake  HypebeastThe Simpsons: Hit & Run Remake May Be Appearing At The Game Awards  IMDb",
+      "published": "Sun, 13 Dec 2026 12:31:57 GMT",
+      "publisher": "Windows Central",
       "tags": {
         "players": [],
         "theaters": [
-          "Europe"
+          "Domestic_US"
         ],
         "incentives": [],
         "relevance": 1,
@@ -8016,9 +8242,53 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
+      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it - NPR",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WQVpRLUctNU4ySFNYNFBoSjhlS1h3UWJLMGxOQXpJaE80YWNnS3ZuSUdaRWIyblFYX2ZHdVNzLVZzTk93ZV9LZjUyQ1RBNmRfMUtYVlZnWTBCZGF0Ul9qM1FyNVpPZVdTcUxDd1o3YVNMYUppZ05Sd1FTQ2hxZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it  NPRViewing the 2026 Geminid Meteor Shower  American Meteor SocietyTonight, Earth Will Collide With The Same Space Debris As Every Year  ForbesDark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids  NASA (.gov)Watch the Geminid meteor shower peak online with these free livestreams  Space",
+      "published": "Sat, 12 Dec 2026 20:20:28 GMT",
+      "publisher": "NPR",
+      "tags": {
+        "players": [
+          "Altman"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "Voyager 1 resumes talking to engineers after a computer reset - The Register",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGZJeDZQZGRsTkNTcjh5YkM5Z1dkOVd1R2dJbVF1Nmg0UWtXeHZxcm1vZDY0aVRUQjNQcmc2NU1LWTMwc2x5UDQ5LXJ0QU93YVlKOUNGeC1DM19hSDlCTjJwa1NfdHA5VEgtTC1MbEVxamZHNlQyNG9pazFQRlR5U3MyT29hVDAycVZZWklISVl6aU1xbnMwdFlMQzN2bDQxZ1g1bkY2bmtIaURIazZZdUpHMHJDcEU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Voyager 1 resumes talking to engineers after a computer reset  The RegisterNASA\u2019s Voyager 1 Sending Data to Earth Again  NASA Science (.gov)NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence  SpaceVoyager 1, NASA's farthest spacecraft, is sending data home again  MashableVoyager 1 stopped communicating, so NASA tried turning it off and on again  Ars Technica",
+      "published": "Sun, 13 Dec 2026 08:33:00 GMT",
+      "publisher": "The Register",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [
+          "Compute_Control"
+        ],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
       "title": "If This Planet Has Life, It May Be Close Enough to Visit - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ0JOaC1xWHNGVVJTRDdOU1FEOXJLYXB4TUxiZzlhWlRFZDEyYmtfeHBjWHBFY19tTDBWclNmWE10T0JPQzVYTW1KYjhJdmp6N24xMHZWaHhadXhuTHFKMnN1aml3UTV4RVp6a1NCQlVkVFowbmpKcEFNVmlhZFVLNWU2MA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "If This Planet Has Life, It May Be Close Enough to Visit  The New York TimesThe Closest Potentially Habitable Planet to Earth Might Already Have Everything We Need to Survive  VICEProxima b Emerges as a Nearby Target in the Search for Life  Demokratis.co.idSCI PLANET LIFE  The Virgin Islands Daily NewsWorld Next Door: If planet Proxima b hosts life, it\u2019s close enough to visit  DT Next",
+      "content": "If This Planet Has Life, It May Be Close Enough to Visit  The New York TimesWhy Scientists Are Fixated on a Nearby Planet That They Suspect May Contain Life  FuturismThe Closest Potentially Habitable Planet to Earth Might Already Have Everything We Need to Survive  VICESCI PLANET LIFE  The Virgin Islands Daily NewsProxima b Emerges as a Nearby Target in the Search for Life  Demokratis.co.id",
       "published": "Tue, 08 Dec 2026 10:01:03 GMT",
       "publisher": "The New York Times",
       "tags": {
@@ -8038,16 +8308,38 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator - Live Science",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb1Rnb3F2UzRRaldDMWdtVFR3RlVMTUFncWlQQU52Z3lSbDJGOFNFc19Icnh1dzRGRVJXamRTajdvMEM0MWNDa0tVS0NTZ1QwRmVzZktDUXI1aVpZbXY4Q0s5WWxDdTFxSWp2azFQcmxqcnFTZ3BUMFZtN2pacU1fc3F6bU5fRGphNlRldTU4c3d6SWQwZElzRTFHbnI3MXpiRWk5eEZvNDJuRS0tel9TaklJWU0yc2hhcHFsV0o1cTNQQ0NwaW9rVWh3UklEZTJhLURLTzNn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator  Live ScienceUniversity of Queensland news  MLQ.aiScientists Spelled a Word Through a Wall by Moving an Elevator Counterweight  Around PragueIn Australia, the word \u201cgravity\u201d was sent through a wall using gravity \u2014 Live Science  UA.NEWSPhysicists send a gravity message through a brick wall at 1 bit a minute  MLQ.ai",
-      "published": "Sat, 12 Dec 2026 15:00:00 GMT",
-      "publisher": "Live Science",
+      "title": "APOD: 2026 December 9 - Gaia Discovers Thousands of Potential Exoplanets - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDBIOEk3ZjFveEZZQmlxU1VUQ0g2T2RlMXpVbDQyMktKTHQyLUhiODhLN2NEckNDVktXLWxoVDQ3WkZFZWVqMnVfRXYtU0Q4Nk5PTWN1eEFPTTRvcThRc1hzTHVxYTQzODBTNHhRb0R4dHpCTkhSa2t1Wkw1eEV4bWUzS3FuNzhKTDJkRDd0ci1BRThGdlE1V01BZ3FsRHg1WHJYXzVwQnROZjNnMUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "APOD: 2026 December 9 - Gaia Discovers Thousands of Potential Exoplanets  NASA Science (.gov)Mapped like never before: Gaia finds 2.8 billion stars, giant black holes  Al JazeeraWhy Gaia's New Star Map Matters for Satellite Tracking  KeepTrackThe Black Holes Are Getting Really Close to Earth  Yahoo TechA retired telescope\u2019s legacy: charting the Milky Way | Los Angeles Times - newspaper  Magzter",
+      "published": "Wed, 09 Dec 2026 05:05:00 GMT",
+      "publisher": "NASA Science (.gov)",
       "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
+        "players": [
+          "China"
         ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "China\u2019s Tianwen-2 scoops up sample from Earth\u2019s \u2018quasi-moon\u2019 - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG03THVxak9obHhjTmE5WXlhakhZS1NrQ2dwMEJpS1FoNmZyMURqeEk1Y01ObDlZa2hxVmtFQTNGa2JtNnUzMTRRNWlnVVBPU2dsQVpwUlFpR1NjUThYekxlY1JCQ2VNeUEzRnR2YUcxSHgxN05hYU5uaUZ3bG1yUg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "China\u2019s Tianwen-2 scoops up sample from Earth\u2019s \u2018quasi-moon\u2019  CNNSee more headlines & perspectives on Google News",
+      "published": "Tue, 08 Dec 2026 20:32:29 GMT",
+      "publisher": "CNN",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [],
         "incentives": [],
         "relevance": 1,
         "source_owner": "gnews",
@@ -8062,7 +8354,7 @@
       "topic": "SCIENCE",
       "title": "This astronaut just ran the Memphis marathon from space - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYzRtV0l4WXBBbG9jaHJ3Q1pkSlFYS180RGhKRTUzMXNfY0VCSGY5OGF4dVdVRU1NeVhWLUd5Zm9XU19EdHdrakhxRnd4TjN4ZGZRSUtpMGJiQndQM3JxVVBLWmpicndIbXVCbkE0eG1OWTNLZWlYLW1QTzJaTFgzTmcxOU8wRFRROVBGdS1rNk42ZkN5VkdSd2YyMGpRcnFn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "This astronaut just ran the Memphis marathon from space  The Washington PostNASA Astronaut Ran a Marathon in Space. Here\u2019s How Fast He Finished 26.2 Miles in Zero Gravity  People.comA Runner Reaches New Heights  God's World NewsAstronaut runs the St. Jude Marathon on a treadmill aboard the ISS  The Commercial AppealNASA astronaut gears up to run a marathon on the space station  PinalCentral.com",
+      "content": "This astronaut just ran the Memphis marathon from space  The Washington PostNASA Astronaut Ran a Marathon in Space. Here\u2019s How Fast He Finished 26.2 Miles in Zero Gravity  People.comA Runner Reaches New Heights  God's World NewsNASA astronaut gears up to run a marathon on the space station  PinalCentral.comNASA Astronaut Anil Menon Runs Marathon on International Space Station Treadmill  Bleacher Report",
       "published": "Tue, 08 Dec 2026 10:01:30 GMT",
       "publisher": "The Washington Post",
       "tags": {
@@ -8082,10 +8374,31 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "India, Canada announce trade deal: How do they each gain?",
-      "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
-      "content": "PMs Narendra Modi and Mark Carney hail &#039;new momentum&#039; in relationship after finalising the free trade agreement.",
-      "published": "Sun, 13 Dec 2026 11:34:20 +0000",
+      "title": "Republicans win final two seats in US Congress",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+      "content": "Republicans have secured the final congressional runoffs.",
+      "published": "Sun, 13 Dec 2026 17:29:40 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Domestic_US"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "India and Canada strike landmark trade deal after years of tensions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+      "content": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+      "published": "Sun, 13 Dec 2026 16:55:58 +0000",
       "tags": {
         "players": [],
         "theaters": [
@@ -8103,36 +8416,15 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Trump sets a \u2018back to basics\u2019 approach for G20 summit",
-      "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
-      "content": "Some experts say the summit will be inconsequential because of the &#039;splintering of the world&#039; by Trump&#039;s policies.",
-      "published": "Sun, 13 Dec 2026 10:23:45 +0000",
+      "title": "France\u2019s Greens vote to back Melenchon for president",
+      "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+      "content": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
+      "published": "Sun, 13 Dec 2026 16:47:06 +0000",
       "tags": {
-        "players": [
-          "Trump_Admin"
+        "players": [],
+        "theaters": [
+          "Europe"
         ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Australia\u2019s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
-      "url": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
-      "content": "Marsh, who was already retained by Lucknow Super Giants, cites family reasons for quitting the lucrative tournament.",
-      "published": "Sun, 13 Dec 2026 09:25:52 +0000",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
         "incentives": [],
         "relevance": 1,
         "source_owner": "rss",
@@ -8208,9 +8500,49 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "A nun accused a bishop of rape, questioned her faith \u2014 and then found it anew - NPR",
+      "title": "\"Man-eater\" tiger captured in India after 8-day search - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TbTgtX1BGM2tWWkNrQ0EtZlpnRjg0alFBZjdVTjFYQ0xCVkZPN0ZUcDhHRGlrWnZOeFVtMVoxckROVEsxS1JJV29KZ05haFROaWd5LVNpbks4TEhRVWFYTF95U1hWMDg2VGJvRkl0SGFfX3c5VEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "\"Man-eater\" tiger captured in India after 8-day search  CBS NewsSee more headlines & perspectives on Google News",
+      "published": "Sun, 13 Dec 2026 13:52:02 GMT",
+      "publisher": "CBS News",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Haiti evacuates thousands from city near capital as forces battle gangs - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVhuOWplOWtKTm5fRXZGeFZ6aUFGSTlaZHVJRF9tdjdGTlExZURtbkJ5YlZocDJDaWVBX09sUm14LXdJSFlNSk03djZ4ZUZRc3dQY3hLM3lfWkZLVXdRa0JzdE1lOGYxUXJPb0N3M3BuaTVRbUxkMzhTQ2tFMUc5MVhvNm1mOGlKM3FHaDRsdWJuNjJZcFVBeDA2cVBlamlSREM5V1cwSXNrU0NfbkplQVk1NNIBuAFBVV95cUxQdl9oRWhSOXhvZUw2YU5yYUVLczFLa0tneExGalI1dEMtazZOc3oxcHQ0a0NiRFd6cDZ0dG5HREhtb0F2YVFKREJ0NDZuQlE5SkttX3hFYlh4dS1ERDJvUjlfcExJNXB5RE4zTS04RnRlblNlSGxVV3prUTQyNXNST0xFUlU3N2l5eDhhLU1zSlZfOVBiU2dLRVRleWFMU2hGTTRmdnd6YjJOdlNESWJfOWNMYkhRNnFw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Haiti evacuates thousands from city near capital as forces battle gangs  Al JazeeraSee more headlines & perspectives on Google News",
+      "published": "Sun, 13 Dec 2026 04:25:51 GMT",
+      "publisher": "Al Jazeera",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me' - NPR",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ic05qclk1SHJEanRKZ0w4V1hKeTdCaHd1ZnhuMW1aQklvQk1zcXJJbnQ2QU9EcWJESzRjZ0VzWEszd2VxVk9pRk5XV1o3N1pPM21JcmJuZ0JNV2pVb096aFNkdHN0bmV5Ny15NFg0eHdMSG56RHRwcm5nZVI?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "A nun accused a bishop of rape, questioned her faith \u2014 and then found it anew  NPR",
+      "content": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'  NPRWhy Kerala Nuns Turned Sewing Machines Into Survival After A Bishop Trial  \u0418\u0424\u0417 \u0420\u0410\u041d",
       "published": "Sun, 13 Dec 2026 10:00:00 GMT",
       "publisher": "NPR",
       "tags": {
@@ -8227,12 +8559,12 @@
     },
     {
       "source": "gnews",
-      "topic": "WORLD",
-      "title": "The Hunt for Professor Molchanov - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWg0TXcwNk5GR1UtdXVlcXNPWmcxQmNjOWM1V2cxZnhZNnB4ZDNhVUE3MFlLWW5ZMEpyZU1BWGEwLU96RDA5WU4ybHl6TF9reWQwNG9PTUhNTUlROEY4Y2VHVnRhUzQxX1ZWZ3EzMjZJNUpMTk1FQmprY18tY200QmdPNDNqMVlqSjhXaWNSd2F5dEVNZmw4T0ljZDF1QnF5TWNjOVpIdmFaOEhNbDQ0?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The Hunt for Professor Molchanov  The New York Times",
-      "published": "Sun, 13 Dec 2026 10:00:15 GMT",
-      "publisher": "The New York Times",
+      "topic": "BUSINESS",
+      "title": "AI is changing how shoppers find gifts this holiday season - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1prWlNCRG9jWFB0Z3N1OVM5SHl5WXZsbUI5aGNBUm8ydlBrbXN4WGtJZ29kMUIzLXdVMWZuakx5YXd5dGUxd3VXVkFIOF9JNHBJWTZfck1ESTdVanJqbk9rNzYyS3BDZTFkYVBBdlBfc25rNExibVI5VGt3QUZHR0dnZVVjazB20gGOAUFVX3lxTE1Udi1ZOEM1QzFhdWpHNjdxTWxwVXJqVVdkZmd4clI3UFZwaW90TFc3cnJsLU9Db3hCVVRVQi1jOW9kZ0JqNXMwNFdlcFIwYUVlVnA5UXNlWGtQYU5VVUF4OVZTM3FMdnplOVRxYkZQbmRNd1RIalZYNkQ5TzBpcmY1VXBvaFpCMjVYamlNc3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "AI is changing how shoppers find gifts this holiday season  CNBCAI Is Changing How Shoppers Search\u2014Not Where They Buy. Here\u2019s How DTC Brands Win This Holiday Season  Inc.comAI influenced nearly $1 in $4 spent during Cyber Week  Customer Experience DiveHow to Game Your Holiday Shopping With AI  Bloomberg.comUsing AI To Help With Your Holiday Shopping  WDHA FM",
+      "published": "Sun, 13 Dec 2026 13:00:01 GMT",
+      "publisher": "CNBC",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8250,7 +8582,7 @@
       "topic": "BUSINESS",
       "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY2FId2VDMjltXzk4RlJPQnd2ZGdmYVRIalc3YjVLZ3dueEVkTUllS1pKZE5RR1p6Y1U3LUd1WWVBQnhHcmF0MEt4emN5dFQ4eTdOZHZVbzctMlNXUVBpQ3B3aEN3cXRNTVMyazJGN0l2eFJhMU44WmZYUnNNczBiS3Z6MXRFTF92UXNqanAzdDZHc3VycEpZS19MMjZvUWhsZk9fUVBnSFlBUzIwTTNIamdpRUJDelAzaWFJVVJCZGJ0eFFnSlVlYjNOdGFTV3RZYXd6aQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027  The Motley FoolSee more headlines & perspectives on Google News",
+      "content": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027  The Motley FoolNvidia investors may be walking into a dangerous trap  Yahoo FinanceHere Are My 2 Scenarios for Nvidia\u2019s Stock Price by the End of 2027.  The Motley FoolNvidia stock erases gains sparked by Jensen Huang\u2019s surprise return  CNBCSA Asks: Is Nvidia's stock a buy right now? (NVDA:NASDAQ)  Seeking Alpha",
       "published": "Sat, 12 Dec 2026 21:30:02 GMT",
       "publisher": "The Motley Fool",
       "tags": {
@@ -8268,11 +8600,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Powerball winning numbers for Saturday, Dec. 12, 2026 - Democrat and Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRC1nR19udTNJb3hWRXlkS0pHZ3g2RVh0Tnh4QWpaUHlna0U2V1hodUszVXdZZmVOYUs3UzVRa3A3TWpKUWoxV3UtWVFqNG5XcnhMdTloX1FuT00tMEtHZkp1Qlc4c0VLX085clRnNGZSRXRGR2pBR0VzSTNqV1ZTTnFpYlVVUzJVOFRJeVBPRHQ3aUhrbzBZcHp3RU5abUtQczJsdm1xbV9nWTA3eWhwOGltaHFESm9ybkE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Powerball winning numbers for Saturday, Dec. 12, 2026  Democrat and ChronicleDid anyone win Saturday's $20M Powerball jackpot?  USA TodayLucky Powerball winner scores $128M jackpot. Where the ticket was sold  YahooOregon Powerball winner: $128 million ticket sold in Forest Grove  OregonLive.comPowerball winning numbers, results for Saturday, Dec. 12, 2026  Detroit Free Press",
-      "published": "Sun, 13 Dec 2026 09:58:00 GMT",
-      "publisher": "Democrat and Chronicle",
+      "title": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3BMSlZMMVVXbTMwMm5QSHF3SUw1TmY0ejlmYjZqYTlad2FGeVVDMG0wbjB5dWlVZ3hTNkRSZWhQZm5uVmhaVzh4VE1YSlZmcnU0Wm9tcmdjTjk3Vk95UDlZZ3ZUSk44b3hIaVVjQnpMRFhGMGJtSk5WeThjY1MySEcxWmhwb1U?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America  Business InsiderSee more headlines & perspectives on Google News",
+      "published": "Sun, 13 Dec 2026 09:01:00 GMT",
+      "publisher": "Business Insider",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8288,11 +8620,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Micron Price Forecast: Options Traders Brace for a Big Swing in MU Stock After December 17 Earnings - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN05lRC13VkRaVjVSYlp4ZENBUmhJZExPOXdybV9pY1ItYWY2RWpacE9KQ1dnWlpEUFdfeFhnVzd2elFZXzdOYVNsUzNXdG1FUnFxM2tzLTh1UnI2cEFwZHdtTXg4SGtTQTh0UlRqQzNqVVFlX1RHLVUxRXBuWnZrT1JqdFlmMUFjU2VDV29OamJQMlI0RFNGbVlyOTMweG1HbUVGVlp4eHUyc0tDV0JmYTIzczlJZlFfOHI3SFJzSVQxSHhadS0w?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Micron Price Forecast: Options Traders Brace for a Big Swing in MU Stock After December 17 Earnings  TipRanksMicron Is Up 187% in a Year. Bernstein Says That\u2019s Enough  Yahoo FinanceMicron Is Down 36% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by the End of 2027.  The Motley FoolMemory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck  Investor's Business DailyNew Memory Nodes Are \u201cGenerating Less Bit Growth\u201d, Says Micron\u2019s CFO. Bad News ",
-      "published": "Fri, 11 Dec 2026 13:40:16 GMT",
-      "publisher": "TipRanks",
+      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZUZTJiLTFWUm1yMEhkLVdTNEczbDBYdjZyTno1NktmUnFPQmlOS0hDbTZMdWxkYzQtb3dtX0toRVBqM2IwNElpLTVDMV9PdTNWbWkxd3h5VExuOVBOWnd3TVhOc3dxa3ZkN1ZiU0hJcWo5c2NPclZVUVpQeWloeXdieFgxRWthc0s5d25GVGcweUtmaG5vTU1MZWY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "San Francisco Hosts a Jensen Huang Look-Alike Contest  The New York TimesSan Francisco Residents Compete In Jensen Huang Look-Alike Event  San Francisco NewsAPTOPIX Jensen Huang Look Alike Contest  The Herald JournalNvidia's Jensen Huang takes another hit as San Francisco hosts lookalike contest  The Business JournalsJensen Huang look-a-like contest draws leather jacket, gray hair doppelgangers to SF park  Sacramento Bee",
+      "published": "Sat, 12 Dec 2026 23:50:57 GMT",
+      "publisher": "The New York Times",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8308,11 +8640,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbTJrNWlFTWtXaXBiUTdiclVpaWxyUTdrbGpPci05YjQ4eGg0MEh2U1RsNTkwTE5rUk1LLWpMdlN1T3dGelFNQzVXNGc0cl9FQUlsZEtpWDNMa0pBWk9JNE9pM2lkV3BVbFBwMV8ybGowcUVsYTRhTXNVcGlxX1oxN1VlMUZZVE5BaGdURFVfVkxDanBzMXV4ZGZabHZDU2ZXVEE4RkRrZy1LRE84ZVNZZXQ4RldOd0VIWm5SR2lHR0VmellfTmZtMzBucFNqRU0?oc=5",
-      "content": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.  The Motley FoolStrap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks  Barron'sThe 2 biggest threats to the stock market in 2027: Strategist  Yahoo FinanceSmart Investor: Can Housing Rebound, Large-Cap Growth\u2019s Stumbles, and 2027\u2019s Stock Outlook  Morningstar5 Bold Predictions for the Stock Market in 2027 -- and How My 2026 Calls Turned Out  The Motley Fool",
-      "published": "Sat, 12 Dec 2026 11:23:01 GMT",
-      "publisher": "The Motley Fool",
+      "title": "Millions of Americans Are Locked Out Of Their 401(k)s At Principal Due To \u201cSuspicious Activity.\u201d Here\u2019s What It Means For Locked Out 74 Year Old With $400,000 Who Hasn\u2019t Taken His 2026 RMD - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdXdMa2NkNmNlYTBHbmNLRWdFYXdOZzZuWDRSQWU1ZXV4Sk5TSFg1NmJram9kUXlzd1lyd29McG8tQ0pFRm16UHU2SlRMVWVIMjVfdDBHdGJWaEJzSlQ0VTBRWE9pTFVvSG13TVVVRndGMloyYWJTeVhjOXU0b2htdUhnSVdaOVZ5eXVveHB0T1lQT29ta2s5NDNUZFRLZmI5SFAzVl9UaEdSRHBQYTYwNFZDYmZJckVzVE01dURndVEtR3hDWUZELVEwZHEzek10VnkxWWtYdGJTUlpLWGZhckhQdUVPWEFaLU91WGlWd08xTkdDNFdYSjlBU2RpdXJ6ZVNmQVBkM3lFblJ3SENhUWxXalNlU1dQbUVjemVSVHowcjVKRE5fTDB1TUFXU2xTcjFVSg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Millions of Americans Are Locked Out Of Their 401(k)s At Principal Due To \u201cSuspicious Activity.\u201d Here\u2019s What It Means For Locked Out 74 Year Old With $400,000 Who Hasn\u2019t Taken His 2026 RMD  24/7 Wall St.Principal customer: I haven\u2019t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all  CNBCCustomers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider  East Idaho NewsFor nine days, millions of America",
+      "published": "Sat, 12 Dec 2026 13:17:00 GMT",
+      "publisher": "24/7 Wall St.",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8328,11 +8660,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg.com",
+      "title": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy  Bloomberg.comSee more headlines & perspectives on Google News",
+      "content": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy  BloombergSee more headlines & perspectives on Google News",
       "published": "Sat, 12 Dec 2026 18:14:21 GMT",
-      "publisher": "Bloomberg.com",
+      "publisher": "Bloomberg",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8348,11 +8680,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Roth accounts have major news for high earners with 401(k)s ahead of 2027 - TheStreet",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXZ4alhBUXU2c1hfN3Npam02SjRLRDNXNzFLWlZvSlVmU2lYNHE3ei1JZ0FxUVBkNHhBU3BhZHhETDdYMXFtWndaS1V4NWFWNnp2NFRpd1B2RmdlN1BTTlBHVjZkRjFTTlhsekhnRGQtc2hpVWZyaEIwZFY2eW43c3B6cEtDazFpTk1NUW9McXZvRHNVVXVSQ2t5UlB6dlIxZE5pNUl1am1KSjdXU1Z2eWhtenJ6TmNsNEItaUhR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Roth accounts have major news for high earners with 401(k)s ahead of 2027  TheStreetYour 401(k) just got a major upgrade for 2027 \u2014 but there's a surprising downside to taking full advantage  Yahoo FinanceThis \u2018mega backdoor\u2019 Roth strategy lets high earners stash $75,000 in their 401(k) in 2027  MarketWatchFidelity sends strong signal on sobering 401(k), IRA risk  TheStreetRetirement Contribution Limits \u2013 You Can Max Out More Than One Account  Money Crashers",
-      "published": "Fri, 11 Dec 2026 21:50:34 GMT",
-      "publisher": "TheStreet",
+      "title": "They Take the Standard Deduction, and Everyone Says That Means Their Church Giving Earns Them Nothing at Tax Time. Starting With 2026 Returns, a Married Couple Who Doesn't Itemize Can Deduct Up to $2,000 of Cash Gifts on Top of It - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNN08wUFFmYnpOd3BYUG1SWnBNUDFvYWFGX3pzQVltMXRmZHJ4SWtKazFfNGxONTFZdTluN05PbDFXdHZ1aEVuUUlYOHo0R1UxUDZES1l0eEpKa1dkTmxOT0RYSk5UZ0ZmQXYtTEtLYzhCLV9OMDdyWVhZN1F0VVo3dFM4LTVLYXU4UkloeGZxWlhrS3Z3V2c3dG90SERRaG5RaTBheGloZk9nLWZVVkYxd3p6elM2dDVNV2xoV1RZM2prM2ZHWlJIcXBCaWlIZDJmY1liMkVaS1JBY2J3ZXRNTVVDTUlwWUp5N2Z6R000SmJta19oNWYwZXgzUHpLUmpqSUdVU1VLblFvblcwQnRLYlAteG5pTnVnWjl4eWhuVEdxeXNWdUoxc1g0RzFJX2ppSVpFZDZTVmMyZ25JOE16dzFNdGpZUGc4UUl3aEhVQnRDdkZveEtFMWhudXliaWRsbkVn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "They Take the Standard Deduction, and Everyone Says That Means Their Church Giving Earns Them Nothing at Tax Time. Starting With 2026 Returns, a Married Couple Who Doesn't Itemize Can Deduct Up to $2,000 of Cash Gifts on Top of It  24/7 Wall St.Donating to Charity Has an Added Bonus This Year: A Tax Deduction  The New York TimesHow Charitable Deduction Changes May Shape Year-End Donor Behavior  NonProfit PROThey Take the Standard Deduction, and Everyone Says That Means Their Church Giving Earns ",
+      "published": "Fri, 11 Dec 2026 18:43:00 GMT",
+      "publisher": "24/7 Wall St.",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8367,12 +8699,132 @@
     },
     {
       "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it - NPR",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WQVpRLUctNU4ySFNYNFBoSjhlS1h3UWJLMGxOQXpJaE80YWNnS3ZuSUdaRWIyblFYX2ZHdVNzLVZzTk93ZV9LZjUyQ1RBNmRfMUtYVlZnWTBCZGF0Ul9qM1FyNVpPZVdTcUxDd1o3YVNMYUppZ05Sd1FTQ2hxZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it  NPRSkywatch: The great Geminid meteor shower is underway  Pioneer PressViewing the 2026 Geminid Meteor Shower  American Meteor SocietyWatch the Geminid meteor shower peak online with these free livestreams  SpaceDark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids  NASA (.gov)",
-      "published": "Sat, 12 Dec 2026 20:20:28 GMT",
-      "publisher": "NPR",
+      "topic": "TECHNOLOGY",
+      "title": "Why I\u2019m returning the hottest cameras of the year - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzN1OTJJMVJxTm9oSnlibGFqbzV6SXpsVHRIeUtoY1hEaXhwN0lBbnJhUlV1M1Q4TlVyRDJVdmREa1ZGckNobE5odE9WWVk2RE5qQm1maHl4b1JxMVBZbFRYYmFWeVBBNnVOcnFsUUZaLURMRWlFMXBGVmZIMGJDR1FIbU5xc0FLRTBYZzB6TVBWaFZnVkxJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Why I\u2019m returning the hottest cameras of the year  The Verge",
+      "published": "Sun, 13 Dec 2026 14:00:00 GMT",
+      "publisher": "The Verge",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Google opens Android Auto beta to everyone as redesign rolls out - 9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYVhpb1dRdGNKdjhZYmpDcUIweDNkYWhRX2RxUGl6QTBpVWJUQmRnOVBESXhubUJudzFSWkFSTmcwMVpQeHlPOTFkLXBBT1Fnd2l0TzJGTEw5X25KVzVyMy00VmxPNlhQeWtZUFpGY1VtamZERVFIaVJtNnNKbVhQNlNRZ3lhNmFWd2lsRkxicVJEU2N6QnVwM3Z5RVdXRklT?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Google opens Android Auto beta to everyone as redesign rolls out  9to5GoogleGoogle says you need these updates to use Android Auto redesign, no widgets yet  9to5GoogleNew Android Auto Features May Work on Only About 1% of Android Phones  ExtremeTechHere's your first look at the new Android Auto UI with a light theme and Quick Settings  Android AuthorityAndroid Auto\u2019s big redesign is finally rolling out, with a brighter look for your dash  Digital Trends",
+      "published": "Sat, 12 Dec 2026 13:30:00 GMT",
+      "publisher": "9to5Google",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Sunday Preview \u2013 Astartes II is nearly here! - Warhammer Community",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMHhhZTQyZnJxMXQxZW5BdFdKUDNON2hBQ2FiUDVRS3BJdkxxekQtZjVVV1JqcTZTRHg5ZHlVbTBYVjJEODBEeVNXQ05BcHJhc19yZUtsYnN1YWNpT0stVkpnU0ZXakhkN3BBNzZrWDgxMTBhVlRoaTF6ZWZUVHR0bTBxd2ROWElpWU11eVIxb1BCVmdqdVpxVXdDbzhhR1NCTkFnTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Sunday Preview \u2013 Astartes II is nearly here!  Warhammer CommunityAstartes II Final Trailer Drops Ahead of December 18 Warhammer+ Premiere  BubbleblabberAstartes II Final Trailer  Warhammer Community",
+      "published": "Sun, 13 Dec 2026 17:56:04 GMT",
+      "publisher": "Warhammer Community",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Doctors Reveal The Unexpected Cough Remedy That Kicks In ASAP - HuffPost",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdW9LUl9QTDRBX0V4ZTB6UU1STzF3LTFCTVd1ZkpCRDNSRy1rakxDRElpSlBZandIcDNBbElvR09QNWM2US14Z3NpR3dfaTdvakN1YnlSc25jWUZLTjE2LWlGUGY4aEFlV3NJdEFISlJlamx5MGtodzhodGg5U3F1bzliOU1MejgyTFl4OWZseExYcEJEa29HUTVBWFpHYTdWZGl3Z3lLNWFBS1cxQzRWRjk0anZnaEt4TWJPNjF30gHDAUFVX3lxTFBLYmRKcHJKczMyd09TcjlpWmdfVlktUC00MzdSbXdQaUFNNlg2OUZyeTdkWkM1eUwzWFhzenJJMlRmemo4WlpySWFuaW9yV2s4c2VwSXZxYzVzN0hJVUZldjFOQndoN2lObDZ1VWxBRDV1RFdHM0xPTXF0aEdaNVpSMzgxN2pYNlA1czZ6cksxT2VfSEpUQ2NRVHJPR2I5d2ZJT3VwWE10dlJ5SHVocFMyNUVGNmd6RUxPM1lERmJiUXIxVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Doctors Reveal The Unexpected Cough Remedy That Kicks In ASAP  HuffPostSee more headlines & perspectives on Google News",
+      "published": "Sun, 13 Dec 2026 12:00:17 GMT",
+      "publisher": "HuffPost",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Today's NYT Strands Hints (and Answer) for Saturday, December 12, 2026 - Lifehacker",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcE1LWnFDN1lCenYyN24wNXdtWEF1aDhIcjVEdVhOT2RIaVRGcmE1bWNUY3FXV0ZXVEVsQVFUYmUyYWJzZk1Ec2d6XzlRMDBPU3RjZUluTWI0dTN4UGh0d2pJTEZCczJhWExhUERMTGUtUWpDcGk1STZtRkxzN045M0czN2hUcUJYQ2U3cEpCaHA2aTA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Today's NYT Strands Hints (and Answer) for Saturday, December 12, 2026  LifehackerNYT Strands Hints for December 13, 2026  The New York TimesToday's NYT Strands Hints (and Answer) for Sunday, December 13, 2026  LifehackerNYT Strands hints and answers for Sunday, December 13 (game #1015)  TechRadarToday\u2019s NYT Strands answers, clues, and hints for December 11 (puzzle #1013)  PC Guide",
+      "published": "Sat, 12 Dec 2026 05:00:58 GMT",
+      "publisher": "Lifehacker",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Grand Theft Auto VI\u2019s Satire Even Targets Video Games - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcV9oUjlFVnJNNk5WWmJtX18za2Vib19mU21id1A0a3QxNy1Zb0EtWHJ0cmNvdGNYTXZCLTRqM3pUQWFmcjVxMG9kQ2RyWjVTdjlCaDBJU3VnU0kwSWZGZ2hncXRpeEptS1RmMVAyemY0LTlqaXU1MmtKWmoySG5sX3JOWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Grand Theft Auto VI\u2019s Satire Even Targets Video Games  The New York TimesEverything looks like GTA VI now  The Verge'Grand Theft Auto VI' Review: 3 Weeks Later, This Is the Greatest Game of All Time  Collider",
+      "published": "Sat, 12 Dec 2026 10:01:48 GMT",
+      "publisher": "The New York Times",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Firefight Winter Update: Firefight, Theater, and more - Halo Waypoint",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3cySnlrR3o2N1lGS1RPc3BMYnVUTmtDQ0ZyT0tlLS05YzhkX2dka2ZRT3BDUksxTl9lczBfMXdzSE1tc2w0Sy1NREFzd1lCRU5vbUx5WVp5elhnNEQ5ajBiTFQ4cFhST2pxaFNoU1llRUV4RWw0SW5uUUk3T2ZwdC04N2haaDVzWlJpOA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Firefight Winter Update: Firefight, Theater, and more  Halo WaypointHalo PS5 Gets One Last Hurrah with Massive Free Firefight Update  Push SquareHalo Campaign Evolved Firefight \u2013 9 Modes and 10 Maps  Meteora WebHalo: Campaign Evolved Attempts to Bring Back Fans With Classic Firefight Mode  IMDbHalo: Campaign Evolved\u2019s Firefight update is scheduled for Dec. 15, 2026  NeoTeo",
+      "published": "Sat, 12 Dec 2026 19:08:04 GMT",
+      "publisher": "Halo Waypoint",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8390,7 +8842,7 @@
       "topic": "SCIENCE",
       "title": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHc0F4M0ZOX2xQWmdGSzFXelE4VEk5WEdpY2VOSHc5c1dNcDNxb19pdTUzNHp3MVRTbHVLRDRXang0bVo5WFJHTHFpV3k4SXUtWEt1TXVkem9lekhLS3VSMHFDWFZwMFdmTEdpbFZyUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision  Science DailyNASA\u2019s Roman Sees Stellar Melting Pot in Carina Nebula Complex  NASA Science (.gov)What Theologians See in NASA\u2019s New Photos of the Universe  The New York TimesWATCH: NASA unveils Nancy Grace Roman Space Telescope\u2019s first images of the cosmos  PBSNASA\u2019s new pictures are as important as they are beautiful  The Economist",
+      "content": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision  Science DailyWhat Theologians See in NASA\u2019s New Photos of the Universe  The New York TimesNASA\u2019s Roman Sees Stellar Melting Pot in Carina Nebula Complex  NASA Science (.gov)WATCH: NASA unveils Nancy Grace Roman Space Telescope\u2019s first images of the cosmos  PBSNASA\u2019s new pictures are as important as they are beautiful  The Economist",
       "published": "Sat, 12 Dec 2026 13:11:12 GMT",
       "publisher": "Science Daily",
       "tags": {
@@ -8408,30 +8860,10 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence - Space",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0pkZVNaU2g1cHhGZldVRGVVYmhPWUwxWjBkUFc0MEt2OElfUlRKaGh2SEJ1OXFZUGhYdXRTNGVSSXY1OG9vc0psZGxlRlBuaGRTMEhQc19aek93Qng3cTBpTVZTemtSTEFGWVB6bGJqdThGZnE5TThPazBvY0ZaenJEUVpkSndVTEVWU1dHUDFOTnpnZmFXNXFMenFnc3IxdTJVTUV2SlRpdGlPRGVSeXhuY190VTk5UHp3M1JZVHQ5Ui03b0MtTWhB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence  SpaceNASA\u2019s Voyager 1 Sending Data to Earth Again  NASA Science (.gov)Voyager 1, NASA's farthest spacecraft, is sending data home again  MashableVoyager 1 resumes sending data  SpaceNewsVoyager 1 stopped communicating, so NASA tried turning it off and on again  Ars Technica",
-      "published": "Fri, 11 Dec 2026 15:33:42 GMT",
-      "publisher": "Space",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Here\u2019s What We Might Uncover by Traveling Farther Into Space - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1IxNHA0RGk1Y1lURG9RNmQwcDg1YnExUHlmQ3d4Ql9Ea1hld0FQX3lTei1JdGFqTEVYUzdFOE9yNk1nNlFNQThuSVVSLW5BTFpUVGRNVU4ySHFlcDdOa0pXT1FUU215TWxsdDlReG9IZmlnWVFtcUw4SnUxd0VvZlR4RXI2RjM4S0E?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Here\u2019s What We Might Uncover by Traveling Farther Into Space  The New York TimesMoon Joy: What Captivated the Artemis II Astronauts  The New York TimesAstronaut Victor Glover Reflects on Historic Artemis II Mission: \u2018Worthy of Human Awe\u2019  Time MagazineNASA geologist Kelsey Young took Artemis II crew\u2019s call from the Moon \u2014 Nature  UA.NEWS",
-      "published": "Thu, 10 Dec 2026 20:00:08 GMT",
+      "title": "Moon Joy: What Captivated the Artemis II Astronauts - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmJraXhyY19oM3FEM1VZSEhfQzQ4cmNseUVGZkM5cm12R1gzWjQtQjdfbzNFMTJzRDdORC1URnlQd2FJUzkyMXV5SzZTaGZGQWpuWThSdVdGcVZfVlF5RU80VEF6cGJpc1J1VE0tcFlJOUJVSXg2MmpydTF0dmN1czlMZDlMdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Moon Joy: What Captivated the Artemis II Astronauts  The New York TimesAstronaut Victor Glover Reflects on Historic Artemis II Mission: \u2018Worthy of Human Awe\u2019  Time MagazineNASA geologist Kelsey Young took Artemis II crew\u2019s call from the Moon \u2014 Nature  UA.NEWSHere\u2019s What We Might Uncover by Traveling Farther Into Space  The New York Times",
+      "published": "Sun, 13 Dec 2026 10:00:04 GMT",
       "publisher": "The New York Times",
       "tags": {
         "players": [],
@@ -8451,7 +8883,7 @@
       "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVnVxMVZzS1pvR2RCNGZ0WnJDUnllODg5V0NTdUhZTUhIcUd6ZkFqYVVrT0NKTXg1bEZESlJIT2R5dXY3cUhSRnZ1RkxmWW5EVzc0R2ZfSGh0YlU0SXU0enZvTmZqV0t5ZV9TbjNRTUlYMXMyY3Fwb3VIMF83bUF2RFJKa1RxZjRFSkgwWkZlOA?oc=5&hl=en-US&gl=US&ceid=US:en",
       "content": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds  The GuardianSee more headlines & perspectives on Google News",
-      "published": "Fri, 11 Dec 2026 19:52:00 GMT",
+      "published": "Fri, 11 Dec 2026 09:00:00 GMT",
       "publisher": "The Guardian",
       "tags": {
         "players": [],
@@ -8468,31 +8900,11 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "NASA Probe Detects Unknown Structures at Far Reaches of Solar System - Futurism",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTTBkOGxpaVhselFTb253MHVYNUVWeVdZNGNEQTFISERLWC1maGhFWHMxR0pCWkVoU3JsbFluRjNzVGVYR0NlTVFBYTJDMC1uZXJ1LUlJZFJmSlpSbmwyOGdwN1ZHOUc1eHRhUXFGVzRwdlhBV2tsR3RhbWhGYUFpYW5uSE84ZnlrWlg4Vl9NTmVVWllPTDZwMXJ3?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "NASA Probe Detects Unknown Structures at Far Reaches of Solar System  Futurism\u201cFilament\u201d Structure Found at Solar System\u2019s Edge with NASA\u2019s IMAP  NASA SVS (.gov)Astronomers have found something weird at the edge of our solar system  New ScientistNASA's IMAP Finds New Structures in the Windsock-Shaped Bubble That Helps Shield Our Solar System From Cosmic Rays  Discover MagazineNASA Telescope Finds Enormous Unknown Structure Tailing The Solar System, And Evidence Of A Cosmic Vortex  IFLScience",
-      "published": "Fri, 11 Dec 2026 14:44:21 GMT",
-      "publisher": "Futurism",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Polyphosphates in samples from asteroid Bennu - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nY3VGUTFjd0pOZkJLSUs2Uy14dVdpWUFVa2J3N2FKZzNVSGdDaTJ3dEJHYzFqVENMRzVQcGVLOUlvemkydlBmY3NpRE42N0VjSkJMMzRqeVZldUJsaXRF?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Polyphosphates in samples from asteroid Bennu  NatureAmong the stars  Queen's University\u2604\ufe0f Compounds of life discovered in space  Techno-ScienceBennu sample reveals life's phosphorus chemistry, answering a question U of A scientists have pursued for nearly 30 years  University of Arizona NewsWhat secrets are hidden in a piece of asteroid Bennu? WashU researchers are finding out  WashU",
-      "published": "Fri, 11 Dec 2026 14:49:50 GMT",
-      "publisher": "Nature",
+      "title": "New NASA mission finds mysterious structure moving at the edge of the solar system - Live Science",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSC1LQzdsWEp6eF83ejdfNF9IU2o0cml4TjhrbjhuazJ4NFFPNnczZGdJeHN5d25hRnFOMjlxR0VQc2hfVlFBd2h0NF8wbURLODdKY0NhQWR3VUxfdUo1YV8wdVpCcU5pOHV5SGw2XzVZM1BQOFVrSUlCYkx0YU8zY3ZkVE8tUmdyZ0xNOVloX3lJbXR3c1ZlTEdZWDRkWnFma0tyb2dKQ2pKb0tDV0hITHlCQkJrOWVpbjB4RlFMdTA5eS1LdXdaLXpMMWNJVk9iMXhVdW1yV0RVa2c1Y1d6OGNHMkRwVDJTSmhqOFVGSjBxN2Jza09J?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "New NASA mission finds mysterious structure moving at the edge of the solar system  Live ScienceAstronomers have found something weird at the edge of our solar system  New ScientistNASA reveals shocking new details about the force field that protects our solar system  Scientific AmericanNASA\u2019s IMAP Reveals New Structures at Solar System\u2019s Edge  NASA Science (.gov)NASA Telescope Finds Enormous Unknown Structure Tailing The Solar System, And Evidence Of A Cosmic Vortex  IFLScience",
+      "published": "Thu, 10 Dec 2026 21:42:20 GMT",
+      "publisher": "Live Science",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8510,7 +8922,7 @@
       "topic": "SCIENCE",
       "title": "The Velociraptors Are Multiplying. Run. - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WYjJWSm9DQzR1Wk5Eb205ZUdEZUs5SE1udWtpelFGVGZEZnFlVzFpNGN1eFduSkMwVFJoR1N2b0FyNEgtUGtSMkxlc1Y3MzNhZ3hqVk1aT2ZOR0FlMUotUzFZRVZLLUVLcW5aOHdfcDMwLVlPYmVqQkE0dndvQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The Velociraptors Are Multiplying. Run.  The New York TimesVelociraptor Was Hiding a Secret That Scientists Missed for Decades  SciTechDailyGobi Desert fossils reveal multiple velociraptor species  Phys.orgStony Brook-led Study: Multiple Species of the Fearsome Velociraptor Existed  SBU NewsVelociraptor May Actually Be Four Different Species  Sci.News",
+      "content": "The Velociraptors Are Multiplying. Run.  The New York TimesVelociraptor Was Hiding a Secret That Scientists Missed for Decades  SciTechDailyGobi Desert fossils reveal multiple velociraptor species  Phys.orgStony Brook University team finds three additional dino species from skulls  NewsdayStony Brook researchers uncover new Velociraptor species using method that could reshape fossil identification  News12 | Long Island",
       "published": "Wed, 09 Dec 2026 14:40:18 GMT",
       "publisher": "The New York Times",
       "tags": {
@@ -8528,11 +8940,51 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "Here\u2019s How to Observe the Andromeda Galaxy This Weekend - WIRED",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkxLazNOZENLSzh3ems4cUZ1NnhYVnlwRXF4Zjh6cW9uSVUyNWZld19NWW1CZmFsa1BNUlFERjhjVkIybVRqN0ZOY1lmSi1BaF9VVFp4aXdYa2JnS0pDaUdoLVBjSFA1eTkzNW1PUW1ZNTBtSFhZT25Ram1EeVYzX1ZHNHI0Y0dQck1J?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Here\u2019s How to Observe the Andromeda Galaxy This Weekend  WIREDA glowing Andromeda to a billion-pixel frame: These are the three best astrophotos I've seen this week  Digital Camera WorldGlowing Andromeda to a billion-pixel frame: These are the best astrophotography images this week  Yahoo",
-      "published": "Fri, 11 Dec 2026 19:24:00 GMT",
-      "publisher": "WIRED",
+      "title": "Nearly 200 years ago, San artists in South Africa painted a strange tusked beast. It may be a creature science only described a decade later, from fossils - Futura, le m\u00e9dia qui explore le monde",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNldZWThFalMwckUxMUJtTHcwbWJhNTROcHVGOFdIMDZPT3lpZ2Q0X0xPd3YxVTNxMHpFVm4yaGg1amJLODRjd1lVeWo1emdRdW5ibEVzcFZvYkNpdUtiWUZsSVpPQ0htR3RIYTVlTk43QllxWHY5VFpHR3RET3V3MS1QSlcxSWp5YXR0VVZxc2dMOVJUMVRMQ0ZKQVdZS09qOE13UHQ0YVZ4cDlzcDlvNXpMeHlfLVd6cHR6NGtpemUyZHd4N2lpeHp6RmFZRmltdkhyWGNkU0ZRb29SWEh2NUJScThycDM0bUk5dmFuOFk2NXdtcTZnTzktWjFMeEJCanBnU3dIX0JxNU9WY2xmM19nMUZoaTlwZzJSQU9B?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Nearly 200 years ago, San artists in South Africa painted a strange tusked beast. It may be a creature science only described a decade later, from fossils  Futura, le m\u00e9dia qui explore le monde",
+      "published": "Sun, 13 Dec 2026 14:37:00 GMT",
+      "publisher": "Futura, le m\u00e9dia qui explore le monde",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "Polyphosphates in samples from asteroid Bennu - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nY3VGUTFjd0pOZkJLSUs2Uy14dVdpWUFVa2J3N2FKZzNVSGdDaTJ3dEJHYzFqVENMRzVQcGVLOUlvemkydlBmY3NpRE42N0VjSkJMMzRqeVZldUJsaXRF?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Polyphosphates in samples from asteroid Bennu  NatureBennu sample reveals life's phosphorus chemistry, answering a question U of A scientists have pursued for nearly 30 years  University of Arizona NewsBennu samples yield triphosphate and longer chains  CASRAIFirst detection of phosphoesters on an asteroid  Chemical & Engineering NewsWhat secrets are hidden in a piece of asteroid Bennu? WashU researchers are finding out  WashU",
+      "published": "Fri, 11 Dec 2026 14:49:50 GMT",
+      "publisher": "Nature",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "Glowing Andromeda to a billion-pixel frame: These are the best astrophotography images this week - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmV0RU9RNUJlSmlUcFFwRTg4SVBBYUlCTVdqT2NITDJOUTlOcm1uNS1UWWJTZEZsVURfdEdaY1RSd0hQS0Y1dnhRVnpza3BBYlhiOHdMcDNNNXFrb0JVMHd4OTNHam84UTlpbUF5Rzk1S2JDMkdDdkZYNk1uakJHUkRCMTJIWnJibXlDUldVZ3Y3amxNVWtlbVZaQ2FMTlBrajQ2a1dnWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Glowing Andromeda to a billion-pixel frame: These are the best astrophotography images this week  YahooHere\u2019s How to Observe the Andromeda Galaxy This Weekend  WIREDA glowing Andromeda to a billion-pixel frame: These are the three best astrophotos I've seen this week  Digital Camera World",
+      "published": "Sat, 12 Dec 2026 13:10:00 GMT",
+      "publisher": "Yahoo",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8548,10 +9000,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "LIVE: Arsenal vs Bournemouth \u2013 Premier League",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss",
-      "content": "Previews, team news and live text commentary as Arsenal host Bournemouth in football&#039;s English Premier League.",
-      "published": "Sun, 13 Dec 2026 11:05:33 +0000",
+      "title": "Somalia relaunches national airline after 35-year absence from the skies",
+      "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+      "content": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
+      "published": "Sun, 13 Dec 2026 16:58:28 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8567,10 +9019,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
-      "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
-      "content": "Oil producers from the Gulf region to Latin America have relied on Chinese demand for two decades. What happens now?",
-      "published": "Sun, 13 Dec 2026 10:42:33 +0000",
+      "title": "Arsenal end winless run to take charge at the top of Premier League",
+      "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league?traffic_source=rss",
+      "content": "Premier League champions end six-match winless streak in all competitions with 4-1 home football win over Bournemouth.",
+      "published": "Sun, 13 Dec 2026 16:17:44 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8586,86 +9038,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "UFC 335: Diego Lopes wins \u2018BMF\u2019 title with 58-second KO of Charles Oliveira",
-      "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
-      "content": "Lopes says he is &#039;in a good position&#039; in the lightweight division after moving up from featherweight.",
-      "published": "Sun, 13 Dec 2026 10:39:11 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Escaped tiger captured after eight-day hunt in India",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
-      "content": "Escaped tiger captured after eight-day hunt in India",
-      "published": "Sun, 13 Dec 2026 10:15:02 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Australia\u2019s Carey and Cummins dig in to draw \u2018tough\u2019 first New Zealand Test",
-      "url": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
-      "content": "Australia were on \u2060307 for 6 when the draw was called in the final session, with Carey on 60 and Cummins on 151-ball 16.",
-      "published": "Sun, 13 Dec 2026 09:33:25 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Photos: Drought and war leave Darfur struggling for survival",
-      "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-      "content": "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence.",
-      "published": "Sun, 13 Dec 2026 09:22:37 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Teen female driver targeting Formula 1 history",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
-      "content": "The road to F1 starts in junior racing series, that\u2019s where a new generation of women racers look to breakthrough.",
-      "published": "Sun, 13 Dec 2026 09:14:02 +0000",
+      "title": "Anti-Semitic banners and shouts of \u2018Mussolini\u2019 mar Lazio vs Roma derby",
+      "url": "https://www.aljazeera.com/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby?traffic_source=rss",
+      "content": "Far-right fans make presence felt at the football derby, which Serie A leaders Lazio won 2-1 to go six points clear.",
+      "published": "Sun, 13 Dec 2026 15:06:06 +0000",
       "tags": {
         "players": [],
         "theaters": [],
