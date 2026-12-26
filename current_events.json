@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-26T07:54:48.863752",
+  "timestamp": "2026-12-26T14:01:07.689278",
   "date": "2026-12-26",
   "meta": {
-    "total_events": 110,
+    "total_events": 70,
     "sources": {
       "tavily": 0,
       "brave": 0,
       "google_cse": 0,
-      "gnews": 80,
+      "gnews": 40,
       "rss": 30
     },
-    "high_relevance_events": 15,
+    "high_relevance_events": 13,
     "prediction_markets": {
-      "polymarket": 10,
+      "polymarket": 12,
       "manifold": 91
     },
     "x_pulse_total_7d": 0,
     "research_papers": 30,
-    "gdelt_articles": 30,
+    "gdelt_articles": 0,
     "fred_metrics": 0,
     "world_bank_indicators": 6,
-    "insider_filings": 22,
+    "insider_filings": 33,
     "congress_filings": 460,
     "short_volume_tickers": 28
   },
@@ -87,8 +87,8 @@
       "low_5d": 80.24
     },
     "BTC": {
-      "price": 49220.01,
-      "change_5d": 2.58,
+      "price": 49547.2,
+      "change_5d": 3.26,
       "high_5d": 50651.16,
       "low_5d": 44620.38
     },
@@ -108,10 +108,24 @@
   "prediction_markets": {
     "polymarket": [
       {
+        "question": "1H Spread: Magic (-9.5)",
+        "outcome_prices": "[\"0.235\", \"0.765\"]",
+        "volume": "9.999998",
+        "liquidity": "21344.6816",
+        "end_date": "2026-12-27T00:00:00Z",
+        "slug": "nba-tor-orl-2026-12-26-1h-spread-home-9pt5",
+        "priorities": [
+          "model_collapse"
+        ],
+        "players": [
+          "AI_Industry"
+        ]
+      },
+      {
         "question": "Will Ousmane Dieng win the 2026-27 NBA Most Improved Player?",
         "outcome_prices": "[\"0.0075\", \"0.9925\"]",
         "volume": "999.76",
-        "liquidity": "1161.65343",
+        "liquidity": "1376.5382",
         "end_date": "2027-07-01T03:59:00Z",
         "slug": "nba-2026-27-most-improved-player-ousmane-dieng",
         "priorities": [],
@@ -120,24 +134,22 @@
         ]
       },
       {
-        "question": "Will Elon Musk post 460-479 tweets from December 25 to January 1, 2027?",
-        "outcome_prices": "[\"0.0145\", \"0.9855\"]",
-        "volume": "9991.956381",
-        "liquidity": "36596.8413",
-        "end_date": "2027-01-01T17:00:00Z",
-        "slug": "elon-musk-of-tweets-december-25-january-1-2027-460-479",
-        "priorities": [
-          "player_movements"
-        ],
+        "question": "Will Donald Trump Jr. win the 2028 Republican presidential nomination?",
+        "outcome_prices": "[\"0.0085\", \"0.9915\"]",
+        "volume": "9996602.390124",
+        "liquidity": "626254.189269014",
+        "end_date": "2028-11-08T04:59:00Z",
+        "slug": "will-donald-trump-jr-win-the-2028-republican-presidential-nomination",
+        "priorities": [],
         "players": [
-          "Musk"
+          "Trump_Admin"
         ]
       },
       {
         "question": "Will Baidu have the best Chinese AI model at the end of December 2026?",
         "outcome_prices": "[\"0.0015\", \"0.9985\"]",
         "volume": "9987.053586",
-        "liquidity": "4921.100607",
+        "liquidity": "5707.949847",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-baidu-have-the-best-chinese-ai-model-at-the-end-of-december-2026",
         "priorities": [],
@@ -149,7 +161,7 @@
         "question": "Will Chronicle play for GIANTX in 2027?",
         "outcome_prices": "[\"0.0005\", \"0.9995\"]",
         "volume": "99.87",
-        "liquidity": "818.66892",
+        "liquidity": "1576.59942",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-chronicle-play-for-giantx-in-2027-1788364450495",
         "priorities": [],
@@ -161,7 +173,7 @@
         "question": "Will the Seattle Kraken make the 2026-27 NHL Playoffs?",
         "outcome_prices": "[\"0.165\", \"0.835\"]",
         "volume": "9986.927412",
-        "liquidity": "3899.6812",
+        "liquidity": "3732.4077",
         "end_date": "2027-04-16T03:59:00Z",
         "slug": "will-the-seattle-kraken-make-the-2026-27-nhl-playoffs",
         "priorities": [],
@@ -171,9 +183,9 @@
       },
       {
         "question": "Will Coldplay release an album before 2028?",
-        "outcome_prices": "[\"0.4\", \"0.6\"]",
+        "outcome_prices": "[\"0.535\", \"0.465\"]",
         "volume": "998.61625",
-        "liquidity": "57.6228",
+        "liquidity": "114.9489",
         "end_date": "2028-01-01T04:59:00Z",
         "slug": "will-coldplay-release-an-album-before-2028",
         "priorities": [],
@@ -182,22 +194,10 @@
         ]
       },
       {
-        "question": "Will Donald Trump Jr. win the 2028 Republican presidential nomination?",
-        "outcome_prices": "[\"0.0085\", \"0.9915\"]",
-        "volume": "9985269.129012",
-        "liquidity": "613872.112321006",
-        "end_date": "2028-11-08T04:59:00Z",
-        "slug": "will-donald-trump-jr-win-the-2028-republican-presidential-nomination",
-        "priorities": [],
-        "players": [
-          "Trump_Admin"
-        ]
-      },
-      {
         "question": "Will an xAI model reach 1475 Overall Arena Score by December 31, 2027?",
-        "outcome_prices": "[\"0.575\", \"0.425\"]",
+        "outcome_prices": "[\"0.655\", \"0.345\"]",
         "volume": "998.369859",
-        "liquidity": "59.5278",
+        "liquidity": "594.9289",
         "end_date": "2028-01-01T04:59:00Z",
         "slug": "will-an-xai-model-reach-1475-overall-arena-score-by-december-31-2027",
         "priorities": [],
@@ -209,7 +209,7 @@
         "question": "Will Lithuania come in 2nd place at Eurovision 2027?",
         "outcome_prices": "[\"0.05\", \"0.95\"]",
         "volume": "99.6",
-        "liquidity": "5034.63928",
+        "liquidity": "5149.82073",
         "end_date": "2027-05-16T03:59:00Z",
         "slug": "will-lithuania-come-in-2nd-place-at-eurovision-2027",
         "priorities": [],
@@ -221,12 +221,36 @@
         "question": "Will Hassan Rouhani be head of state in Iran end of 2026?",
         "outcome_prices": "[\"0.0005\", \"0.9995\"]",
         "volume": "995937.238033",
-        "liquidity": "50816.37792",
+        "liquidity": "51498.09433",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026",
         "priorities": [],
         "players": [
           "Iran"
+        ]
+      },
+      {
+        "question": "Will Tesla be the 2nd largest company by market cap end of 2027?",
+        "outcome_prices": "[\"0.0055\", \"0.9945\"]",
+        "volume": "993.593244",
+        "liquidity": "4343.00083",
+        "end_date": "2028-01-01T04:59:00Z",
+        "slug": "will-tesla-be-the-second-largest-company-in-the-world-by-market-cap-on-december-31-2027",
+        "priorities": [],
+        "players": [
+          "Musk"
+        ]
+      },
+      {
+        "question": "Israel military action on Damascus by December 31, 2026?",
+        "outcome_prices": "[\"0.0085\", \"0.9915\"]",
+        "volume": "9934.88615",
+        "liquidity": "1830.3057",
+        "end_date": "2027-01-01T04:59:00Z",
+        "slug": "israel-military-action-on-damascus-by-december-31-2026",
+        "priorities": [],
+        "players": [
+          "Israel"
         ]
       }
     ],
@@ -413,10 +437,10 @@
       },
       {
         "question": "AI bubble pops in 2026?",
-        "probability": 18.0,
-        "volume": 62553.10244711748,
+        "probability": 18.9,
+        "volume": 62633.10244711748,
         "total_liquidity": 2750,
-        "unique_bettors": 257,
+        "unique_bettors": 258,
         "url": "https://manifold.markets/Louis_Z/ai-bubble-pops-in-2026",
         "priority": "model_collapse",
         "search_term": "AI bubble"
@@ -424,7 +448,7 @@
       {
         "question": "Will the AI bubble pop in 2026?",
         "probability": 5.0,
-        "volume": 164645.0335696433,
+        "volume": 164855.0375531528,
         "total_liquidity": 1000,
         "unique_bettors": 448,
         "url": "https://manifold.markets/256/will-the-ai-bubble-pop-in-2026",
@@ -1509,308 +1533,7 @@
     "source_owner": "OpenAlex (OurResearch nonprofit) \u2014 open scholarly index, inherits academic publishing bias"
   },
   "gdelt": {
-    "articles": [
-      {
-        "title": "\u0421\u043f\u043e\u0440 \u0441 \u0421\u0428\u0410 : \u0432 \u0413\u0440\u0435\u043d\u043b\u0430\u043d\u0434\u0438\u0438 \u043e\u043f\u0430\u0441\u0430\u043b\u0438\u0441\u044c \u043f\u043e\u0445\u0438\u0449\u0435\u043d\u0438\u044f \u043f\u0440\u0435\u043c\u044c\u0435\u0440\u0430",
-        "url": "https://www.dw.com/ru/spor-s-ssa-v-grenlandii-byl-plan-na-slucaj-pohisenia-premerministra/a-80273249",
-        "source_country": "Germany",
-        "language": "Russian",
-        "domain": "dw.com",
-        "seendate": "20261222T011500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "\u683c\u9675\u5170\u5c9b\u5b98\u5458 \uff1a \u66fe\u62c5\u5fc3\u88ab\u7f8e\u56fd\u7ed1\u67b6\u800c\u5236\u5b9a\u5e94\u6025\u9884\u6848",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeyhzv7216835.shtml",
-        "source_country": "China",
-        "language": "Chinese",
-        "domain": "finance.sina.com.cn",
-        "seendate": "20261222T011500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": " \u00ab \u041f\u043e\u043b\u043d\u044b\u0439 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c \u00bb \u043d\u0430\u0434 \u0413\u0440\u0435\u043d\u043b\u0430\u043d\u0434\u0438\u0435\u0439",
-        "url": "https://haqqin.az/newsarchive/402314",
-        "source_country": "Azerbaijan",
-        "language": "Russian",
-        "domain": "haqqin.az",
-        "seendate": "20261225T101500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Cosa c  \u00e8 nellaccordo fra Stati Uniti e Danimarca sulla Groenlandia",
-        "url": "https://www.ilpost.it/2026/09/22/accordo-stati-uniti-danimarca-groenlandia/?homepagePosition=5.1&referrerPost=3763006",
-        "source_country": "Italy",
-        "language": "Italian",
-        "domain": "ilpost.it",
-        "seendate": "20261221T233000Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Streit um Arktisinsel : US - Konflikt um Gr\u00f6nland : Regierungschef f\u00fcrchtete Entf\u00fchrung",
-        "url": "https://www.schwarzwaelder-bote.de/politik/streit-um-arktisinsel-us-konflikt-um-groenland-regierungschef-fuerchtete-entfuehrung-79882715.html",
-        "source_country": "Germany",
-        "language": "German",
-        "domain": "schwarzwaelder-bote.de",
-        "seendate": "20261221T131500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "\u039c\u03c5\u03c3\u03c4\u03b9\u03ba\u03ae \u03b2\u03ac\u03c3\u03b7 \u03c4\u03bf\u03c5 \u03a8\u03c5\u03c7\u03c1\u03bf\u03cd \u03a0\u03bf\u03bb\u03ad\u03bc\u03bf\u03c5 \u03b1\u03c0\u03bf\u03ba\u03ac\u03bb\u03c5\u03c8\u03b5 \u00ab \u03c0\u03c1\u03bf\u03b5\u03b9\u03b4\u03bf\u03c0\u03bf\u03af\u03b7\u03c3\u03b7 \u00bb 416 . 000 \u03b5\u03c4\u03ce\u03bd \u03c3\u03c4\u03b7 \u0393\u03c1\u03bf\u03b9\u03bb\u03b1\u03bd\u03b4\u03af\u03b1",
-        "url": "https://www.enikos.gr/technology/mystiki-vasi-tou-psychrou-polemou-apokalypse-proeidopoiisi-416-000-eton-sti-groilandia/2696170/",
-        "source_country": "Greece",
-        "language": "Greek",
-        "domain": "enikos.gr",
-        "seendate": "20261222T181500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "\u041f\u0440\u0435\u043c\u0454\u0440 \u0413\u0440\u0435\u043d\u043b\u0430\u043d\u0434\u0456\u0457 \u043f\u0456\u0434\u0433\u043e\u0442\u0443\u0432\u0430\u0432 \u043f\u043b\u0430\u043d \u043d\u0430 \u0432\u0438\u043f\u0430\u0434\u043e\u043a \u0437\u0430\u0445\u043e\u043f\u043b\u0435\u043d\u043d\u044f",
-        "url": "https://lb.ua/world/2026/12/22/790108_premier_grenlandiyi_pidgotuvav.html",
-        "source_country": "Ukraine",
-        "language": "Ukrainian",
-        "domain": "lb.ua",
-        "seendate": "20261221T231500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Polar bear and cub shot by police after arriving in Iceland on ice floe from Greenland",
-        "url": "https://www.mirror.co.uk/news/world-news/polar-bears-iceland-shot-dead-37999350",
-        "source_country": "United Kingdom",
-        "language": "English",
-        "domain": "mirror.co.uk",
-        "seendate": "20261221T131500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Groenlandia prepar\u00f3 plan por temor a que EE . UU . secuestrara a su presidente como a Maduro",
-        "url": "https://www.elespectador.com/mundo/europa/groenlandia-preparo-plan-por-temor-a-que-ee-uu-secuestrara-a-su-presidente-como-a-maduro/",
-        "source_country": "Colombia",
-        "language": "Spanish",
-        "domain": "elespectador.com",
-        "seendate": "20261222T011500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "Primer ministro groenland\u00e9s rechaza afirmaciones de Trump sobre posesi\u00f3n de Groenlandia \u2013 EntornoInteligente . com",
-        "url": "https://www.entornointeligente.com/primer-ministro-groenlandes-rechaza-afirmaciones-de-trump-sobre-posesion-de-groenlandia/",
-        "source_country": "Venezuela",
-        "language": "Spanish",
-        "domain": "entornointeligente.com",
-        "seendate": "20261222T181500Z",
-        "priority": "donroe_doctrine",
-        "search_term": "Greenland"
-      },
-      {
-        "title": "\u6fb3\u5927\u5229\u4e9e\u7d93\u6fdf\u662f\u5426\u5df2\u9677\u5165\u8f15\u5ea6\u8870\u9000 \uff1f ",
-        "url": "https://www.hkcna.hk/hk/content/s6b2a447de4b0a99eedc7149d.html",
-        "source_country": "Hong Kong",
-        "language": "Chinese",
-        "domain": "hkcna.hk",
-        "seendate": "20261222T181500Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "\u4e0a\u8bc1\u56fd\u9645\uff5c\u7f8e\u8054\u50a8\u7d27\u7f29\u8d85\u8c03\u62c5\u5fe7\u5347\u6e29 _ \u4e1c\u65b9\u8d22\u5bcc\u7f51",
-        "url": "https://finance.eastmoney.com/a/202612223961135516.html",
-        "source_country": "China",
-        "language": "Chinese",
-        "domain": "finance.eastmoney.com",
-        "seendate": "20261222T040000Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "Bursada kestanede fiyatlar ge\u00e7en y\u0131lla ayn\u0131 ! Tezgahlarda 300 TLden sat\u0131l\u0131yor",
-        "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-kestanede-fiyatlar-gecen-yilla-ayni-tezgahlarda-300-tl-den-satiliyor-1781462",
-        "source_country": "Turkey",
-        "language": "Turkish",
-        "domain": "bursahakimiyet.com.tr",
-        "seendate": "20261225T120000Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "Tras haber entrado en recesi\u00f3n t\u00e9cnica , la actividad econ\u00f3mica se estanc\u00f3 en octubre y marc\u00f3 0 % ",
-        "url": "https://www.cadena3.com/noticia/politica-y-economia/tras-haber-entrado-en-recesion-tecnica-la-actividad-economica-se-estanco-en-octubre-y-marco-0_623795",
-        "source_country": "Argentina",
-        "language": "Spanish",
-        "domain": "cadena3.com",
-        "seendate": "20261221T231500Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "The Guardian duro con Milei :  Pospone la pr\u00f3xima crisis financiera de Argentina  ",
-        "url": "https://urgente24.com/dinero/the-guardian-duro-milei-pospone-la-proxima-crisis-financiera-argentina-n639222",
-        "source_country": "Argentina",
-        "language": "Spanish",
-        "domain": "urgente24.com",
-        "seendate": "20261224T160000Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "Argentina enfrenta paro sindical en medio de recesi\u00f3n , desempleo y p\u00e9rdida salarial",
-        "url": "https://www.globalmedia.mx/articles/argentina_enfrenta_paro_sindical_en_medio_de_recesion_desempleo_y_perdida_salarial",
-        "source_country": "Mexico",
-        "language": "Spanish",
-        "domain": "globalmedia.mx",
-        "seendate": "20261221T233000Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "La Naci\u00f3n / Protesta sindical en Argentina cuestiona el rumbo econ\u00f3mico del gobierno de Milei",
-        "url": "https://www.lanacion.com.py/mundo/2026/12/21/protesta-sindical-en-argentina-cuestiona-el-rumbo-economico-del-gobierno-de-milei/",
-        "source_country": "Paraguay",
-        "language": "Spanish",
-        "domain": "lanacion.com.py",
-        "seendate": "20261221T231500Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "MEF estima que fen\u00f3meno El Ni\u00f1o restar\u00e1 1 , 5 puntos al PBI de Per\u00fa en 2027",
-        "url": "https://larepublica.pe/economia/2026/12/22/mef-estima-que-fenomeno-el-nino-restara-15-puntos-al-pbi-de-peru-en-2027-hnews-527340",
-        "source_country": "Peru",
-        "language": "Spanish",
-        "domain": "larepublica.pe",
-        "seendate": "20261222T181500Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "\u041c\u0438\u0440\u043e\u0432\u043e\u0439 \u0430\u0432\u0442\u043e\u0433\u0438\u0433\u0430\u043d\u0442 \u0437\u0430\u0444\u0438\u043a\u0441\u0438\u0440\u043e\u0432\u0430\u043b \u043e\u0431\u0432\u0430\u043b \u043f\u0440\u043e\u0434\u0430\u0436",
-        "url": "https://lenta.ru/news/2026/12/24/mirovoy-avtogigant-zafiksiroval-obval-prodazh/",
-        "source_country": "Russia",
-        "language": "Russian",
-        "domain": "lenta.ru",
-        "seendate": "20261224T160000Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "\u5168\u74031 / 4\u7ecf\u6d4e\u589e\u957f\u7cfb\u4e8eAI \uff01 \u5b89\u8054\u62c9\u54cd\u8b66\u62a5 \uff1a \u660e\u65af\u57fa\u65f6\u949f  \u5df2\u4e34\u8fd1\u5348\u591c \uff1f _ \u4e1c\u65b9\u8d22\u5bcc\u7f51",
-        "url": "https://finance.eastmoney.com/a/202612223961141252.html",
-        "source_country": "China",
-        "language": "Chinese",
-        "domain": "finance.eastmoney.com",
-        "seendate": "20261222T040000Z",
-        "priority": "financial_consolidation",
-        "search_term": "recession"
-      },
-      {
-        "title": "CFL : une dr\u00f4le de locomotive",
-        "url": "https://www.lequotidien.lu/luxembourg/cfl-une-drole-de-locomotive/1691054",
-        "source_country": "Luxembourg",
-        "language": "French",
-        "domain": "lequotidien.lu",
-        "seendate": "20261221T131500Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": "\u0627\u0644\u0623\u0631\u062f\u0646 \u064a\u0637\u0644\u0642 \u0645\u0633\u0627\u0647\u0645\u0627\u062a\u0647 \u0627\u0644\u0645\u062d\u062f\u062f\u0629 \u0648\u0637\u0646\u064a\u0627 \u0644\u062e\u0641\u0636 \u0627\u0646\u0628\u0639\u0627\u062b\u0627\u062a \u0627\u0644\u063a\u0627\u0632\u0627\u062a \u0627\u0644\u062f\u0641\u064a\u0626\u0629 | \u0634\u0631\u0642 \u0648\u063a\u0631\u0628",
-        "url": "https://www.ammonnews.net/article/1053882",
-        "source_country": "Jordan",
-        "language": "Arabic",
-        "domain": "ammonnews.net",
-        "seendate": "20261220T121500Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": " \u00ab \u03a0\u03c1\u03ac\u03c3\u03b9\u03bd\u03b7 \u03c5\u03c3\u03c4\u03b5\u03c1\u03af\u03b1 \u00bb - \u03a0\u03ce\u03c2 \u03ad\u03bd\u03b1 \u00ab \u03bb\u03ac\u03b8\u03bf\u03c2 \u00bb \u03c4\u03c1\u03b9\u03c3 . \u03be\u03b5\u03c3\u03ba\u03b5\u03c0\u03ac\u03b6\u03b5\u03b9 \u03b5\u03c0\u03b9\u03c3\u03c4\u03b7\u03bc\u03bf\u03bd\u03b9\u03ba\u03cc \u03c6\u03b9\u03ac\u03c3\u03ba\u03bf \u03bc\u03b5\u03b3\u03b1\u03c4\u03cc\u03bd\u03c9\u03bd \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u03ba\u03bb\u03b9\u03bc\u03b1\u03c4\u03b9\u03ba\u03ae \u03b1\u03bb\u03bb\u03b1\u03b3\u03ae",
-        "url": "https://www.bankingnews.gr/diethni/articles/919179/prasine-ysteria-pos-ena-lathos-trisekatommyrion-xeskepazei-epistemoniko-phiasko-megatonon-gia-ten-klimatike-allage",
-        "source_country": "Greece",
-        "language": "Greek",
-        "domain": "bankingnews.gr",
-        "seendate": "20261225T120000Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": " \u00ab \u03a0\u03c1\u03ac\u03c3\u03b9\u03bd\u03b7 \u03c5\u03c3\u03c4\u03b5\u03c1\u03af\u03b1 \u00bb - \u03a0\u03ce\u03c2 \u03ad\u03bd\u03b1 \u00ab \u03bb\u03ac\u03b8\u03bf\u03c2 \u00bb \u03c4\u03c1\u03b9\u03c3 . \u03be\u03b5\u03c3\u03ba\u03b5\u03c0\u03ac\u03b6\u03b5\u03b9 \u03b5\u03c0\u03b9\u03c3\u03c4\u03b7\u03bc\u03bf\u03bd\u03b9\u03ba\u03cc \u03c6\u03b9\u03ac\u03c3\u03ba\u03bf \u03bc\u03b5\u03b3\u03b1\u03c4\u03cc\u03bd\u03c9\u03bd \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u03ba\u03bb\u03b9\u03bc\u03b1\u03c4\u03b9\u03ba\u03ae \u03b1\u03bb\u03bb\u03b1\u03b3\u03ae",
-        "url": "https://www.bankingnews.gr/diethni/articles/919179/prasine-ysteria-pos-ena-lathos-trisekatommyrion-xeskepazei-epistemoniko-phiasko-megatonon-gia-ten-klimatike-allage%20title=",
-        "source_country": "Greece",
-        "language": "Greek",
-        "domain": "bankingnews.gr",
-        "seendate": "20261225T120000Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": "La investigaci\u00f3n en espacios naturales de Andaluc\u00eda tendr\u00e1 ayudas de 50 . 000 a 250 . 000 euros",
-        "url": "https://www.granadahoy.com/andalucia/investigacion-espacios-naturales-andalucia-tendra_0_2008813550.html",
-        "source_country": "Spain",
-        "language": "Spanish",
-        "domain": "granadahoy.com",
-        "seendate": "20261225T101500Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": "\u0906\u091c \u096c \u0935\u091f\u093e \u0938\u0902\u0938\u0926\u0940\u092f \u0938\u092e\u093f\u0924\u093f\u0915\u094b \u092c\u0948\u0920\u0915 \u092c\u0938\u094d\u0926\u0948",
-        "url": "https://www.onlinekhabar.com/2026/12/2081954/six-parliamentary-committees-are-meeting-today-2",
-        "source_country": "Nepal",
-        "language": "Nepali",
-        "domain": "onlinekhabar.com",
-        "seendate": "20261222T011500Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": "Deniz suyu \u0131s\u0131nd\u0131k\u00e7a omega - 3 azal\u0131yor",
-        "url": "https://www.sabah.com.tr/dunya/deniz-suyu-isindikca-omega-3-azaliyor-7729676",
-        "source_country": "Turkey",
-        "language": "Turkish",
-        "domain": "sabah.com.tr",
-        "seendate": "20261226T063000Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": "WhatsApp em clima de Natal : veja como personalizar o app para a data",
-        "url": "https://www.techtudo.com.br/dicas-e-tutoriais/2026/12/whatsapp-em-clima-de-natal-veja-como-personalizar-o-app-para-a-data-edapps.ghtml",
-        "source_country": "Brazil",
-        "language": "Portuguese",
-        "domain": "techtudo.com.br",
-        "seendate": "20261224T164500Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": "Los \u00e1rboles de todo el mundo se adaptar\u00edan al incremento de CO\u2082 : intensificaron la fotos\u00edntesis y usan mejor el agua",
-        "url": "https://larepublica.pe/ciencia/2026/12/21/los-arboles-de-todo-el-mundo-se-adaptarian-al-incremento-de-co-intensificaron-la-fotosintesis-y-usan-mejor-el-agua-765702",
-        "source_country": "Peru",
-        "language": "Spanish",
-        "domain": "larepublica.pe",
-        "seendate": "20261221T233000Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      },
-      {
-        "title": "Afrique Centrale : La sous - r\u00e9gion face \u00e0 un nouveau choc climatique en 2027",
-        "url": "https://fr.allafrica.com/stories/202612250004.html",
-        "source_country": "Nigeria",
-        "language": "French",
-        "domain": "fr.allafrica.com",
-        "seendate": "20261225T101500Z",
-        "priority": "club_of_rome",
-        "search_term": "climate change"
-      }
-    ],
+    "articles": [],
     "source_owner": "GDELT (Kalev Leetaru / Google Jigsaw) \u2014 global news monitor, inherits media editorial bias"
   },
   "fred_sdt": {
@@ -2167,6 +1890,78 @@
         "accession": "0001046179-26-000883"
       },
       {
+        "ticker": "AVGO",
+        "category": "genesis_adjacent",
+        "entity": "O'Toole Amie Thuener  (CIK 0001738007)",
+        "filed": "2026-12-23",
+        "form": "4",
+        "description": "FORM 4",
+        "accession": "0001730168-26-000104"
+      },
+      {
+        "ticker": "AVGO",
+        "category": "genesis_adjacent",
+        "entity": "TAN HOCK E  (CIK 0001211588)",
+        "filed": "2026-12-23",
+        "form": "4",
+        "description": "FORM 4",
+        "accession": "0001730168-26-000102"
+      },
+      {
+        "ticker": "AVGO",
+        "category": "genesis_adjacent",
+        "entity": "Brazeal Mark David  (CIK 0001627720)",
+        "filed": "2026-12-17",
+        "form": "4",
+        "description": "FORM 4",
+        "accession": "0001730168-26-000096"
+      },
+      {
+        "ticker": "AVGO",
+        "category": "genesis_adjacent",
+        "entity": "O'Toole Amie Thuener  (CIK 0001738007)",
+        "filed": "2026-12-17",
+        "form": "4",
+        "description": "FORM 4",
+        "accession": "0001730168-26-000098"
+      },
+      {
+        "ticker": "AVGO",
+        "category": "genesis_adjacent",
+        "entity": "Brazeal Mark David  (CIK 0001627720)",
+        "filed": "2026-12-23",
+        "form": "4",
+        "description": "FORM 4",
+        "accession": "0001730168-26-000100"
+      },
+      {
+        "ticker": "AVGO",
+        "category": "genesis_adjacent",
+        "entity": "Kawwas Charlie B  (CIK 0001608425)",
+        "filed": "2026-12-23",
+        "form": "4",
+        "description": "FORM 4",
+        "accession": "0001608425-26-000004"
+      },
+      {
+        "ticker": "AVGO",
+        "category": "genesis_adjacent",
+        "entity": "SAMUELI HENRY  (CIK 0001201633)",
+        "filed": "2026-12-16",
+        "form": "4",
+        "description": "OWNERSHIP DOCUMENT",
+        "accession": "0001104659-26-137886"
+      },
+      {
+        "ticker": "AVGO",
+        "category": "genesis_adjacent",
+        "entity": "SAMUELI HENRY  (CIK 0001201633)",
+        "filed": "2026-12-16",
+        "form": "4",
+        "description": "OWNERSHIP DOCUMENT",
+        "accession": "0001104659-26-137882"
+      },
+      {
         "ticker": "MRVL",
         "category": "genesis_adjacent",
         "entity": "Bharathi Sandeep  (CIK 0001975808)",
@@ -2284,6 +2079,33 @@
         "accession": "0001193125-26-503088"
       },
       {
+        "ticker": "NEE",
+        "category": "genesis_adjacent",
+        "entity": "PORGES DAVID L  (CIK 0001240752)",
+        "filed": "2026-12-16",
+        "form": "4",
+        "description": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+        "accession": "0001240752-26-000010"
+      },
+      {
+        "ticker": "NEE",
+        "category": "genesis_adjacent",
+        "entity": "CAMAREN JAMES LAWRENCE  (CIK 0001212969)",
+        "filed": "2026-12-16",
+        "form": "4",
+        "description": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+        "accession": "0001212969-26-000010"
+      },
+      {
+        "ticker": "NEE",
+        "category": "genesis_adjacent",
+        "entity": "Arnaboldi Nicole S  (CIK 0001950032)",
+        "filed": "2026-12-16",
+        "form": "4",
+        "description": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+        "accession": "0001950032-26-000018"
+      },
+      {
         "ticker": "VST",
         "category": "genesis_adjacent",
         "entity": "Moore Stephanie Zapata  (CIK 0001703634)",
@@ -2294,10 +2116,10 @@
       }
     ],
     "summary": {
-      "total_filings": 22,
-      "genesis_filings": 22,
+      "total_filings": 33,
+      "genesis_filings": 33,
       "rug_filings": 0,
-      "genesis_tickers_active": 8,
+      "genesis_tickers_active": 10,
       "rug_tickers_active": 0
     },
     "source_owner": "SEC EDGAR \u2014 mandatory public filings, no editorial bias, 2-day filing delay"
@@ -6756,29 +6578,26 @@
   },
   "dimension_summary": {
     "WHO": {
-      "China": 29,
-      "Trump_Admin": 8,
-      "Israel": 6,
-      "Altman": 5,
-      "Musk": 5,
-      "Iran": 2,
-      "AI_Industry": 2,
-      "BRICS": 1,
-      "Genesis_Mission": 1
+      "China": 13,
+      "Israel": 8,
+      "Trump_Admin": 7,
+      "Iran": 3,
+      "Altman": 3,
+      "Musk": 2,
+      "AI_Industry": 1
     },
     "WHERE": {
-      "Europe": 24,
-      "Domestic_US": 11,
-      "Middle_East": 7,
-      "Indo_Pacific": 7,
-      "Latin_America": 5,
-      "Dead_Internet": 3,
+      "Europe": 20,
+      "Middle_East": 12,
+      "Domestic_US": 8,
+      "Indo_Pacific": 4,
+      "Latin_America": 3,
+      "Dead_Internet": 1,
       "Financial_System": 1
     },
     "WHY": {
-      "Compute_Control": 4,
-      "Military_Tech": 4,
-      "Bifurcation_Signals": 2,
+      "Compute_Control": 3,
+      "Military_Tech": 3,
       "Resource_Grab": 2,
       "Financial_Consolidation": 1
     }
@@ -6786,10 +6605,39 @@
   "events": [
     {
       "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Trump Says He\u2019ll Sign Chip Export Bill. China Warns of \u2018Countermeasures\u2019 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Trump Says He\u2019ll Sign Chip Export Bill. China Warns of \u2018Countermeasures\u2019  GizmodoChina warns of \"chaos\" if Trump signs chip exports bill  AxiosChina pledges retaliatory measures if U.S. enacts chip export bill  Seeking Alpha\u2018Unnecessary and Unwise\u2019: China, Europe and Japan Blast U.S. Chip Curbs  The New York TimesTrump says he'll sign chip export control bill that Congress passed unanimously  ABC News - Breaking News, Latest News and Videos",
+      "published": "Sat, 26 Dec 2026 02:01:43 GMT",
+      "publisher": "Gizmodo",
+      "tags": {
+        "players": [
+          "Trump_Admin",
+          "China"
+        ],
+        "theaters": [
+          "Domestic_US",
+          "Indo_Pacific",
+          "Europe"
+        ],
+        "incentives": [
+          "Compute_Control"
+        ],
+        "relevance": 6,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
       "topic": "WORLD",
       "title": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans - The Times of Israel",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGszaDRQemd6YjNVQlRUSXVGM1lKZExhMkx1UnU0Ulczam1xb1RLRTBtNEVONHhiSmZYMmFyME1LQVV2ZnI0X0FUZHB1ZlE3WUtaV283WkdXMVVabXBoanZIRG4yZVZGc0FqejdxQTM1ZFVrUWdIdDZTRGxydWd2TlhDMkZVdGcydjBBaW9RNW1iNFNLVUtWR3h0UllUcjdHTjR2ZVpTbFRucFBHaUJERXVn0gG3AUFVX3lxTE5TUHVIOFNVdFlVMkExNEstZVlPb09iemZRYlBLaHFmSTNlWTlsRDFucnE0ODJORF9XQmtjc0Y2ZnFRU1ZEck5BdllwN2R3RU1QenRNeWswMk5VY2ltV0xoRDFDTEd4NHl1emZmNXVNWGludDBodUVjSC1NV2t0TFNWUkV4RWo5NExWTDVYQlJkR1h0T0Rtc2pmTGVDTkVEQU55ZFlfbWVORGFMcEc1YnlYYjMtRk44WQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans  The Times of IsraelIsrael agrees to Syria dialogue, Eisenkot says after meeting Trump  ReutersAnalysis \u2022 Eisenkot's most dangerous front is at home  HaaretzEisenkot to tell Trump Iranian regime can\u2019t be toppled from the air \u2014 PM\u2019s office  The Times of IsraelIsrael weighs Mount Hermon withdrawal in potential security agreement with Syria  The Jerusalem Post",
+      "content": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans  The Times of IsraelAnalysis \u2022 Eisenkot's English: The fake outrage, Netanyahu's lies and what really matters  HaaretzAfter first Eisenkot meeting, Trump says no plan to strike Iran now  PoliticoIsrael weighs Mount Hermon withdrawal in potential security agreement with Syria  The Jerusalem PostEisenkot Strikes a New Tone to Reset Israel\u2019s Relationship With the U.S.  The New York Times",
       "published": "Fri, 25 Dec 2026 07:13:00 GMT",
       "publisher": "The Times of Israel",
       "tags": {
@@ -6800,40 +6648,10 @@
           "Iran"
         ],
         "theaters": [
-          "Middle_East",
-          "Europe"
+          "Middle_East"
         ],
         "incentives": [],
-        "relevance": 6,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Trump Says He\u2019ll Sign Chip Export Bill. China Warns of \u2018Countermeasures\u2019 - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Trump Says He\u2019ll Sign Chip Export Bill. China Warns of \u2018Countermeasures\u2019  GizmodoChina warns of \"chaos\" if Trump signs chip exports bill  Yahoo\u2018Unnecessary and Unwise\u2019: China, Europe and Japan Blast U.S. Chip Curbs  The New York TimesTrump will sign sweeping export controls bill despite reservations  NBC NewsTrump to sign bill restricting China's access to AI chips; Beijing threatens retaliation  Reuters",
-      "published": "Sat, 26 Dec 2026 02:01:43 GMT",
-      "publisher": "Gizmodo",
-      "tags": {
-        "players": [
-          "Trump_Admin",
-          "China"
-        ],
-        "theaters": [
-          "Indo_Pacific",
-          "Europe"
-        ],
-        "incentives": [
-          "Compute_Control",
-          "Bifurcation_Signals"
-        ],
-        "relevance": 6,
+        "relevance": 5,
         "source_owner": "gnews",
         "owner_note": "Google News \u2014 Google controls ranking and visibility"
       },
@@ -6844,22 +6662,21 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Japan approves a record \u20ac77.3 billion defence budget - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcERGaHZnZExLamhDbEo1ZnpVSFN0aXFhVEZjWlVHNFFBZFVfRXVhSTJOQzNtdDBFMDRkUDNVWEY4cVMxeW9WWXZ5bDdFMjdfeUlpRnRJYlF5WUZlUTh6M3MwWVh0Uk5KTGV1czZKUUpjZU5QNGFkbGh1ZVNqdkVFNWQyYjB5TkNXSmJlQUFWSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Japan approves a record \u20ac77.3 billion defence budget  Euronews.comJapan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities  PBSIs Japan\u2019s $410bn defence overhaul aimed at countering China?  Al JazeeraJapan's record budget rides tax windfall, but long-term fiscal risks loom  Yahoo FinanceJapan Approves Record Draft Defense Budget with VLS Submarine Plans  Naval News",
-      "published": "Fri, 25 Dec 2026 16:29:51 GMT",
-      "publisher": "Euronews.com",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
+      "content": "Israeli attacks on Gaza kill at least four Palestinians, wound girl  Al JazeeraIsraeli strikes in Gaza kill eight people, Palestinian officials say  Reuters4 reportedly killed in Gaza; IDF identifies 2 as terror operatives who crossed Yellow Line  The Times of IsraelIsraeli fire kills at least 4 people in Gaza, and other Mideast news  NPRAirstrikes pound three locations in Gaza after Israel tells residents to evacuate  Yahoo",
+      "published": "Sat, 26 Dec 2026 13:19:18 GMT",
+      "publisher": "Al Jazeera",
       "tags": {
         "players": [
-          "China"
+          "Israel"
         ],
         "theaters": [
-          "Indo_Pacific",
+          "Domestic_US",
+          "Middle_East",
           "Europe"
         ],
-        "incentives": [
-          "Military_Tech"
-        ],
+        "incentives": [],
         "relevance": 4,
         "source_owner": "gnews",
         "owner_note": "Google News \u2014 Google controls ranking and visibility"
@@ -6870,21 +6687,74 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmx6V3owaUtWcHBTYktiZjJZRjc4eGl3dHVCYjQ5U3ZKRXlabTdVcFJGX2d3b0pFdERXTzVVRF9rVXh4d0NZVmtfbXk5aXVpYVJ4c2l3VmMyZVlHb0hKTmhEaEFSRC1vMHlPOVRwbC01eGdUSVlxRGZPVVVKTnRySGdSbjJEdEhVRzN4NmwtT2VZQ21DaTU4UXpWYXk4OEw0WEE2TnhPZEZ2WVJxdll3eG1ud2s?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow  Bloomberg.comChinese shares close lower Friday  chinadailyhkChina's A-Share Indexes Close Lower; Shanghai Composite Falls Below 3,560 as Rare Earth Sector Surges Against the Trend  BigGo FinanceChina\u2019s AI Dreams Meet Shanghai\u2019s Stock Market Reality  ForbesGoldman Sachs\u2019 2027 Outlook for Chinese Equities: Upgrades Hong Kong Stocks to Overweight as Opportunities Beyond AI Emerge  \u5bcc\u9014\u725b\u725b",
-      "published": "Fri, 25 Dec 2026 05:21:00 GMT",
-      "publisher": "Bloomberg.com",
+      "topic": "WORLD",
+      "title": "Iraq authorities vow to respond \u2018with iron fist\u2019 after pro-Iran group threatens US embassy - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWMyZURablpMb2YwV0VDbk1KV1RERWRpQzA3REllUW1wbzY2ak5sTGpBU0tDYWdVWEI3RkY0LVhCb25xQ3hsSUg2UHJOM1RCWDdtdG9ydXZkSUJFSllET2FVZ1dXdUpwaEJXb09QM2c5X3ZFWldBUGRUVVFVWlh6TU5ndUY2ZlFySlEwZEtFN2FMOEpYbXNndUxzRDBWSEFZT0NTVDJpSVc2aXBWVU1yLWdJWEJqQTZvdVBN0gHAAUFVX3lxTE05YlFKX3c1TEgwUTdqWGRueEJJaHBUTDBPM1B5SjZDakFMdDB6LUJQWTVDQjlpbk12UGJMdGZKLU1BWjJ3S3c4ckFPNkJMNEhkWWZUNGFzTndrNnlpS09VZEdfSW1lbE5xN0xyakNEV2JFdlNSQWhEbFBydVM0UjBRQ2xxV2phaW80TFNJbzVqVHRrTlljTFA5R0lWLU5FbEt5Q09qWEVSemZ6V0JWWWVWT2VxUW8zUVdkVUJWa2JLUg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Iraq authorities vow to respond \u2018with iron fist\u2019 after pro-Iran group threatens US embassy  The Times of IsraelIran war live: Kataib Hezbollah issues warning over US embassy in Baghdad  Al JazeeraIraq puts security forces on highest alert after militia threat  ReutersLive - Iran-backed groups raise regional tensions as Iraq pushes back against militias  Iran InternationalIraqi militia warns residents near U.S. embassy to move, sparking Baghdad clampdown  NBC News",
+      "published": "Sat, 26 Dec 2026 16:08:58 GMT",
+      "publisher": "The Times of Israel",
+      "tags": {
+        "players": [
+          "Israel",
+          "Iran"
+        ],
+        "theaters": [
+          "Middle_East",
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 4,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message  The GuardianPope Leo XIV warns of AI risks in Christmas Day message  MashablePope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message  NPRPope: Wars and injustices stem from \u2018failure to recognize\u2019 the face God chose  Vatican NewsUrbi Et Orbi: Pope Leo XIV Condemns \u2018Grave Violations of International Humanitarian Law\u2019  National Catholic Register",
+      "published": "Sat, 26 Dec 2026 02:30:00 GMT",
+      "publisher": "The Guardian",
       "tags": {
         "players": [
           "Altman",
+          "Israel"
+        ],
+        "theaters": [
+          "Middle_East",
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 4,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans - Naval News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDRuVnpSakdDMXhKdjBjWG9aLXREUm14TlpjLS1FWm5xQ0p3MHVDdlFaOUVFcEkwcnpBOThMYmdOYU1FNkF6MlRfcURiakkxNlRFc3Y2R2RUX21vNmt5WGxWdFFRZHh2SDd0alN3WGNxdEZfOEp3TmJNcTVFZDdpem1YQlZWMDZhdTFXS1FLMk1MenIzTHZNQg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans  Naval NewsJapan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities  PBSIs Japan\u2019s $410bn defence overhaul aimed at countering China?  Al JazeeraJapan to Spend Record $78.5 Billion on Defense in FY2027  Bloomberg.comJapan's record budget rides tax windfall, but long-term fiscal risks loom  Reuters",
+      "published": "Fri, 25 Dec 2026 10:38:12 GMT",
+      "publisher": "Naval News",
+      "tags": {
+        "players": [
           "China"
         ],
-        "theaters": [],
+        "theaters": [
+          "Indo_Pacific",
+          "Europe"
+        ],
         "incentives": [
-          "Compute_Control",
-          "Resource_Grab"
+          "Military_Tech"
         ],
         "relevance": 4,
         "source_owner": "gnews",
@@ -6948,20 +6818,21 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYVJnbDBSUFM2c3NFM01IRXkzSU9QeFh6U0d5T2ZId0ktMUFQX29IV2R1VHk5UGU3dklNSk1DUTF6LWduaUExVnhkSllrbDFxOHV2U21mc05teFIzZW5wUVFhSTY1S2c1M0NpQXBYV3ZhZFZDLXpGLW1IbUt5M3FKU3JnaFg1NTdTR29tVlFwdTAzaTI5RmR1SmFQcHV1YjdKME5IQmNLekM4T2pZVkE2cHlR0gG3AUFVX3lxTFB4d1ZnSWRZUzdkekpJLTZLWmpyUEt2YXlwQkVTdnZ5V283Q2xkZktZWW9qeWd0eVljU1pTenAwTWRFQ0hqQkZUcTdha214ME9BcTlEcGxwS3o3WTRJQzA5d0piV0haLU80NmM4aF8xcEFZcFVqblNZSTRJc3dBYTZFZlVhcGNEZnVWWG0zaTU4YUdQNzVVMnlxbkhBejFRQnFzZHBhWVVxRE8xaVdIaU9XbFptZTJUVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing  Al JazeeraPope Leo\u2019s Christmas message: \u2018Wake-up call\u2019 needed on AI  CNNPope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message  NPRPope: Wars and injustices stem from \u2018failure to recognize\u2019 the face God chose  Vatican NewsPope Leo XIV warns of AI risks in Christmas Day message  Mashable",
-      "published": "Fri, 25 Dec 2026 15:32:01 GMT",
-      "publisher": "Al Jazeera",
+      "title": "Finland reports new suspected Russian plane violation after protest over downed missile - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblNqTkdjd1FmaXRlbXNoZE43NEo5NFd0QXNvZTFfZk1CV2h1TEdZQmVFa3lacndFbHBfM3NsTlpWeUFWbEZLR2JRN2lnV2VBVU0xSnVXZGZpbTEwLXN0MGc1TzBSank3WlM0cW5XSTh0UzE3NlR6bXczNWE1TS1XOVJRRlhMWUxZalhjajNseGU3cG9odkRSTkVjNHpZZjlLbVBvUmZfRy0zMHFCQzJEMDhQekI1M3VvWUJKU1psamM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Finland reports new suspected Russian plane violation after protest over downed missile  Euronews.comFinland Says Russia Has Violated Its Airspace a Second Time This Week  WSJFinland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation  ReutersFinnish fighter jets shoot down suspected drone or missile in country\u2019s airspace  AP NewsFinland Says Downed Object Was \u2018Likely\u2019 a Russian Cruise Missile  The New York Times",
+      "published": "Sat, 26 Dec 2026 07:46:15 GMT",
+      "publisher": "Euronews.com",
       "tags": {
         "players": [
-          "Israel"
+          "China"
         ],
         "theaters": [
-          "Middle_East",
           "Europe"
         ],
-        "incentives": [],
+        "incentives": [
+          "Military_Tech"
+        ],
         "relevance": 3,
         "source_owner": "gnews",
         "owner_note": "Google News \u2014 Google controls ranking and visibility"
@@ -6973,92 +6844,18 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Thousands Set to Heed Netanyahu\u2019s Call for New Antigovernment Rally in Israel - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Thousands Set to Heed Netanyahu\u2019s Call for New Antigovernment Rally in Israel  The New York TimesOver 130 former lawmakers, including 2 ex-PMs, condemn anti-Arab \u2018violence and pogroms\u2019  The Times of IsraelPolice to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report  The Jerusalem PostNetanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent  ReutersOpinion | Israel, meet your 'few bad apples'  Haaretz",
-      "published": "Sat, 26 Dec 2026 11:49:48 GMT",
+      "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWnZkUmk2NlFra3BkWjE0UnV6X3ZwQ2ZmRU5xSVNCQ2czNTFJSlZtMkRRamVjSXFYUnhjWlFpT3Nac3N3NGd3WFdXUTMyWTgxb2FFelBPMEN2UGlGTmdmMXNIWEJ2NlBURmtUV3Q3a2hrMmk3aVNmdkdTUFhvT2FIY1IwbFRJMWhzNHI2dENpeE1VMjFKN29PWXlLLXdXakE3RXM2aDZPV3AtY3BUb0cxQkVpNmJNM0JxNGcydXJFUkV3OVBaODVISEJUcDZuRHlG?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.  The New York Times\u2018We pray to stop war\u2019: Gaza\u2019s Christians mark Christmas amid uncertainty  Al JazeeraVatican\u2019s top representative travels to Gaza for Christmas Mass  NPRCAIR Calls on Congress, Christian Pro-Israel Leaders To Condemn Israeli Bombing of Homes Near Gaza Church and Catholic Aid Org on Christmas Eve  CAIRAmid Gaza\u2019s freezing winter, Holy Land Christians insist on celebrating Christmas as a sign of hop",
+      "published": "Sat, 26 Dec 2026 15:33:20 GMT",
       "publisher": "The New York Times",
       "tags": {
         "players": [
           "Israel"
         ],
         "theaters": [
-          "Middle_East",
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "El Nino Rains Push Paraguay River To Record High As Storm Deaths Mount - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXJTejN6Z1l1ZDZjMWJvRHI1Zkd5QUNIYVhhNGt1emtValVJTEVfTWF5dk5HOThjY1RXWC0zaFgzT0lLV05pWURjQ1pfR0diSWdERi1PZE16V1JQT2QyanMtQXpiQmN5UnRyTDRJV04tTnhOb3JKTFV3RnNmaEhzWllNTDNkNnk4QXhRbHJZMG1ZZzd5QTFLR1diWmdpemFTN2wzYTdRbGZsU3lt?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "El Nino Rains Push Paraguay River To Record High As Storm Deaths Mount  Barron'sParaguay deploys soldiers to tackle 'climate catastrophe' after deadly storms  ReutersParaguay Floods  Idaho State JournalBrazil sends humanitarian mission to Paraguay as floods kill more than 25  MercoPressParaguay reaches Christmas Eve hard hit by El Ni\u00f1o and climate crisis  EFE - Agencia de noticias",
-      "published": "Fri, 25 Dec 2026 17:29:00 GMT",
-      "publisher": "Barron's",
-      "tags": {
-        "players": [],
-        "theaters": [
           "Domestic_US",
-          "Europe",
-          "Latin_America"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Trump questions Serbia explosions: \u2018Why would it be Russia?\u2019 - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXhsWFlYWVRvS0tULXhfY2l5TElNaUF5cXZ6MDd2ZU9zLU0wXzR6eEJ1VkZGM0hDWWZwalB3eEtqUnVlODlmekpHVUJ5UXpwU2pZNzhQaUFXRTd5M2gyNG5YSmN5MzlveWtBdkF0aVE0dDZxVzAzeng1eGluQU5iNkRuUFRwa1V2TXdVODM3QWJXS1VKZVJwdWFZa9IBoAFBVV95cUxNWjJFUmw3OHNfam5zYVd0bUE3dlhXclpBU0E2eWxuTXZxRjl1dFlSQ3N6THhJX1ItT1Flb0w3OTdkcFJmMG1OYTRjUVJ5U0JBNGxTdkxUa0IwSkNaQXRsOE50MDRwTm0xbVRxaENJOGVQeHpHLTNtNVRVTS1KcF8yLTQ5VVhUWnl3UDlTR2RxaHNVUGhZSnNRbkFHN2hoLUZy?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Trump questions Serbia explosions: \u2018Why would it be Russia?\u2019  The HillBlasts in Serbia Send Message to Russia\u2019s Onetime Friends: No One Is Safe  The New York TimesTrump questions suspected Russian sabotage behind Serbia blasts  AP News\u2018Why would it be Russia?\u2019: Trump questions cause of deadly Serbia blasts  NBC NewsFred Fleitz to Newsmax: Desperate Russia Likely Behind Serbia Blasts  Yahoo",
-      "published": "Fri, 25 Dec 2026 19:04:00 GMT",
-      "publisher": "The Hill",
-      "tags": {
-        "players": [
-          "Trump_Admin"
-        ],
-        "theaters": [
-          "Dead_Internet",
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "North Korea\u2019s leader attends opening of ski resort with daughter in tow - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmN6OXJqRkc0dHpHeXJrdS03VVpGdm9uSTA3SDBwQnQ2aXVoWTB0ZmlUX1dzOEc4S1A2SWI1RjV0ZzNZeVZUZmNJZ1ZzUEd3b3d0RFBUZER4VkxxNTh3TmxDSG1GNTl0UUx2MFMzN2dDNG5CYlNPWmFGRUFWeWgydl9tSU9mMTNmNXVYNkM2akczLXFERkRBMjFNdjhMY0NpcVVrZm1PUEczd3dQLU9qbVVB0gG3AUFVX3lxTFAtTjZsd0VTQjRZME5wQUZUS3B3SnJZNVpCTllBN3MzQURDLTJZSXFaWmVRSzdXVXFsYkhDdFN1Y2NNRFhqWlBQWk1ESlV5UmRZdWVRb05wbWx4bUJwY0g5X1A1OThFVENFa1U5RjR6b0RTNWFXbENLY29xbHYtYm9CZHdoclphcTJJN3dWaDRfVmJlU0NES3paM0Y5MDI2RFlKY1pxWC0xRzY0dUZRMEozV05FbFVwQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "North Korea\u2019s leader attends opening of ski resort with daughter in tow  Al JazeeraNorth Korea's Kim marks ski resort opening as 'revolutionary' success  ReutersKim Jong Un touts 'civilized life' at new ski resort opening near Chinese border  Fox NewsKim Jong Un opens ski resort on China border, a centerpiece of his tourism drive  NK NewsNorth Korea Releases Another Ski Photo of Kim Ju-ae in Leather Coat  \uc870\uc120\uc77c\ubcf4",
-      "published": "Sat, 26 Dec 2026 05:34:44 GMT",
-      "publisher": "Al Jazeera",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Indo_Pacific",
-          "Europe"
+          "Middle_East"
         ],
         "incentives": [],
         "relevance": 3,
@@ -7072,18 +6869,18 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "How to claim SpaceX shares in your Trump Account and who gets them - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZEVHMmVQREN5TWprWWxNOVRtX2hIcUN3bzNiSVh3amt6ajRWSklnZWVxQlFmMTJQMTBMaVFUZk9MQWVqelJIMWVGM3pZelllcHB3ejE3SzNrOTNwM3FBNFVuUGZkTFBRQVFodHhRQ0dPZmlGdzhtVVYtaUkxYm1Rd2ZCRzMtbE51RzFmUk1IUloyZnpiZUZVY0lSMG5mZlRfS0ZmVmFYN2kzYkdF?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "How to claim SpaceX shares in your Trump Account and who gets them  USA TodayOpinion | Musk Sets an Example for the Buffetts  WSJHelp Your Grandchild Build a Strong Financial Future  Social Security Administration (.gov)2 SpaceX shares arrive in millions of Trump Accounts for children  NPRSpaceX stock donations sparked 2.3 million Trump Account sign-ups. There's still time to claim yours.  Yahoo Finance",
-      "published": "Thu, 24 Dec 2026 17:18:00 GMT",
-      "publisher": "USA Today",
+      "title": "UAE official backs out of Trump-linked crypto firm investment - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wd19BdjJVa1ZqdVVXS0tmaEhuaXM1U0JWZkUxelYtUTdEMjVNQmVyMzdoRlN1TEZ0c3R3VFh2dnhfSnY2cTR0RjdUdjZGSjNqLXNLU1RoLVkyQTdkTHFr?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "UAE official backs out of Trump-linked crypto firm investment  The Jerusalem PostUAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says  CNBCEmirati Royal Pulls Investment in Trump Family Crypto Firm  The New York TimesExclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes  WSJUAE official ditches stake in Trump family crypto company: Report  The Hill",
+      "published": "Sat, 26 Dec 2026 04:13:43 GMT",
+      "publisher": "The Jerusalem Post",
       "tags": {
         "players": [
-          "Musk",
           "Trump_Admin"
         ],
         "theaters": [
-          "Domestic_US"
+          "Domestic_US",
+          "Middle_East"
         ],
         "incentives": [],
         "relevance": 3,
@@ -7096,46 +6893,21 @@
     },
     {
       "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Japanese game creators discuss 2027 ambitions - Gematsu",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVRNbzc0anZaSHpsNDBScktteF83Z042UThQSGtnU0hrVFhKRllvbHBiRHp6aEZKckdPd3ZBbTBHdms5UlRQcDVoTEg0NzVnQVFyMFR4ZkZGY3l5NkI3blNWbjlZR2V3MlRHMHdObFk2NTh6SUIwalo5RTRGQ1EtR3ZISQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Japanese game creators discuss 2027 ambitions  GematsuKingdom Hearts Team Wishes Fans Happy Holidays Ahead of Sequel Release  LaughingPlace.comKingdom Hearts IV co-direct reaffirms 2027 launch plans, discusses game scope  GoNintendoKingdom Hearts IV Co-Director Teases One of the Largest Games in the Series Ahead of 2027 Launch  TwistedVoxelJapanese game developers offer a glimpse into 2027: Kingdom Hearts IV, new RPGs and major comebacks  PlayFront",
-      "published": "Sat, 26 Dec 2026 01:27:49 GMT",
-      "publisher": "Gematsu",
+      "topic": "BUSINESS",
+      "title": "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmx6V3owaUtWcHBTYktiZjJZRjc4eGl3dHVCYjQ5U3ZKRXlabTdVcFJGX2d3b0pFdERXTzVVRF9rVXh4d0NZVmtfbXk5aXVpYVJ4c2l3VmMyZVlHb0hKTmhEaEFSRC1vMHlPOVRwbC01eGdUSVlxRGZPVVVKTnRySGdSbjJEdEhVRzN4NmwtT2VZQ21DaTU4UXpWYXk4OEw0WEE2TnhPZEZ2WVJxdll3eG1ud2s?oc=5",
+      "content": "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow  Bloomberg.comChinese shares close lower Friday  chinadailyhkChina's A-Share Indexes Close Lower; Shanghai Composite Falls Below 3,560 as Rare Earth Sector Surges Against the Trend  BigGo FinanceA-Share Midday Review | Major Indices Diverge; Embodied AI Supply Chain Surges; Auto Parts Stocks Active  MoomooChina Shares Give Back Gains After Authorities\u2019 Rare Midday Support Vow  TradingView",
+      "published": "Fri, 25 Dec 2026 05:21:00 GMT",
+      "publisher": "Bloomberg.com",
       "tags": {
         "players": [
           "China"
         ],
-        "theaters": [
-          "Indo_Pacific",
-          "Europe"
+        "theaters": [],
+        "incentives": [
+          "Compute_Control",
+          "Resource_Grab"
         ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Russian, Chinese scientists exchange fire over big superconductor discovery - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1ZnejRtQTRyeGRycWpUeWc1WWJDbzY4VkdrRmFfbUc3S3hia1VfTnM2Nl84WUlhaDBrWWl3MHBmcDRLYjJPUFBBaWMzeFdwZmpPN1kxM1lwcnloY2lFdUlKSzQ3VkdfWlZKRktoa2llUmxaRE82ZFFhS0pBQnVBZVlwR1NubC1XblJjczRaMkRsTWxZbXFQQ3ZTazJZeEFxSElfa2ZqUHhJSlYyZW5zNWoySWQ2RnM4MXNDN0RfS25FM0E3SmlSQ2djMGRKQjI3TldGYXFoRjRYaG11RGfSAd4BQVVfeXFMTnFMSlRlRDEtSUtmN3NFQm45bjBIT0hpNEs2RmwzaGx0YUNkWlFsLWREWW9OdElOUk01aVkwenNobExYQXdvTXpCejBLODJNRU9KUTlLRFp2Q21kU3NCQ0o2RE95TlN0amRVbUJHTzRKck9RMlJHZWdwWlE4VEhXakkwY0JrTWoxMWhlQ0pTYXZlWkxNSDB4NjYtb1NxU0FieDZnbDZuOEkzN1pUcVJlQUNTd3pXdkt6RkF5UVdDSXZ3TVc1Q0tlNTJrU2xiZ1VRbmVYbUFLMlphZG84cl9B?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Russian, Chinese scientists exchange fire over big superconductor discovery  South China Morning PostThe Quest for a Room-Temperature Superconductor Just Hit a Major Milestone  Popular MechanicsSuperconductivity Achieved Above 0\u00b0C, And This Time It\u2019s For Real  IFLScienceChinese scientists report superconductivity at temperatures close to 0\u00b0C  TV BRICSSuperconductivity in High-Pressure Hydrides confirmed near the ice point  Max-Planck-Gesellschaft",
-      "published": "Mon, 21 Dec 2026 02:29:19 GMT",
-      "publisher": "South China Morning Post",
-      "tags": {
-        "players": [
-          "China",
-          "BRICS"
-        ],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
         "relevance": 3,
         "source_owner": "gnews",
         "owner_note": "Google News \u2014 Google controls ranking and visibility"
@@ -7171,63 +6943,16 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died - AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died  AP NewsBoko Haram kills 56 Chad soldiers near Niger border, army says  BBCChad says 56 soldiers killed in Boko Haram attack  Al JazeeraBoko Haram kills 56 Chadian soldiers amid surge in jihadist violence  The GuardianIslamist Boko Haram attack kills 56 soldiers in Chad  The Times of Israel",
-      "published": "Sat, 26 Dec 2026 10:33:00 GMT",
-      "publisher": "AP News",
+      "title": "Trump administration warns American tourists of reported Christmas ban in Maldives - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjRSLWk5S21yejZnUUpGbnZuTWg2Y0lwdER6M2tLd0c4WjFjbG1XcDZMbnVicFFuZzRONE1welR6cUs0NE1sQjN1ZlFWeks4TEEyRE9ISWFfOW0tckczZExUbUtibkxwazVmdU95UF9aclBuckxJaWYtS21qa09fZmp3QkNXemFNUnlqcnJxclBnYUd4WkJnNWQySlBsaFV5V3RNbGJDOFB1WFnSAbABQVVfeXFMTkpJZTZPU3pIeGZSVXFXQTVzeWgyYTVpZUl2V3BScEstZ1N6Q0tHOFZINEE4a1p1cGJzUmhnMWd5SU5TSVF0Q0RhV1YydmJsaHRIeEJSOVJSQ0RkOGxuRS1URm5YMHNLbU81NXZ1YlMwQTNpNUVpc2pLNUxRczFKOWwxVVFFUkhQcjBucERVQW1BakJ2OWMzdVZTbklCNFA0REFaSlhITThSR0RqZ254OC0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Trump administration warns American tourists of reported Christmas ban in Maldives  Fox NewsMaldives reassures tourists over Christmas celebrations after ban drew criticism  Reuters\u2018Contrary to Islamic faith\u2019: Maldives orders Christmas festivities shut down  EWTN NewsTrump Admin Offers US Tourists Consular Help Over Maldives Christmas Ban  NewsweekChristmas ban order: Rattled by global backlash, Maldives govt claims circular bypassed approval process  The Times of India",
+      "published": "Sat, 26 Dec 2026 16:36:45 GMT",
+      "publisher": "Fox News",
       "tags": {
         "players": [
-          "Israel"
+          "Trump_Admin"
         ],
         "theaters": [
-          "Middle_East"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlk5M0NOcS0xRDFrM3lMclR2OTBsYnNZenNrOHF4SXJZeGFoS0xScmNUelR1U2JLdV9jcE5CYUE2bzhaWjdyV1JIVnA1V2Z2b0x4Z0JBaUFSNmVpX04yZlpET21qTHpLNDZxTVhnZlk1aEFfX0tZTUh1dFRKa3FDQXdSc0hITmZoeHQtT0VydXJkOFdFNHBYN3Rrbml4MFBuY3M0emQwTHdha2tiSmtlODVnUl8?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian  Bloomberg.comFinland Says Downed Object Was \u2018Likely\u2019 a Russian Cruise Missile  The New York TimesNews Wrap: Finland says object shot down in its airspace was likely a Russian missile  PBSAllies condemn Russia over 'violation' of Finland's airspace  Euronews.comFinnish fighter jets shoot down suspected drone or missile in country\u2019s airspace  AP News",
-      "published": "Fri, 25 Dec 2026 21:22:51 GMT",
-      "publisher": "Bloomberg.com",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [
-          "Military_Tech"
-        ],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Japan defense minister admits communication failures as army death scandal widens - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamZ5NTZ5R0FCNDkwR3JYRlZsYVdZaHRxcng1anF2cThqT1poWnFZNzFpMmRVc3ZwenV2a0ZKbTdFb3I3YnltRkdPODduM3lQWWRiRnN5eFFPUWpLeUlKRWtETVI2TlhpRmNLNGZRZU4zX0U1N2NsaTBWaXVPWkRpTW1tUUV3UW45ckU5dkZ2NGI5VTBBeXpuWDJUbVN4V1U4Znc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Japan defense minister admits communication failures as army death scandal widens  AP NewsJapan's defence minister admits communication failures in soldier's death  BBCReporting problems followed GSDF officer\u2019s death, investigation finds  The Japan TimesJapan defence minister faces scrutiny over death of soldier in suspected beating  ReutersJapan Military Death  TelegraphHerald.com",
-      "published": "Fri, 25 Dec 2026 16:01:00 GMT",
-      "publisher": "AP News",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Indo_Pacific",
           "Europe"
         ],
         "incentives": [],
@@ -7242,35 +6967,58 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "\u2018We pray to stop war\u2019: Gaza\u2019s Christians mark Christmas amid uncertainty - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWZPM3l6SFhFZGJFc0FoRVFjUDM4c0hvMklxa2RReVRZbUNYU3lRS0F1VVNJVUlPNWh1aVNsLUhGQVc3MEYwYmpTTzBKWFJCc2lUZGd6Y212RlF0bi05aS1YZDU1S2N5Nml1ZUJSbGhqNVJrTWVKMHdtYW5uVnNyTU5JeXF6dXVIZllHbF9Vak5NYm5RSHM1VXV6MGtDU1hMN1VYMXctS2VXdmROTWRj0gG0AUFVX3lxTE1JZnBLWmxHc3dYZTd5LUtiOFVzZk9HU3FoVTJfM2pZZmlTdzNmd0k0M2VxMTl1Z0tTQlQ5T0pUUmdJWG5BTFVDRFBPSlJyODc0cFlqSG1CXzlKZ0pSOGRDOVcxSUw4MFZ3cndFSFpyR1NQMXdjT21VNjhUa2FvazNSQzNVR0h3b0IwUmVkdVNsZnpYZDRhUzEtSmo1c2J5c2FJaUotX3ltWGpRQXRWc3JIZjUyZg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "\u2018We pray to stop war\u2019: Gaza\u2019s Christians mark Christmas amid uncertainty  Al JazeeraChristians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.  The New York TimesVatican\u2019s top representative travels to Gaza for Christmas Mass  NPRAmid Gaza\u2019s freezing winter, Holy Land Christians insist on celebrating Christmas as a sign of hope  OSV NewsThis Christmas, \u201cPeace on Earth\u201d Has a Heavy Meaning for Gaza\u2019s Christians  Truthout",
-      "published": "Fri, 25 Dec 2026 11:34:52 GMT",
-      "publisher": "Al Jazeera",
-      "tags": {
-        "players": [
-          "Israel"
-        ],
-        "theaters": [
-          "Middle_East"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Sudan's military and rival RSF battle near Ethiopian border  ReutersSudan says Ethiopian \u2018aggression\u2019 through RSF is a \u2018declaration of war\u2019  Al JazeeraSudan army reports clashes with RSF fighters crossing from Ethiopia  Radio TamazujSudan: Rival armies clash near Ethiopian border, both claim victory  DW.comThree dead as Sudan army says RSF attacked from Ethiopia  Yahoo",
-      "published": "Fri, 25 Dec 2026 07:30:00 GMT",
+      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile  ReutersTwo women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says  CNNDebris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed  AP NewsHouthi Attack Kills 2 in Saudi Capital  WSJYemen's Houthis say they targeted two power stations in Riyadh as strikes kill seven in Taiz, Yemen  The Jerusalem Post",
+      "published": "Sat, 26 Dec 2026 17:11:21 GMT",
       "publisher": "Reuters",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Middle_East",
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Thousands Set to Heed Netanyahu\u2019s Call for New Antigovernment Rally in Israel - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Thousands Set to Heed Netanyahu\u2019s Call for New Antigovernment Rally in Israel  The New York TimesHundreds of protesters gather ahead of anti-government rally in Tel Aviv  The Times of IsraelThousands rally against Eisenkot in Tel Aviv, objects thrown at journalists as PM warns of incitement  YnetnewsLive updates \u2022 Pro-Netanyahu rallies: Police double forces as Tel Aviv braces for unrest  HaaretzPolice to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report  The Je",
+      "published": "Sat, 26 Dec 2026 15:37:45 GMT",
+      "publisher": "The New York Times",
+      "tags": {
+        "players": [
+          "Israel"
+        ],
+        "theaters": [
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Sudan says Ethiopia\u2019s \u2018aggression\u2019 through RSF is a \u2018declaration of war\u2019 - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Sudan says Ethiopia\u2019s \u2018aggression\u2019 through RSF is a \u2018declaration of war\u2019  Al JazeeraSudan's military and rival RSF battle near Ethiopian border  ReutersEthiopia tells Sudan\u2019s RSF border forces to stay clear  Sudan TribuneSudan army reports clashes with RSF fighters crossing from Ethiopia  Radio TamazujSudan: Rival armies clash near Ethiopian border, both claim victory  DW.com",
+      "published": "Sat, 26 Dec 2026 17:03:45 GMT",
+      "publisher": "Al Jazeera",
       "tags": {
         "players": [],
         "theaters": [
@@ -7289,17 +7037,16 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Bangladesh\u2019s ousted leader Hasina to return home Monday as tensions rise in the country - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Bangladesh\u2019s ousted leader Hasina to return home Monday as tensions rise in the country  AP NewsOusted Bangladeshi PM Hasina reaffirms return plan, government dismisses it  ReutersThousands protest in Bangladesh as ousted PM Hasina plans Monday return  Al JazeeraBangladesh\u2019s ousted leader Hasina plans to end exile in India and return home Saturday, aide says  NBC NewsWhat to know as ex-PM Hasina defies death sentence to plan return to Bangladesh  France 24",
-      "published": "Sat, 26 Dec 2026 05:36:00 GMT",
-      "publisher": "AP News",
+      "title": "Ecuador floods and landslides linked to El Ni\u00f1o leave at least 17 dead - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlB6dElVYXRTa2VRNFB6RFVUd25LZUNja3dXZGdKWHZSVU1oNzNtaXl3bFItUEg1UE01a2drS0NiUERSZm1MQWFBVUh3NXR2NzRQVmt1M0JTc0ExR3JxRGM5Nl9oSFRmeWlkdWdFQW4tbTZWcElPRWlIb1lwa2hoMmhrb3lEM1NLUWp0aDlyTjBoNGc2Y3BvV2tlUDFINDFicWc0aGFzZEtQQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Ecuador floods and landslides linked to El Ni\u00f1o leave at least 17 dead  Euronews.comEcuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70  The GuardianEcuador landslides triggered by heavy rains kill 17  CNBCRescuers search for survivors after deadly Ecuador landslides  BBCAt least 17 dead in Ecuador after El Nino-linked floods and landslides  Al Jazeera",
+      "published": "Sat, 26 Dec 2026 11:16:16 GMT",
+      "publisher": "Euronews.com",
       "tags": {
-        "players": [
-          "China"
-        ],
+        "players": [],
         "theaters": [
-          "Europe"
+          "Europe",
+          "Latin_America"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7313,223 +7060,11 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia  ReutersSerbia\u2019s presidential vote this weekend overshadowed by explosives factory blasts  AP NewsSerbia Heads to Presidential Polls as Vucic\u2019s Once-Dominant Party Boycotts  Balkan InsightSerbians to get a new president for Christmas  Financial TimesThe invisible presidential campaign concludes ahead of the election on 27 December  European Western Balkans",
-      "published": "Sat, 26 Dec 2026 04:59:33 GMT",
-      "publisher": "Reuters",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Domestic_US",
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches - PBS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDBzUDhzdDk4MFR4TTJ6QTloaUt1d1dwd1JDQkN3TktKMGVleWZhTjFmc1pESHNFV3c1SXJsTWhlRVFLOHdJRHdxdlZsTVJkVEY1TW1LaGlIZk9tdl93N3dfQVNoejJhcURuS2ZNZ1UxSFgwSUlKVWFwckNHd0p2Q2o2V3g1aGM0YkJVQUgxWGVHQkJDYVJzcXQySFZ2NE8xa0NjalFvVWtwX0J3OHc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "West Bank Christians celebrate Christmas amid attacks on homes and churches  PBSThe road to Bethlehem  Al JazeeraPalestinian Christians share what Christmas is like in Israeli occupied West Bank  NPRBethlehem celebrates Christmas with hopes for post-war turnaround  AFP.comThousands gather for Christmas in Bethlehem with cautious hope  Politico",
-      "published": "Fri, 25 Dec 2026 23:40:04 GMT",
-      "publisher": "PBS",
-      "tags": {
-        "players": [
-          "Israel"
-        ],
-        "theaters": [
-          "Middle_East"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "What Bill Gates, Elon Musk And Other Billionaires Say About AI\u2019s Risks - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObExnSlBYSHRqMGJhaU5VUzNMLUJEaF9rMHVHLTNzeFFCc3BjanpoQXNqNHRxcEYzclNXUUlMLUcyMmtONk5pcktmMks0a0JBTUxwaEpNaThsNE90c3ZtVERndEM4dFM3VzRnN3lZWDZJYzBXV0ZscHB1djJOVmk3UmZIRFpKbmVyemdtVHQwXzBVdTNRTl9SZDJtbGQtYkltVjh5YktMNVFHWHhYT1BVRjllZkFSMzVqX01mN29SLVIxdkwtNWFN?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "What Bill Gates, Elon Musk And Other Billionaires Say About AI\u2019s Risks  ForbesDoomed or not? What 18 billionaires are saying about AI  Forbes Australia",
-      "published": "Fri, 25 Dec 2026 11:30:00 GMT",
-      "publisher": "Forbes",
-      "tags": {
-        "players": [
-          "Musk",
-          "Altman"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnRKemdXQ09LX0lXWDkxNE9lcnlBNFF5c2N6ejdjUjJ3bGxnWHhOaWp0NjVCUEh6OHdHNGlJWm91TjlIeExPV0RoUzZXNV9TeXVaOGg1S1UxcmhRZzRxQ2VhM3k1NXJka3VsVWttVDR6VmRmamhGSTZiUHBpRi1NenJOR0VUOWNlS2pTUWxjdWVvQXJ2Z004bm9ucUsyYWtNMlE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity  Yahoo FinanceSee more headlines & perspectives on Google News",
-      "published": "Thu, 24 Dec 2026 21:05:02 GMT",
-      "publisher": "Yahoo Finance",
-      "tags": {
-        "players": [
-          "Musk"
-        ],
-        "theaters": [],
-        "incentives": [
-          "Compute_Control"
-        ],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "President Donald Trump's \"Big, Beautiful Bill\" Has Created a Glaring $169 Billion Problem for Social Security - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTFfUk93TW81UmRmYzBWWDRndXR1WENvRFJadEZqeGVhWHpFanlYbHJuel9ScXZYOXhnZlBYbHYzTzduVGtkQ2lwNkl5bm1zVmpGeG5FbUFmaWVDUjFObGo1Y2R2RGZ6dEF0YjY5ZXk5bllGOFZKcjNDMk1udFY3c09GMXQydVYwN21qWklEbjBMZDJldXpGS1FEUmRvTVIyemtPU2FZXzBtdFJPOUVSN2hJOC1oaUswZUZWd3lTWEJxdXNYVFVMcXZDeTduNjFfamJr?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "President Donald Trump's \"Big, Beautiful Bill\" Has Created a Glaring $169 Billion Problem for Social Security  The Motley FoolSee more headlines & perspectives on Google News",
-      "published": "Fri, 25 Dec 2026 11:36:01 GMT",
-      "publisher": "The Motley Fool",
-      "tags": {
-        "players": [
-          "Trump_Admin"
-        ],
-        "theaters": [
-          "Domestic_US"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight  AP NewsSee more headlines & perspectives on Google News",
-      "published": "Sat, 26 Dec 2026 09:00:00 GMT",
-      "publisher": "AP News",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Domestic_US",
-          "Financial_System"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSThXSlBKaENGdHNCek5xMlNESlJzTnZRVVQ1dFVDdU9scHkydHNlYmJBMzBOa1hFUFU5UlV6T0ZBZlF6cjBtNTRKc185OHZ6VkNCUjFmZEJvT1pCeE5Xd3hoM1hjNmZlS0RtMVctTTFRX3VlR0k0c0kzeHp6TllTZW04dw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Apple Stock: 2027 Will Be a Product-Heavy Year  Barron'sWhy Apple won\u2019t release an iPhone 19 next year  MashableiPhone 20: Apple may plan to merge the iPhone and iPhone Air  NotebookcheckHere's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com news  GSMArena.comAnniversary iPhone 20 Pro's bezel-free design shown in first component leak  AppleInsider",
-      "published": "Sat, 26 Dec 2026 11:32:02 GMT",
-      "publisher": "Barron's",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Indo_Pacific"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "The 25 Best Switch 2 Games - Polygon.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PbzNzMHJqZmlta2VDNnpKMGxpZW1pd1oybXEydEFKMUQ0U2dqRTNxY1BaOVNoaXMxUGJXWk5jRlhmcHJlYjljOHhsaGM1ejNOd1BmcmNtek1SVW1LQjI4d3J3ekVFd3pSWnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The 25 Best Switch 2 Games  Polygon.comSwitch 2 eShop charts for Dec. 26th, 2026  GoNintendoJust got a Nintendo Switch 2? Here are the 5 games you need to play first  Yahoo Tech5 best Nintendo Switch 2 multiplayer games you can play right now  The Independent12 of the best and most essential Nintendo Switch 2 games, accessories, and more to pair with your brand-new console  TechRadar",
-      "published": "Sat, 26 Dec 2026 00:24:00 GMT",
-      "publisher": "Polygon.com",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [
-          "Bifurcation_Signals"
-        ],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vd0pMNFpCdXRXeE4xd21HV2FsVFQzR2hGSUl1TGxYdEZWRE5SaGtjNGVSX01kSU82TVZIMjh5bmlNMF9CQ0pUcDNEdjYwam1tT2R1emdBanNjYTg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Major Xbox outage resolved after gamers were unable to log in and play games  BBCAnother Tech Outage? Maybe It\u2019s Time for an Analog Christmas.  The New York TimesMicrosoft Resolves Xbox Outage, Citing Server Issue  WSJXbox Says Most Players Can Now Sign In After \u2018Major Outage\u2019  ForbesXbox live down: Outage updates so far  Mashable",
-      "published": "Tue, 22 Dec 2026 17:21:29 GMT",
-      "publisher": "BBC",
-      "tags": {
-        "players": [
-          "Altman",
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system  ReutersChristmas Eve spacewalk disrupted by 'finicky' connector on International Space Station  BBCNASA Updates Spacewalk Dates to Replace Space Station Pump Module  NASA (.gov)Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure  CNNNASA plans Christmas Eve spacewalk to repair critical space station cooling system  CBS News",
-      "published": "Fri, 25 Dec 2026 08:17:08 GMT",
-      "publisher": "Reuters",
+      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests  Al JazeeraOusted Bangladeshi PM Hasina reaffirms return plan, government dismisses it  ReutersBangladesh\u2019s ousted leader Hasina plans to end exile in India and return home Saturday, aide says  NBC NewsBangladesh\u2019s ousted leader Hasina to return home Monday as tensions rise  AP NewsSheikh Hasina plans to return to Bangladesh on December 28  DW.com",
+      "published": "Sat, 26 Dec 2026 16:04:54 GMT",
+      "publisher": "Al Jazeera",
       "tags": {
         "players": [
           "China"
@@ -7548,68 +7083,20 @@
     },
     {
       "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "December supermoon is the closest full moon of 2026 - WRAL",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPWi1OOFczM0szRWZ0emNjRVdPVGg5RTN5dzJzekhlU3ZzZ1lkZ2Y5V05SWkxnQmdBNUFJNmFDeXFDQWFmMk90NzBMVFh0T1gwR3ZYQXNoM2xlSURlOHZpbWR2bVg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "December supermoon is the closest full moon of 2026  WRALThe midwinter magic of a Christmas Eve supermoon  Financial TimesSupermoon and Christmas Eve: photos of the day \u2013 Thursday  The GuardianChristmas supermoon shines in festive skies  BBCThe Sky Today on Wednesday, December 23: December\u2019s Full Cold Super Moon shines  Astronomy Magazine",
-      "published": "Thu, 24 Dec 2026 17:08:44 GMT",
-      "publisher": "WRAL",
-      "tags": {
-        "players": [
-          "AI_Industry"
-        ],
-        "theaters": [
-          "Domestic_US"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission - Hackaday",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFdwbGZIaENPTW0wdXoyV1BLTUdmUkNMdXB3UXUzaXJYRFFHODZKVUpjbGhEalZGUGIwNmVmY3NZRGtCSjViVTVoYU9TZ0RxQmF3NUt0Nm92eG1lenNlSVlzUGN0MkowUkNYdmRYQ1lfVzJlejJLZzhMM0FmbW9qUUlWRXZlTy1zZWFGSTl5Ym9hdm9mX2Rkenk5UFlpX090?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission  HackadayNASA\u2019s Curiosity Mars Rover Becomes Longest-Operating Surface Mission  NASA Jet Propulsion Laboratory (JPL) (.gov)5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars \u2014 and it's not done yet  SpaceFrom landscapes to abstract art, these 8 photographs celebrate Curiosity\u2019s 5,112 days on Mars  Digital Camera WorldNASA's Curiosity Mars Rover Sets Record For Longest-Operating Robot On Another Planet  Ja",
-      "published": "Fri, 25 Dec 2026 18:00:00 GMT",
-      "publisher": "Hackaday",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Dead_Internet"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Astronauts need armed guards in space, NASA says: \u2018Threatening assets\u2019 - AL.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGYyN3AxUTVZa0VqS1ZYR2FoTTFWcTlJbHROVkdJYl9kaWNwZnQ0N3J0SXEyd2taQVJHVGtMdnlwM0dXVVV5ck56dWx0VGZQRlkwM3BGNTN4ekwtMTZqMUpnaWlYNTgtRWZZcjVMZ0hLTl8xY1o0LURLR0lqNE5NSUVmRW9QVHVhTF9OYXdmZVV2NGZBZXFuQTd4U3ZKTS1NWmVpYU1n0gG6AUFVX3lxTE1WbG5yZzQyZ3phdzV4bWR0ellYT3pkNlpNcTJrOFR1UldIYnFlR2tYYnZzSjc4WGN0bTVXZ2ZIUVpjYnVDaWZUanBFaUV1RUJ1U2VZcm9HX2JJM0VjcXRqT3o1WWJoS1NyOUFDeUppcC1NMmEzMFVBMV9xT1NkMkVIRm9icFg2U28zY0kwbm9BTndaVndlTXNiSUU0NHhMWWx1bUxhLURKODhFRWdkQm00OTV0N0FET09tdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Astronauts need armed guards in space, NASA says: \u2018Threatening assets\u2019  AL.comUS base on the moon will need Space Force protection, NASA says  Stars and StripesNASA chief urges Space Force protection amid \u2018threatening assets\u2019  Al JazeeraNASA chief wants Space Force to protect US moon base  NewsNationNASA to Seek Space Force Protection for Lunar and Orbital Missions  \uc7ac\uacbd\uc77c\ubcf4",
-      "published": "Wed, 23 Dec 2026 15:12:00 GMT",
-      "publisher": "AL.com",
+      "topic": "BUSINESS",
+      "title": "US fire truck maker struggles to clear backlog despite expansion - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3VfZWhxWVZrT0htSkdYRDlEZnhkQVBkZWJYYlpSa0dhWUpVQkxKR2tCUkYxQWRxV2t2LWZlQzlidFE3ek51RnhzcjcxVzM1MjZVcHkzX2VqZGVQeUNoY2IxdGk3bzRxV20zSG5oOXU0Rmp6bFdsa2RMaHBVbUV6SDZvbFJyVmJ1TkVjYUlYaklhRGxHbnlnbkhzRE1PS29EVmFXV3lFQTh6ZGs1cXVKZkdwTEE4cENJYjdya3BpRTJoNXhIV0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "US fire truck maker struggles to clear backlog despite expansion  ReutersAll Firefighters Want For Christmas Is A New Fire Truck  ForbesRising costs strain rural fire districts and volunteers  Jacksonville Journal-CourierNettleton joins fire truck manufacturers lawsuit  Northeast Mississippi Daily JournalFiretruck Shortages Threaten Rural Fire Departments Nationwide  Peradaban.id",
+      "published": "Sat, 26 Dec 2026 13:43:52 GMT",
+      "publisher": "Reuters",
       "tags": {
         "players": [
           "Altman"
         ],
-        "theaters": [],
-        "incentives": [
-          "Military_Tech"
+        "theaters": [
+          "Europe"
         ],
+        "incentives": [],
         "relevance": 2,
         "source_owner": "gnews",
         "owner_note": "Google News \u2014 Google controls ranking and visibility"
@@ -7621,10 +7108,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "content": "Interior minister orders security units to deploy after the Iran-backed group warns residents to stay away from area.",
-      "published": "Sat, 26 Dec 2026 12:38:46 +0000",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "content": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran\u2019s navy said.",
+      "published": "Sat, 26 Dec 2026 16:55:29 +0000",
       "tags": {
         "players": [
           "Iran"
@@ -7644,13 +7131,13 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "China says US must \u2018stop threatening Cuba\u2019",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-      "content": "China\u2019s foreign ministry has condemned threats by the United States towards Cuba.",
-      "published": "Sat, 26 Dec 2026 10:24:52 +0000",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "content": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+      "published": "Sat, 26 Dec 2026 16:39:26 +0000",
       "tags": {
         "players": [
-          "China"
+          "Trump_Admin"
         ],
         "theaters": [
           "Latin_America"
@@ -7667,16 +7154,39 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "US warship seen near Cuba after Trump\u2019s latest threat: What we know so far",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "content": "USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-      "published": "Sat, 26 Dec 2026 09:35:41 +0000",
+      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+      "content": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+      "published": "Sat, 26 Dec 2026 15:05:29 +0000",
       "tags": {
         "players": [
-          "Trump_Admin"
+          "Israel"
         ],
         "theaters": [
-          "Latin_America"
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "content": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
+      "published": "Sat, 26 Dec 2026 13:13:59 +0000",
+      "tags": {
+        "players": [
+          "Israel"
+        ],
+        "theaters": [
+          "Middle_East"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7713,10 +7223,32 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Russia attacks Kyiv after Christmas ceasefire, one person killed  ReutersRussia Hammers Kyiv After Christmas Cease-Fire Ends  The New York TimesRussian strikes pummel Ukraine as Christmas ceasefire expires  NBC NewsRussian strikes leave large swathes of Kyiv without water and power as Christmas truce ends  CNNRussia Violated the Christmas Ceasefire 7,383 Times\u2014Once Every 23 Seconds  UNITED24 Media",
-      "published": "Sat, 26 Dec 2026 12:02:44 GMT",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "content": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1  AP NewsSee more headlines & perspectives on Google News",
+      "published": "Sat, 26 Dec 2026 16:14:00 GMT",
+      "publisher": "AP News",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "content": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger  ReutersBoko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists  CNNBoko Haram kills 56 Chad soldiers near Niger border, army says  BBCBoko Haram kills 56 Chadian soldiers amid surge in jihadist violence  The GuardianBoko Haram attack kills dozens of Chadian soldiers  NPR",
+      "published": "Sat, 26 Dec 2026 16:47:30 GMT",
       "publisher": "Reuters",
       "tags": {
         "players": [],
@@ -7735,11 +7267,11 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Pakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDUtc2kwZXF0Tzh6dlFXOEhNTFJaZ3NrdmVpYjhPWFVMbVFYZHVfT2RLSUJJSUFXY1hObFVuOGxmS0x0TDlnR1ozbVhJTFlBd3NlaEFJaHlublJNWFdGcWsxSXp0bm5ocTB2SlZlcXdfay14MGp1dFpmcmp4MVNrRC1LSHRMUHdnTW9TdUoxcENqRTF2U01NblVR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Pakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau  The New York TimesAl Jazeera network banned from operating in Pakistan  BBCPakistan closes Al Jazeera's Islamabad bureau after row over Reko Diq attack coverage  YahooPakistan closes Al Jazeera\u2019s Islamabad bureau over regulatory issues  AP NewsAl Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban  France 24",
-      "published": "Sat, 26 Dec 2026 10:54:18 GMT",
-      "publisher": "The New York Times",
+      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban - France 24",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUm9mWTg4VFpZdnVJYkJDMzlqdnY5Umo0eWhmbXpkZm5nVzc0SE5aSkRTSlFyTXI4UTROazlsV2R0bmM4aC1FRlIwdzJvaEpDaHFjZzVKdHBteFNFZDVhT2FTRmNaQkhQYmx0R0NzUjMwVDNsN1NSVkN4SkhEYWJDNkE2bmhKSzc1T19IamlDeWVkUVY0cTNQZTgtTS1mVTFMdG5IVndPSHQ1ZDM1QmpRWFdUQUQ5XzBIOWpXUlp3UUJyYTB6MVFTTGZucm05bXd6WjFV?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban  France 24Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage  ReutersPakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau  The New York TimesAl Jazeera network banned from operating in Pakistan  BBCPakistan closes Al Jazeera\u2019s Islamabad bureau over regulatory issues  AP News",
+      "published": "Fri, 25 Dec 2026 22:07:57 GMT",
+      "publisher": "France 24",
       "tags": {
         "players": [],
         "theaters": [
@@ -7757,11 +7289,55 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXQyMTF6NktEM2NBZWF6cjZPV01ZUFkyUHBSNUJZVEVBbGxzR0dqaTE1ZEprMXRWaW9MX2dvZXdQcG1lMDF4Q0wySGtvMTNxS3JqaWJkTFNmYUtnamMtRGZpaGdYZTQyMmkxSmJtVjd1SEdYNjFIZUlfbUt3TFdVb0llSlJ6bmlqVy1qQ3o4UXpVSDFIS3NQNU0taFZ0UEdnWnY3VWhfVXFmeHNIZWJiS0Y3MHVWd9IBuwFBVV95cUxOX0ZmNk9EY3BWX0xCS1V1U2FmREV6eFJaT0dfbVlzWmdxbkszNHFuajVhVnh4VmRON1BrTWpTSjFsWHdkQ1FjTm1TcW4tMEVHR2lUSktlbVpFSl9VRm5pQjlEd1kyVmZZeWNQSXRCbHAxdmt1X2N4czYyS3VqS19VWURFdUVlZ1JLLVV6SmhWR2xsMFdCVU1qRVJfXzBvQ2tENnNQNkFmd3hzVkRKQ2E3SXdESEJ6OEhLQXE4?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report  Fox NewsPutin signs decree to conscript 286,000 Russians for military service in 2027  \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430Russia to Draft 286,000 Men Aged 18 to 30 Under Putin\u2019s New Presidential Decree  UNITED24 MediaPutin Signs Decree Raising Russia\u2019s 2027 Military Draft by 10%  Kyiv PostPutin raises Russia\u2019s military draft target by nearly 10% for 2027  TVP World",
-      "published": "Fri, 25 Dec 2026 23:22:46 GMT",
-      "publisher": "Fox News",
+      "title": "Japan defense minister admits communication failures as army death scandal widens - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamZ5NTZ5R0FCNDkwR3JYRlZsYVdZaHRxcng1anF2cThqT1poWnFZNzFpMmRVc3ZwenV2a0ZKbTdFb3I3YnltRkdPODduM3lQWWRiRnN5eFFPUWpLeUlKRWtETVI2TlhpRmNLNGZRZU4zX0U1N2NsaTBWaXVPWkRpTW1tUUV3UW45ckU5dkZ2NGI5VTBBeXpuWDJUbVN4V1U4Znc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Japan defense minister admits communication failures as army death scandal widens  AP NewsSee more headlines & perspectives on Google News",
+      "published": "Fri, 25 Dec 2026 16:01:00 GMT",
+      "publisher": "AP News",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Indo_Pacific"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "El Nino Rains Push Paraguay River To Record High As Storm Deaths Mount - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXJTejN6Z1l1ZDZjMWJvRHI1Zkd5QUNIYVhhNGt1emtValVJTEVfTWF5dk5HOThjY1RXWC0zaFgzT0lLV05pWURjQ1pfR0diSWdERi1PZE16V1JQT2QyanMtQXpiQmN5UnRyTDRJV04tTnhOb3JKTFV3RnNmaEhzWllNTDNkNnk4QXhRbHJZMG1ZZzd5QTFLR1diWmdpemFTN2wzYTdRbGZsU3lt?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "El Nino Rains Push Paraguay River To Record High As Storm Deaths Mount  Barron'sParaguay evacuates town of 7,500 amid floods linked to El Nino  YahooParaguay deploys soldiers to tackle 'climate catastrophe' after deadly storms  ReutersAPTOPIX Paraguay Floods  Idaho State JournalParaguay River breaks a 43-year record as Alberdi evacuations begin and Clorinda battles rising floodwater  Latin Times",
+      "published": "Fri, 25 Dec 2026 17:29:00 GMT",
+      "publisher": "Barron's",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "WORLD",
+      "title": "In Russia, the Human Cost of Putin\u2019s War Is Borne Far From Moscow - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3h4UWk4aW51Q3dZQnhEVGNWeWRiZDBBSE10ZmRzVTlqUTVyOG41NkRZMENqU2N2ejJPd1YwNzFMbDByRWNkN3Z6WWkxaHFFd2hFTFQybkxsQmZmTEIwMi1sb3NtaTNQQldfWVRWX211UDBSaHhaSWtQOHRVQmhWVHF3dEFkcU9la1puWGswOW5jVE0zYmtj?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "In Russia, the Human Cost of Putin\u2019s War Is Borne Far From Moscow  The New York Times",
+      "published": "Sat, 26 Dec 2026 14:20:05 GMT",
+      "publisher": "The New York Times",
       "tags": {
         "players": [],
         "theaters": [
@@ -7779,15 +7355,37 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNDJaXzBxT0hndmJWdWVIWU1FUmZxRUZyNW1mcVRrZVhaNHZwLXVqenZIQWR3NFJ6cVUzUmZqZVNhYlB1bm9LTnBvaUpPVzBETXViRXhIT1JldHdidGwwRy1fUUU2aEZUZnR6b3NZSjJvekI3eWREaXVTTnhiZlhmZlFtQ0xCUUg4cEp2Zk5qQzBPb1drS3p6N3JqbzlzZ09reGxNY2R3dXQzTDByc1NNTW1LeTNLNDVselZ6LXNXbFdsNGo3U3hwRlNrTlF1WkhCNF9yb09YVTBzbzlDdW1V?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027  The Motley FoolNvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?  Yahoo FinanceTigress Financial Cuts Price Target on Nvidia to $360 From $425, Maintains Strong Buy Rating  marketscreener.com4 Reasons Nvidia\u2019s Biggest Fan on Wall Street Cut His Stock Target  Barron'sNvidia\u2019s biggest bull resets his stock price target for 2027  TheStreet",
-      "published": "Sat, 26 Dec 2026 01:00:00 GMT",
+      "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3ZNTjBtLXgyd1RKaXhqY3ZsLXplbWpHQkFCYV94ZGZhb0VYV3FUNWNxUzVyWXVJSkZSQU9OMEFySTRhaTYtcGdKNmREWjFja1FzblNQclJXNEtSdWpWeXBjQ19mSjBtM0o3cU9lX1hTcVVfQ2RnbWFvR29hckpoYlJrYlBrNEstTDBuSFZmTjZNRDFkanZManJiTk4tZUw2TGFiYkdsdTRDRThpYXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now  The Motley FoolSee more headlines & perspectives on Google News",
+      "published": "Sat, 26 Dec 2026 09:19:01 GMT",
       "publisher": "The Motley Fool",
+      "tags": {
+        "players": [
+          "Musk"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Corporate America Keeps Raising Prices\u2014and Customers Are Paying - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWxFaUgzNEJKcEItNWJEdTBxQUZuOTBfb0FUUEctc0RPTlZLTC1qbXlQUk12eFhwblVuSjZXb1hsQ2ItZ2swQUh6MThwRjRlSG5hM1B1ZG9wUXpTWWtPSjd0eXVDYzRsTnFlTnd2OFA3cHFFOWhfZlZNZWRBWldiQlE3VlpsV0tWLW1MemJXTGFmZEtkdEVqYTNoZ2UxQTF6elE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Corporate America Keeps Raising Prices\u2014and Customers Are Paying  WSJAn Inflationary Shift in Corporate Psychology  Bloomberg.comCorporate America Keeps Raising Prices  Political WireCompanies Keep Raising Prices, And Customers Keep Paying Up | The Wall Street Journal - newspaper  MagzterCorporate America Raises Prices Amid Repeated Economic Shocks  BeritaJejaring.co.id",
+      "published": "Sat, 26 Dec 2026 02:00:00 GMT",
+      "publisher": "WSJ",
       "tags": {
         "players": [],
         "theaters": [
-          "Domestic_US"
+          "Financial_System"
         ],
         "incentives": [],
         "relevance": 1,
@@ -7803,7 +7401,7 @@
       "topic": "BUSINESS",
       "title": "Micron: Don't Believe The Pricing Projections (NASDAQ:MU) - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGpHb0pDQlJFUXFSTXJtWEg4LVJRNlljUGpBZXlkYWxxNUE1X3QtVzFPdk1BVFVtWnowSFBVUklreGNFdlVOUHhwUkNyLTZHOGlRYS1VODBBRXRzd0V1aTF5QkpNVHI4UXd3MG0xUHJXN283SzVyVU1pZ1YwSW5mcWVXOW1GclJrVERBVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Micron: Don't Believe The Pricing Projections (NASDAQ:MU)  Seeking AlphaMicron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?  Yahoo FinanceA $500 Investment in Micron Could Be Worth This Much by the End of 2027  The Motley FoolMicron Stock Isn\u2019t Immune to a U.S.-China Trade War. Here\u2019s Why.  Barron'sOpinion: Fundamentals Are \u201cStrong Even in Tech,\u201d per Tom Lee. Micron\u2019s Bears May Have Crowded In Too Late  TIKR.com",
+      "content": "Micron: Don't Believe The Pricing Projections (NASDAQ:MU)  Seeking AlphaMicron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story  Yahoo FinanceMicron Stock Isn\u2019t Immune to a U.S.-China Trade War. Here\u2019s Why.  Barron'sOpinion: Fundamentals Are \u201cStrong Even in Tech,\u201d per Tom Lee. Micron\u2019s Bears May Have Crowded In Too Late  TIKR.comMicron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?  The Motley Fool",
       "published": "Fri, 25 Dec 2026 17:04:40 GMT",
       "publisher": "Seeking Alpha",
       "tags": {
@@ -7823,33 +7421,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "\u2018Look Out,\u2019 Says Top Investor About Rocket Lab Stock - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRk1hR0hJRVdDUUJEU09lQXVQQnE4YWIzbkc3Z0tqZkRIckcwV1NEN2xTLTIxemF2SDI5SlhSVC01enNWTXhycndkenhRLUp3MThCUTQ0cXQwNU9kbUlnbzRVQVl2c2NjbFpmMDR5ckVwc0ZzdmVVNHMxaVNJb29WWllXbGw1eUFhcnJqS2IweC0?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "\u2018Look Out,\u2019 Says Top Investor About Rocket Lab Stock  TipRanksRocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices  Yahoo FinanceRocket Lab: Bail Out Before Impact (NASDAQ:RKLB)  Seeking AlphaOwn Rocket Lab? It Doesn\u2019t Trade Like Lockheed  TrefisViasat selects Rocket Lab to provide satellite buses for Equatys constellation  IoT Now",
-      "published": "Thu, 24 Dec 2026 17:16:07 GMT",
-      "publisher": "TipRanks",
-      "tags": {
-        "players": [
-          "Musk"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "PSE warns thousands could still be in the dark through Christmas, as bills mount for customers - KING5.com",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPemxMWXF2OHg0Q1MtSEtKakZsZ0lydEtzR2NFeXRzQmxUVG5IRmdVUWRDaUYzSkVzcXN6SkZZYVlIRlVOQ2V0RjBXcG4zV1cxcjFoVzltWmZMWDdscEtsNHBoX3dQZEF0ZXdTUlg3UTY5ZXBqUGZwYlA1MUNUdktmTG8tQ2tVcGd4U3lFS0lMRUVlT0hEUk1GZ2NsbS1NRW9pd3BHV2pfdXpfUFJvZWtucXM4STJ0U1RZeWpBWU90c0k0VlZyM1FBRmczcmlQdkVqQ0pUVlRsZmhHTWlCRjVsSkdlSTNuVWc5aHhheUdfZEVYbzd2alhHM2U2S1hzU0c1TmFZal9EN1ZGOWlQc0RnZXRwcDdNdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "PSE warns thousands could still be in the dark through Christmas, as bills mount for customers  KING5.comQ&A About the Dec. 20 Snow Event  Port of Seattle\u2018Maybe a Christmas miracle will come.' Thousands of Washingtonians still without power following snowstorm  KUOWPort of Seattle apologizes for SEA snowstorm disruptions, promises public review  MyNorthwest.comWA power outages linger on Christmas as PSE rushes ahead of next storm  FOX 13 Seattle",
-      "published": "Fri, 25 Dec 2026 01:16:00 GMT",
-      "publisher": "KING5.com",
+      "title": "PSE warns possible multi-day power outages as another powerful storm approaches Western Washington - KIRO 7 News Seattle",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVVVnY0U5UWVKZUwxMnlWUWo4V3g5RVZGV1Ftc1I1ZWpfeWxITDBsRnNxUXY4QVYtOTNLZUJQdDY2TmF1Y3BOME5pNXpGRmtYd2JDTlNBMzYybjRQWFlfWjQwS1dtU2NWRHJ4dDh5T3NOang0NDVFajNIUmxlaFY4N3RkMk50MXJnUmJTNzhhclNrYnZnRldRei0zREtfV0pmWndzU2M4OVYwTmNDclp5dDhWbXU0QXZXN3F4REVGOVlEQlVIOUJ1RHIyV2NwOUZxalpQMDBVNTNmNlVTNnFXd2NOMXBzZ3lOV1BWOdIBgAJBVV95cUxPWGdzMjE4WEpvblFNek5pREtFd1dacUItX2ZMQ0h4UWlscXBRUDhBZ0FhS0haMDJtMFVKb1p5eGN1eDZkaE5BV19HUXdldjBfbnBhMkQzNkdWaVZQNGpBT1Z6bEdiNTJXc1VLWEVJY1kzTzB1bDdnX3NYSVVIc2xLZ3dQRDZTazZOeU5nbk5UN1Nwcl84a1ZRMlQ2eGh3MGxIa0F2Zk5MVlU3eEQtTzBVR0lDZGdPc2RMd1kzbVFkejZGZU1yT0Vqd3A3ZERMUF9vbndYN1F2U1ZpMXFyTUpTNDNBal9zYkhYT29UVFhsWGhRWV9SZFZvMzN4RS1PZWty?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "PSE warns possible multi-day power outages as another powerful storm approaches Western Washington  KIRO 7 News SeattlePSE warns thousands could still be in the dark through Christmas, as bills mount for customers  KING5.comFerguson issues emergency proclamation to speed power restoration  KOMO\u2018Hindsight is 2020\u2019: Port of Seattle president says SEA couldn\u2019t keep up with surprise snow  MyNorthwest.comQ&A About the Dec. 20 Snow Event  Port of Seattle",
+      "published": "Fri, 25 Dec 2026 20:58:51 GMT",
+      "publisher": "KIRO 7 News Seattle",
       "tags": {
         "players": [],
         "theaters": [
@@ -7869,7 +7445,7 @@
       "topic": "BUSINESS",
       "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "OpenAI releases AI agent wedding photos and investigation findings  MashableA Sonnet for Another Machine  OpenAIOpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding  The New York TimesThe Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work  WSJIt Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna  Futurism",
+      "content": "OpenAI releases AI agent wedding photos and investigation findings  MashableOpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding  The New York TimesA Sonnet for Another Machine  OpenAIIt Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna  FuturismThe Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work  WSJ",
       "published": "Fri, 25 Dec 2026 20:12:00 GMT",
       "publisher": "Mashable",
       "tags": {
@@ -7889,11 +7465,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "USDA Announces Recall on Popular Frozen Pizza for Possible Foreign Matter Contamination - Allrecipes",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcTd1SkY2OVlKWDRpU0hZbkZNSmNRd3ZoRHU2SFczZHBZTHhEM3NtNTIxSUQwWGh1aHZEcDNGX0FQNTF5Yjg4YjJ3WjNHZDlfdHJEdFNFa0dPRmx2NVlpQWxzc21uVVlFMXEyX2ltWkZvZDQ4SkZsS2xn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "USDA Announces Recall on Popular Frozen Pizza for Possible Foreign Matter Contamination  Allrecipes55K pounds of frozen Home Run Inn pizzas recalled over orange plastic  WGN-TVChicago-area company recalling more than 55,000 pounds of Home Run Inn frozen pizzas  YahooHome Run Inn recalls more than 55,000 lbs. of frozen pizza with pepperoni and sausage for possible contamination  CBS NewsRecalled: 55,000 pounds of sausage, pepperoni frozen pizzas  NewsNation",
-      "published": "Fri, 25 Dec 2026 19:30:00 GMT",
-      "publisher": "Allrecipes",
+      "title": "Home Run Inn Pizza recall alert: Chicago-area company recalling more than 55,000 pounds of frozen pizzas due to plastic, USDA says - ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1pGRGJjQUlWNUpIYnRYbkpoZUdnNkg4QWNPSEk0dVYtSUtJYl9WcEtyRUJBb3ljUldadjZTLWNhQXBjcmVXN1RHV2cwTGxSZ2JDVy1ReU1vRXNtNmdRMmp2TDUzMGMyaHdTVGZ6QTd2U0RaT1VhT0Q0Y05kRmRHampuTGNZWGFQNVNOOGFSV2RjOVZiU2RTRVlzTWNFdGN5TFRUVWJXZHpwVU9aVEtDUFdERnV0YmdUQkF0a2pzVFBkbDIyTTFQMHZWaUk3NmRTOTNQWUM4N0I4UlR6YlVTTGlHMFRxekQ0STk00gHwAUFVX3lxTE9QUWg4X0JwS1h5VmJCN2hVbXktWl8xYkZtUUFSUW1lRlc0QXVUekU5Wi1wWlNfVmZ2MjNSNjlpdDItQWlUYm5oc3BQS0RhQTR2TUxtNXdxTEo3QlF1cW96NVFqTWpSbUs0dVNkY05sMDVudTMtSThsNWRCRW9jN1E3RlFOeEdDY0xlQWdzTnIycmRGRU1hR1BTa2tWTG1jOFBKZVdmWGxYN1c2djEtTENUelJodzhzY193NXNDZjB5Rmw1b3hyUGtVX2R6cGZ1cFh2LVl6RDVyZFMyTENKbDB3VWRSRHVkN3JmZ0VncV9uMQ?oc=5",
+      "content": "Home Run Inn Pizza recall alert: Chicago-area company recalling more than 55,000 pounds of frozen pizzas due to plastic, USDA says  ABC7 Chicago55K pounds of frozen Home Run Inn pizzas recalled over orange plastic  WGN-TVHome Run Inn recalls more than 55,000 lbs. of frozen pizza with pepperoni and sausage for possible contamination  CBS NewsUSDA Announces Recall on Popular Frozen Pizza for Possible Foreign Matter Contamination  AllrecipesRecalled: 55,000 pounds of sausage, pepperoni frozen pizza",
+      "published": "Sat, 26 Dec 2026 04:02:35 GMT",
+      "publisher": "ABC7 Chicago",
       "tags": {
         "players": [
           "China"
@@ -7911,11 +7487,33 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWm1LaEwyYVhZQnZzVll4QVdNcHRPR1J6NVUzdTduam5yOC05eWdXOTJrTTcyT1BPN3JjLVRqZ1hNMm5PVWlRX2FQNlFQRUE3TDdLcHFadG5uUHN2SmtyUzlfSnkzTjdVWE1KZWNiVXdCZjJFT2F2X1oyYmFYU1lOX3d2aFYwM3JieXBrNzVJVFlpSXZ1SnkyOWMtTktHOUFUVTlSVmdJM1RGb2RXU3JBbmJ0aURRLTBWWnRoVzBINExsdnBTdTlXTHFB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally  New York PostStocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end  CNBCS&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends  Bloomberg.comUS stocks rise to the finish of a second straight winning week  AP NewsTrade Truce Helps Extend Stock Rally  WSJ",
-      "published": "Thu, 24 Dec 2026 18:49:22 GMT",
-      "publisher": "New York Post",
+      "title": "Big Tech\u2019s Worst Nightmare Is a Lawyer From New Mexico - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTS1KRS1xbXNCUHhuX3c4VEtjcU5xSWpYVVBoZ3FTdHBFVHVFd2FpeVQ3dEFYSFpGWnNBc3ZvcUFCcGt1aURzVFhDcm5JRUpnQUZDazZYNWt2VTRGWUpmYUU2b094NnVvdERSOV9RLVlKTnRYYV9pRnBXZG1WTzIzUkJDQ2V4dnlnS3AxdzQzbHZwb3QxUUpkUlNn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Big Tech\u2019s Worst Nightmare Is a Lawyer From New Mexico  WSJ",
+      "published": "Sat, 26 Dec 2026 11:00:00 GMT",
+      "publisher": "WSJ",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Latin_America"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Simple steps that can help block cyberattacks - WDSU",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVZEVHM2bVhXNVEwZmg3SWY4YzdjTTEwMXE0bVdmc0N2TEhIR0c0RG1ZRWxIWUpUZTRCdVptTEhsNXdMOW5YWmRWUU1WUTB1U0hxdUh0WFRjZlkxYjAwNGNmdEZYN21FVlFaNklKOGVaajFsNHhVLVFVenZPY2tYdGEyR09QQl83X2hhRHdjTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Simple steps that can help block cyberattacks  WDSUAI is accelerating cyberattacks. The playbook looks familiar  CNBCBreaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks  Unit 42Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.  WSJA very human problem is supercharging AI cyberattacks | CNN Business  CNN",
+      "published": "Sat, 26 Dec 2026 14:09:00 GMT",
+      "publisher": "WDSU",
       "tags": {
         "players": [
           "China"
@@ -7931,13 +7529,54 @@
       ]
     },
     {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Americans can get up to $20K for home improvements as states revive energy rebates: Here's who qualifies - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRmlrNTRHOVo4VjlyVzgxVFdEWUFfZ0p2bmh1Nk9WOFRyT2p0eUVqUUtfNnBma3A3YWtzekllRXdXMnlNc3lHdGpMVEdaVWZyYkZENEl2bHZXVDBHbEhjVDJ1T25RNk9YbjJwQTh0NTVkQ2FvLVVHbk05Ml9ncTJMcFA1clJQZDFtVHUzc2F4YnRfVTBsUmg5UzJDV3g5Y29lOHhUM01wSWdrWkhPdHNRcjdEOVZ3RF9RYk5yU21kcDBjdjdEdDJ2Nk5XUEZnNVp4UE1nWkRBVHU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Americans can get up to $20K for home improvements as states revive energy rebates: Here's who qualifies  New York PostStates launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more  CNBCHochul expands free and low-cost heat pump upgrades for oil-heated homes across New York  Bushwick DailyHEEHRA Program \u2014 Home Energy Efficiency Rebates Expand Up to $14,000  The Korea DailyIndiana program could help cover the cost of home energy upgrades  WPTA | 21Alive | Fort Wayne, IN",
-      "published": "Fri, 25 Dec 2026 21:17:00 GMT",
-      "publisher": "New York Post",
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "content": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen\u2019s humanitarian crisis.",
+      "published": "Sat, 26 Dec 2026 17:54:47 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Ukrainian war widow joins border guards after husband\u2019s death",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "content": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+      "published": "Sat, 26 Dec 2026 15:27:40 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "content": "North Korea\u2019s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+      "published": "Sat, 26 Dec 2026 14:30:37 +0000",
       "tags": {
         "players": [],
         "theaters": [
@@ -7945,328 +7584,24 @@
         ],
         "incentives": [],
         "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
       },
       "windows": [
         "W3"
       ]
     },
     {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Ford sued over Bronco Sport carbon monoxide deaths after recall involving 704,000 vehicles - Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEpPcDdpaU04d0JhTEZNQWViRG13SzIxb01jMXZjNEIzSEJsRFR5SWdoblB2U2RkYzBsTWFsblV0Z1ExNzRvb0lFM0VSRnNjX05IZjZMaUd2d3pBS1VpbzFuYWt0aWR6aUhjQzNtU3NZSHRvbVFXRkhFR2VIbDRoM3BERkc2OWk0SG1OcnNfOXpXTDB0M1JhMWpnQ3lXR2NDVk9HWDVFekd5UdIBrwFBVV95cUxQR25tSC1nV2VQZnFKRVR2STNaYkZjY0FuSFpuX29aNW9WcUtOUnlxdXMtdTZZVEV2eWlYU0d3cDZsTUtzWVF4OVlodTBWY1R1WExEdVFzTWpvaFhZT1pDQjhTcXRfYUdlLVJJejVvTXdYbEZxOWtENS14aGszOUgtR3RaWDR5NE1VbGRVSjhqdFlYTWZpM00yejd4S19aRC1Gb1ZsTEV1T1NKRXpaa2s4?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Ford sued over Bronco Sport carbon monoxide deaths after recall involving 704,000 vehicles  Fox BusinessFord Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint  WSJFord warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving  ReutersFord Motor advises drivers with recalled Broncos, Escapes to seek medical help if they feel faint  WKYCFord issues new warning to owners of recalled SUVs as lawsuits mount  Detroit Free Press",
-      "published": "Fri, 25 Dec 2026 20:44:00 GMT",
-      "publisher": "Fox Business",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: \u2018You didn\u2019t pay for that\u2019 - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGlWdlNwRkQxeFBtMUN5dm51bUczX3RuMXJUYzU0YUtZSjZ2MmZUVlB1UF9vT3VudUhRVlA2ajJiRnJ5S2lnQi14c2xNU2tFQ0taUUJDRy1LbFk2enVqZ1hEQXB5TEhaMWVFMnJZT0pyV21xVTFqMi1iWlNSdUJHcA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: \u2018You didn\u2019t pay for that\u2019  YahooTennessee man says Walmart worker accused him of stealing, then confronts her after his items are checked: \u2018You ain\u2019t got nothing to say now?\u2019  We Got This CoveredWalmart worker accusing a self-checkout shopper over five paid items explained  Attack of the Fanboy",
-      "published": "Sat, 26 Dec 2026 04:15:00 GMT",
-      "publisher": "Yahoo",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Update | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit - Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlZ1VDN1SGIzcnVwQUZHQlZNcTRwTHJCQlhGZ245aDhEVXBSWmI2dy1GdUpSbDdpSFNjdTdLYWhlblNaZy1xVjJsY054YjNHRGRxVHQtU1VzM1ZiNEJjSFVlb3d2R002czFTQlJ5TkVHTmtIRVd1RXVKYlpybi1laW1icEUzemZRQ3FQWmIwU3VQZ3BBQkd0ZkdtT29rVzB5R0l6MUNyT1ZUaDdmWmotUFhLS0YwZlA5ZkpJdThXdzRJbkU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Update | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit  NotebookcheckGot a gamer on your holiday list? We've got you covered  NPRWeekend PC Game Deals: Daily giveaways and more winter specials  NeowinOur Holiday Sale Is Here: A Whole World of Holiday Savings on PC Games  Green Man GamingEpic Games Holiday Sale 2026: Best US Deals (Up to 90% Off), Steam Comparison & End Times  theoptimist.news",
-      "published": "Thu, 24 Dec 2026 23:57:00 GMT",
-      "publisher": "Notebookcheck",
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+      "content": "South African fitness influencer Sbahle Mpisane, known as \u2018FitnessBunnie\u2019 on social media, was found stabbed to death.",
+      "published": "Sat, 26 Dec 2026 13:42:22 +0000",
       "tags": {
         "players": [],
         "theaters": [
           "Domestic_US"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Apple AirDrop zero-click attacks can compromise fully patched iPhones - CyberInsider",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XcFlBMHJHLXhGdW5nQXdoeU8zLUViZVZwX3VrN1FWSXB0c25xTElLaGxxWW8wcm4tOGlOMGVjMzZId0RVU3Npa1FiWTZVZnhZaXpJQ3NLNWpnQTBHYnpXcENrNEtyS3hiZ0ZZWlVlRW1STEk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Apple AirDrop zero-click attacks can compromise fully patched iPhones  CyberInsiderApple says security flaw exploited in 'extremely sophisticated attack'  ReutersUpdate Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a \u2018Sophisticated\u2019 Attack  CNETiOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap  The Hacker NewsApple issues emergency update to guard iPhone users from 'extremely sophisticated attack'  WKRC",
-      "published": "Fri, 25 Dec 2026 09:51:24 GMT",
-      "publisher": "CyberInsider",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Pokemon Winds and Waves beta battle gameplay footage has leaked - Nintendo Everything",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNDhMNlJxLWo3Q0lGeXJ0dS1CMHROZXVoVURRczJReEd3YktaWm5yMEh5eVJsREZ5Tld0RlY3aURHWXlSQ3RydGhDZExYWWpvNGpxanNBbTZ0dk85V3V4UV9LaW9jQU40b210RkdKWHFvZkJKSGllVmNsczFUcGFEMm5PaW5iR25uUWZsVUk3TFpId0IydjNMb3FkZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Pokemon Winds and Waves beta battle gameplay footage has leaked  Nintendo EverythingPok\u00e9mon Winds and Waves Gameplay Footage Leaks Online Months Before Release  VICEGame Freak says Pok\u00e9mon Winds & Waves development \"going strong\"  GoNintendoPok\u00e9mon Winds and Waves Dev Going Strong: 0 Dates Set  shattered.ioPok\u00e9mon Winds And Waves: 7 New Gen 10 Monsters Leaked  IMDb",
-      "published": "Fri, 25 Dec 2026 12:42:55 GMT",
-      "publisher": "Nintendo Everything",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Scientists may be close to the biggest planetary discovery in nearly 200 years - BBC Science Focus Magazine",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcXZRcXpMcjFDQ3UwSkFVbnJOcmx3eC1sQ1JxNTRKbjd3RjBGbC1HOWFQd3ZGZDlJUUZfSjRabU0yVzlsanhCM1hqYmNJWXBHZ1BSYTM2XzJNOXJfTUVqN3htd2tTS0IwOXFWT2IxSWRUVzd1YlJQNGVIZlFDT1VMOHFjWHdBMkNYOWgtR3pNeDUtRy1ybXdkTVZESWJDNGs?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Scientists may be close to the biggest planetary discovery in nearly 200 years  BBC Science Focus MagazineAI helps discover possible dwarf planet, ushering in a new era for astronomy  CNNAI discovery raises hopes of finally finding mysterious planet Nine  The News InternationalU of T PhD student makes headlines for using Claude to spot new dwarf planet  University of TorontoWhat the Astronomy Discoveries Mean for Enterprise AI  Substack",
-      "published": "Fri, 25 Dec 2026 19:00:00 GMT",
-      "publisher": "BBC Science Focus Magazine",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGZ5Ty1xenN3d25PazUzSEZsZTdsdFROM2VNLWhtbENpSkljeTBTMk5ZZUNSWndFUFNiWlAyYnZnbGF4aEJibHVVc2ZfZldtWjZ5cUU3TF80RmtrTkZDY3lLNDlBUUJ5ZGZZTG4zYVZRX3JzdUx5eWZEY2tobU5RTjBnTUdsTDBuTS10RlJXbGtVVjJjcEFadHJOVUszUUVPbEw4ajJNaFVsZHdnaWc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?  GizmodoA New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test  The New York TimesApollo 8 Photo May Show 1968 Chinese H-Bomb Test  FstoppersHidden for 58 years: Apollo 8 photographed Chinese nuclear explosion from space  YnetnewsAI finds a flash in \u201cApollo 8\u201d images. It may be the only published photo of a nuclear explosion  \u041d\u0430\u0448\u0430 \u041d\u0456\u0432\u0430",
-      "published": "Sat, 26 Dec 2026 03:29:07 GMT",
-      "publisher": "Gizmodo",
-      "tags": {
-        "players": [
-          "Genesis_Mission"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Earth glows like Christmas lights photo of the day for Dec. 24, 2026 - Space",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPanRiQ3AyY3UzSUNPVTdhaEM3YlIzNUdndXFObE9DN29WYWU4TldJYzVoVlRpS3hSN3JLSENBNGJCNVhJY0p3UXJZSWExdXk4SXgwRVNfN1FmamptVnVPUjFrMWVDVmxuYXZEWGt2Vy1HVlp5eDZLQUNlRjVXNzRrZnV1MGhZNDZiWkY4NHJWZk5ZdlY2SlVaaHBzVldGVzV3M2RJbUdSblFLMzVJbkxR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Earth glows like Christmas lights photo of the day for Dec. 24, 2026  SpaceCan Christmas lights be seen from space?  WPDESeason\u2019s greetings from space  https://eu-space.europa.eu/Cities\u2019 lights photographed from the Space Station, like Christmas lights  dukagjini.comEarth glows like Christmas lights | Space photo of the day for Dec. 24, 2026  Yahoo Tech",
-      "published": "Thu, 24 Dec 2026 15:24:19 GMT",
-      "publisher": "Space",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Voyager 1, a light day from Earth, begins sending science data again - Boing Boing",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbjVmMXkyZjRXQXE3NG1zeG0wWF9obHFKVXlYcXZ4UnhLeW9uelVMMVhkVV9wMGJmeXVLQXQ4UnhrRmVzaGtxTE5XTjctN2ZSMFBQZEEwRWtvejJKb2JnNW1oRXNHbjVFbUE3azBjcmt5WGRIQVozNmZWaG5LeHNKTW03ejJkUFBYeXZRelpXWU1TQm1TT3BQV2xxTEV2TU91aXJYeTNuV1LSAa4BQVVfeXFMT3VfZkF2OFpQSjk5M1g3NlZWdDNuRHN2dEJTQ0dLWG9CRU50Q2pYRThnaGplVkY2WldKaWw0WXR6ZHJrODV2dDRyLVJscVhSV3BZUTN6RnRTdEN3RWZDa0RqM0dLM3pFMTBlR2o0dnoyZi10aC0xRE1rOXV3RjZwSmoxaThkQm1vOWZQTlhoUEE5X19MemNicU1RRjFCcXIybmVtZVp4TVA2SG0tRnNR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Voyager 1, a light day from Earth, begins sending science data again  Boing BoingNASA\u2019s Voyager 1 Returns Science Data to Earth Again  NASA Science (.gov)The Voyager 1 Spacecraft Returns Science Data Again  HackadayNASA\u2019s Voyager 1 Sends Data After Mysterious Blackout 16 Billion Miles Away  NewsweekVoyager 1 Is Back. NASA Plans $5.5M for 2027, $0 for 2029  FourWeekMBA",
-      "published": "Fri, 25 Dec 2026 02:01:54 GMT",
-      "publisher": "Boing Boing",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "\u2018Earthrise,\u2019 the unplanned snapshot that changed how we see ourselves - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTFFYeWpmeEl4cHB1Sm9LRVhTLTAzb0hLM1Z6M0FwdE5FM0FqcUZNeDF5dXdyc0dZNDFJbDl1TUdva05vVzJWSmhkeXIweUZhb0hjSGJnWTlGOFllZVJjWHVhVEoyRUt6Q2dYdjJRcS1TNkhxR1BaMkpzUXZiOXNlaVlOS3ZCYkk0bWdnTlFSYmhMYllrOUJsdlVDZ0l2dmNvUm9nSk9QbmI0U0NvR1JJWlpCRVVNZE1u?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "\u2018Earthrise,\u2019 the unplanned snapshot that changed how we see ourselves  YahooThe Odd, Possibly True Tale of a Photo That Changed Everything  Texas MonthlyOn this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight  SpaceOn This Day: A Christmas message from the moon  Starts at 60Apollo 8: Christmas Eve at the Moon  WMOK",
-      "published": "Thu, 24 Dec 2026 15:21:17 GMT",
-      "publisher": "Yahoo",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-      "content": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
-      "published": "Sat, 26 Dec 2026 12:17:42 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Latin_America"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "PSL\u2019s overseas spending spree driven by market reality, says Sultans owner",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-      "content": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-      "published": "Sat, 26 Dec 2026 11:50:13 +0000",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "content": "Police say 15,000 of Hasina&#039;s supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-      "published": "Sat, 26 Dec 2026 10:25:09 +0000",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "content": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta\u2019s smart glasses.",
-      "published": "Sat, 26 Dec 2026 08:46:41 +0000",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "At least 14 people killed in retirement home fire in southern Brazil",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-      "content": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
-      "published": "Sat, 26 Dec 2026 07:30:35 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Latin_America"
         ],
         "incentives": [],
         "relevance": 1,
@@ -8343,31 +7678,11 @@
     {
       "source": "gnews",
       "topic": "WORLD",
-      "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world, in photos - AP News",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOEpvVlZac2tPOHJlTjUxcU5RSk41Ukd6S2tuSEtpYlAzYTZnMVFvR2Rpd2RRQkxMVXlXd1JlLUVFQTRzLXpaVU9VZzViTjNhT1hCVmhESkdxbDYzZ3Z0a3lzbE1UakRmcVVrQ083WDNZbkdqYzJ6bzAwSGpzdVBPOElwZlFLVUdURlNmNDV2TEpwQkVWQy1NeEl6LXZDQTNKWVpGN2pYR3RKMl83YTZacHFQaEhmMnVfMkZsQ0NDLXI0MGZxM1lnSEJHSXhSMWxJUUREbVZqQmpMOEI0UW5MbjN3VU03aktK?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world, in photos  AP NewsChristmas Around the World, Seen Through the Eyes of Nat Geo Photographers  National GeographicPhotos: Christmas Celebrations Around the World  The New York TimesChristmas lights around the world \u2013 in pictures  The GuardianPhotos: See how people around the world celebrated Christmas this year  The Boston Globe",
-      "published": "Thu, 24 Dec 2026 22:41:00 GMT",
-      "publisher": "AP News",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXcxbXMxMmRJNW1Sa3V5emRwRDVEejdFS1hvdnhDZFBxZkVrd2FhdlRZQlJHNHhFTXNQd1dJSVk1aDlYMzVRZVBOekhPM2RKbXEwajBjdXU1bVlpU1I1WTNCbXhYM0JycnAybTZvXzRrR1JJd2RzUVhmMXNkaGJ2Qm1KMkw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say  CBS NewsSee more headlines & perspectives on Google News",
-      "published": "Fri, 25 Dec 2026 19:51:00 GMT",
-      "publisher": "CBS News",
+      "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Two crowd crushes at Christmas events in Nigeria leave dozens dead  CNNCrowd crush kills 21 people waiting for food and Christmas gifts in Nigeria  YahooAt Least 19 Killed During Christmas Day Stampede in Nigeria  The New York Times19 killed in stampede at Christmas charity event in Nigeria  Syracuse.com20 women killed in second Nigeria stampede during Christmas food distribution  ABC News - Breaking News, Latest News and Videos",
+      "published": "Sat, 26 Dec 2026 16:05:05 GMT",
+      "publisher": "CNN",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8383,10 +7698,10 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Mega Millions Christmas drawing: Did anyone win $90M? - USA Today",
+      "title": "Mega Millions jackpot hits $100M for Tuesday, Dec. 29 - USA Today",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdDdmeF9CZ2o2eGpYMHItVkg4LWZ4b1ZhME9IeFBBMjdyMlRhMUZXbHc5YXFGZ1VSNjZRZUt5MXhDVExNZWs1OWlNbzNqMHhvT000N3FZcFZDZlc1UjcyM2cwNFpiVlZURjZKYzVwQzZWaVFuVnNKS3ZRRVNBd2sxQ0JIaVBDbldrTkNCVDluaTVKSXhaN0E3YzNuZHVvOExJaHpkcDZiQlJyakVfd3E2RTltVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Mega Millions Christmas drawing: Did anyone win $90M?  USA TodayMega Millions winning numbers for Friday, Dec. 25. Check your tickets  Bergen RecordColorado Lottery Mega Millions, Millionaire for Life results for Dec. 25, 2026  The ColoradoanIowa Lottery Mega Millions, Pick 3 Midday results for Dec. 25, 2026  The Des Moines RegisterMega Millions winning numbers for Friday, Dec. 25, 2026  Detroit Free Press",
-      "published": "Sat, 26 Dec 2026 04:15:00 GMT",
+      "content": "Mega Millions jackpot hits $100M for Tuesday, Dec. 29  USA TodayMega Millions numbers for Friday, Dec. 25  The Detroit NewsColorado Lottery Mega Millions, Millionaire for Life results for Dec. 25, 2026  The ColoradoanWinning Mega Millions numbers for the $90 million jackpot on Friday, Dec. 25, 2026: See all the prizes hit in Ohio  WKYCMega Millions winning numbers for Friday, Dec. 25. Check your tickets  Bergen Record",
+      "published": "Sat, 26 Dec 2026 14:43:00 GMT",
       "publisher": "USA Today",
       "tags": {
         "players": [],
@@ -8403,11 +7718,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "2026 Was the Year AI Stopped Making Sense - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRenFSSHV4c0FUTjNlQjdoMk5tZDNIc28zMy1Ld3dma28wT3hNWWdnR3dkc1FHeUNuMVZvdFR4ZUItWUhzcURwU3pjSUtRQXNONUlXQ1k4cjFkYzJkVlp5blcyWWNjdDJjN3Fmb19OVHdBT2NkUmJEMnVVaGc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "2026 Was the Year AI Stopped Making Sense  GizmodoHow 2026 Became the Year of AI Discomfort  WSJOur Top 5 Tech Stories of 2026  Design MilkAI changed work in 2026 \u2013 just not how most predicted  The GuardianThe Unexpected Main Characters of AI in 2026  Time Magazine",
-      "published": "Thu, 24 Dec 2026 13:00:46 GMT",
-      "publisher": "Gizmodo",
+      "title": "30+ Post-Holiday Menswear Deals Your Small-Town Family Overlooked - GQ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oN2tsczNrVVUwaElqNGx2c1lKaDVmR1J5SFNwT2tFcHJkaUtuMTlScVZVVzJvYmZ2dVVoYXNNUzc4NlFVRWEzbWx5SG1jOUZ3NDYxem5SeFp0NXVLemxuaVR0NGNaZnNVQmZr?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "30+ Post-Holiday Menswear Deals Your Small-Town Family Overlooked  GQRetailers are closing out 2026 with big price cuts \u2014 here's what's worth buying  Fox NewsShop the best end-of-year deals, and save up to 75% off at Amazon, Walmart, Nordstrom, Lululemon and more  YahooIKEA, Madewell, LEGO: The Best After-Christmas Sales Happening Now  New York Magazine21 After-Christmas Kitchen Deals Worth a Look, Including $500 Off an Espresso Machine  Serious Eats",
+      "published": "Sat, 26 Dec 2026 12:03:22 GMT",
+      "publisher": "GQ",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8423,11 +7738,51 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more. - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44a3VQRS0zQ2E0TW5rQ2lIZWdQTm5haXNjX0I5cmdrc2FuT3RYQVhWeU1fRnExd3FJYVU1ak4tX0tTSTBjbUlUaXJoeVZUTERXVDEyeFdPaDBGTHY2anY3WF9WckR1SWxxbnNGM2JrUGc3STQy?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more.  CBS NewsWhat's open and closed on Christmas Day 2026? Fast food, grocery stores, Walmart, Costco, Kroger, and more  Fast CompanyColumbus-area shopping hours for 2026: What\u2019s open and closed on Christmas  NBC4 WCMH-TVWhat's open on Christmas Day? Stores, restaurants and more  NBC 5 ChicagoNeed groceries on Christmas Day? See which stores are closed  USA Today",
-      "published": "Fri, 25 Dec 2026 10:00:12 GMT",
-      "publisher": "CBS News",
+      "title": "1 dead, 1 injured in Waffle House shooting on Christmas Day - WREG.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVU9NYXBMdC1TbHdUQXQwNnN3S1lsX2VOaHNEYWtLS3dZd1pyTmZidFNMcDlMUC1ZWjMxREMzcWFCSFQ0bnpSc2s2YUVzQ2JfWmhfbXR4SUpyR0JNUVBZVWR1MUl4ZUZ1MEMtdW1GMTNwWG4xZzRfS0NQZmR4TTZoaWE3eGp4YW9xb3MtS3ZR0gGTAUFVX3lxTE5wSUc3Z0phenJjaURrY29PZmdYeGhBSlNWQzREZ2VPVlktVEI0bHFuQXQzQ2k3T2RxS3pUbkxPeVgyR2xNYmNNejBPdnExemozb2lVQWNLclFSWmxKdFlrT1AtXzI4djVTUDdCUlNJajh0Um1fZUNrbnZQM050NnhNOWM0ZWR0Zm9aTHM2XzVNaE8yZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "1 dead, 1 injured in Waffle House shooting on Christmas Day  WREG.com1 dead in Christmas morning Waffle House shootout  Daily MemphianChristmas Day shooting at Mississippi Waffle House leaves one dead, another injured  Fox NewsOne dead, one injured after Christmas Day shooting at a Mississippi Waffle House  Action News 51 dead, 1 injured in Christmas morning shooting at Olive Branch Waffle House, police say  WBBJ-TV",
+      "published": "Fri, 25 Dec 2026 13:40:59 GMT",
+      "publisher": "WREG.com",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Amazon\u2019s After-Christmas Deals Start at Just 34 Cents Apiece \u2014 Save on KitchenAid, Lodge, Rubbermaid, and More - Allrecipes",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYm5kd2RzQXUxZTZIUW1HQ1I3eUV0U2R1WlBhWlRraE1xNENlZndLSXNfdC1QNWVmaXRVQWI5ZGJQVUNkdHd6eFNoa1JtSkF2T1RaYTAzTl93cndlNU1UdUY2U1F3ZkcyV1F1RzFHS0syWU5FR1FtTENqeHZNNVBRbUV4dWc4YU1zY3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Amazon\u2019s After-Christmas Deals Start at Just 34 Cents Apiece \u2014 Save on KitchenAid, Lodge, Rubbermaid, and More  AllrecipesI found the 20 best after-Christmas deals from Amazon\u2019s holiday sale  CNNI Thought I Was Done Shopping After The Holidays, But These 50 Amazon After-Christmas Sales Changed My Mind  Southern LivingThe best deals to shop during the Amazon Winter Sale: Score major discounts on top brands like Apple, Ninja, Shark and more for up to 60% off  YahooAmazon\u2019s After-Christmas Sale Is ",
+      "published": "Sat, 26 Dec 2026 09:30:00 GMT",
+      "publisher": "Allrecipes",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: \u2018You didn\u2019t pay for that\u2019 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGlWdlNwRkQxeFBtMUN5dm51bUczX3RuMXJUYzU0YUtZSjZ2MmZUVlB1UF9vT3VudUhRVlA2ajJiRnJ5S2lnQi14c2xNU2tFQ0taUUJDRy1LbFk2enVqZ1hEQXB5TEhaMWVFMnJZT0pyV21xVTFqMi1iWlNSdUJHcA?oc=5",
+      "content": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: \u2018You didn\u2019t pay for that\u2019  YahooTennessee Man, 53, Says a Walmart Worker Grabbed His Bag After Checkout and Said He Hadn\u2019t Paid for His 5 Items, Then a Rescan Showed He Had Paid in Cash  NewsBreak: Local News & AlertsTennessee man says Walmart worker accused him of stealing, then confronts her after his items are checked: \u2018You ain\u2019t got nothing to say now?\u2019  We Got This CoveredWalmart ",
+      "published": "Sat, 26 Dec 2026 04:15:00 GMT",
+      "publisher": "Yahoo",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8445,7 +7800,7 @@
       "topic": "BUSINESS",
       "title": "Dutch court bans Meta 'pervert glasses' - The Register",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHVQRmo3X01iNUs2YU8wYi1jbVJLVnpTQVJESUdDNkxpOWROd0pyeXhOVzBHalZaLTU5YnZ6YVkzeUlIU2NzeFBhUWxjLWVNQkNiOHViYkNENEVVWmgzR0lTb28wUkNnTzh4Rl9IVHR1dmhic2UwN0VzenZpSVl5NW9GSHFMLTV0MkhTY3drOHhjekZBVHJNM2E5U2ptSlU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Dutch court bans Meta 'pervert glasses'  The RegisterSale of Meta smart glasses banned in Netherlands  BBCDutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns  PBSMeta ordered to halt sales of smart glasses in the Netherlands  CNBCMeta to Appeal Dutch Ban on Smartglasses Sale  WSJ",
+      "content": "Dutch court bans Meta 'pervert glasses'  The RegisterSale of Meta smart glasses banned in Netherlands  BBCMeta ordered to halt sales of smart glasses in the Netherlands  CNBCDutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns  PBSMeta to Appeal Dutch Ban on Smartglasses Sale  WSJ",
       "published": "Thu, 24 Dec 2026 19:46:48 GMT",
       "publisher": "The Register",
       "tags": {
@@ -8462,12 +7817,12 @@
     },
     {
       "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnJ3UTU3QTNJX19tQm1DNnJNM3RseFFLYTc0LTd2N0dMSHBQZjVyNjh6Z0tFWm40SXlHNl9iRjFSQm04Z0ZDMHdjN21XbUFCOTlrSWRjNjc2Zmw0WDZPbFlzcnc4ZnBTcWpfN2pJeURpQlZrajFiaFBnWG9QSGE4dFVXVzY?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship  The New York Times",
-      "published": "Sat, 26 Dec 2026 10:00:09 GMT",
-      "publisher": "The New York Times",
+      "topic": "BUSINESS",
+      "title": "Final rush to buy cult-favorite PepsiCo soda being discontinued in days: \u2018Devastated\u2019 - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWJTaEg5ME9HNFhjeklKa0g3N1ZjM2NOUHVHemxYNWlMc3hHSUZHWGVLSm9Fa0Izc3FQaUZxQS10OFhpUkpYbmExLVMwdUtsWFVIUElpTFdWa2UwQTBvdnZyMnZsZjc4NXA4bWM0dW5kU1A0R29KcW52OUVoY2VzY1lvUkVPVzA2NFVFelY0d0RoSXU4dVNTZE5VNGdGYjZtX3YzZmhaM19CVzAy?oc=5",
+      "content": "Final rush to buy cult-favorite PepsiCo soda being discontinued in days: \u2018Devastated\u2019  New York PostThe Cola Wars Are Crushing a Cult Soda. Its Fans Aren\u2019t Going Down Without a Fight.  WSJIs KFC Coke or Pepsi? The Switch Starts in January 2027  Digital BoomPEP: KFC Drops Pepsi for Coca-Cola, Sweet Lightning Fades  GuruFocus",
+      "published": "Sat, 26 Dec 2026 12:00:00 GMT",
+      "publisher": "New York Post",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8482,412 +7837,12 @@
     },
     {
       "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Gabe Durham's Top 17 Game-Adjacent Activities of 2026 - Giant Bomb",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTRCTjJIN3Q1WGhpMlN1Ung0bzd6SS03QUJqaGpsS2JPdFo3NWxtV2pQblh6aEVneWROOUxMSnU0UHJTbWgwNzl4QldDbmMyNHVMLVhOT2lrWHRsZ3NMZVlCbFplYjdmV3p0ZFFnOVc2ZzVzbkZYME9kVHRTekd2ZUtRaU1pNTZJMW1B?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Gabe Durham's Top 17 Game-Adjacent Activities of 2026  Giant Bomb40 video games you may have missed in 2026  The GuardianArs Technica\u2019s top video games of 2026  Ars TechnicaThe John Linneman Collection 2026: Top 10 Games of the Year (and One Retro Favourite)  Digital FoundryThe Top Ten Games of 2026  Game Informer",
-      "published": "Fri, 25 Dec 2026 17:00:00 GMT",
-      "publisher": "Giant Bomb",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "7 of the best 2026 watches priced between US$1,000 \u2013 US$5,000 - Time+Tide Watches",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRnRlYnliVk1acGdMN3h3aEtORVFGb2haRHc3NXdFd3ROMGQzMDR5TFhJUVlyNmVnRmJvNDZOTDZ1alJWQWcxTUlLR1J2UVdfTk5GN01tX25RaXdMZ1BKRTFVLTVRcmpBV0F0TlJ5aFl4S3BtZklaTUM2RjVGX0RDSUYyUExSYWZxeTRuT2pVb2FZb3NZQWJNdQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "7 of the best 2026 watches priced between US$1,000 \u2013 US$5,000  Time+Tide Watches\u3010F\u3011 Fratello\u2019s Top 5 Dress Watches Of 2026  Fratello WatchesTeam aBlogtoWatch\u2019s Picks: Our Favorite New Watch Releases of 2026  aBlogtoWatchRecap: The Best Chronograph Watches of 2026  Monochrome Watches8 Best Omega Watches of 2026, Ranked by Cultural Clout  GQ Middle East",
-      "published": "Fri, 25 Dec 2026 14:34:49 GMT",
-      "publisher": "Time+Tide Watches",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "WeAreAllScrewed Is The Fallout Simulator You Wish We Didn\u2019t Need - Hackaday",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcl9FTG0yeDFGWnJnQTdaUVl6WHdRUzl1TG8xT2ZpbDBWV0w4aHdDXzJNRmlneVJRQzI4M2swc3BHVVlDNC1SZ1NfNGRGbE1CS3VacnhZOC0yRmdFUVlHUWVGUm9nQ3hncWZjRHpwdXdybGRFc3I1bkhNVk5aWDdoNEpFbnZvcklZUV93Y2xUcUpDMlJYM1cwb0JFUlk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "WeAreAllScrewed Is The Fallout Simulator You Wish We Didn\u2019t Need  Hackaday",
-      "published": "Sat, 26 Dec 2026 03:00:00 GMT",
-      "publisher": "Hackaday",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code - VideoCardz.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVZ1OUVLZ0VzWElqUzY1WEV6eVQ4MWdTdV9VNUtGamlJZnB6Rkd6bHp5VV80UUNjbUp6dU1Id3g1d3prbmVxNi01dGpKYk15bmt3TTBVdkFrYTlfOUc3RkVyeVRTbi1NQXI5SGhOOXdlVjdMRE04d2N6bzRDZGFZTnFFN1A0alFpWVc0SmNLalpXR3RQNzFrX3JScE9pVUNGNkJrTW9NWkE4VlFObTVjNVM5Q2pTNkQ3SFNoWExTWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code  VideoCardz.comAMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted \u2014 certain memory operations up to 8% faster with no new code added  Tom's HardwareSeveral AMD Ryzen Generations Receive Free Performance Boost On Linux With Removal Of 67 Lines Of Redundant Code  WccftechIntel and Meta Engineers Speed Up Older AMD CPUs on Linux  TechPowerUpAMD EPYC Squeezing More Perfor",
-      "published": "Sat, 26 Dec 2026 08:58:11 GMT",
-      "publisher": "VideoCardz.com",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro? - BGR",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8ya0xVYWtVXzBXNUtzM0lrM29zSko0NGk4ZXFHZWotUVhQSmw2RjNVM1NselpiVlhjb1VXeDV3ZlplUlFpU3d6REwyZzh5dkZYNjQtT1ZDdlRqNmtRempBY0c2LWNEMVJLYWMyUmNmT0ZYYUMzc2VJX0dXQWs?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro?  BGRASUS Zenbook A16 UX3607OA vs M6 MacBook Pro: OLED Specs and Windows Arm Compatibility \u2014 Megathread  Windows ForumASUS Zenbook A16 vs. M6 MacBook Pro: Bigger OLED, Lighter Design and Windows on Arm Trade-Offs  Windows Forum",
-      "published": "Fri, 25 Dec 2026 23:47:00 GMT",
-      "publisher": "BGR",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras - PetaPixel",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm1tSHdaeG81My1JYk44S0kyRllBMlI0OXhneGdEUTZLX3QtSlotSUhxYWdKVnByeEo1Y1BDanV4Y2s2SEs3bkhKZkttV2NVdnNPUENuMEZUSXY0OGwxQ1RXc0pVa01Kb2tPcGlxQlZjR1l3YWRnYXZCQ3ZUY0paX2pXZHNLbHpuN0lmWENLTklDTEJqWEhQemhOUzB1SU1sWUtodw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras  PetaPixel",
-      "published": "Fri, 25 Dec 2026 18:30:52 GMT",
-      "publisher": "PetaPixel",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Kyoto Xanadu Western Release Set For 2027 On PS5, Switch, Switch 2, And PC; Falcom Lists Three Unannounced Ports - Noisy Pixel",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWI3Q3ZCb3p3SnBUX2V4bzMtZDkzQlk5RWgycExMbzRDRGNtdzVYaVlaSG1mUld3ZXZsa3ljOVZhVHRabEFLa2J5UDlhLTNJTGFmLWNWelBlS2N1cWlfd0l2TkJxZVphMjNmRUZMM2FxOVJySHRiS0hZRjcxQVV6VkR6QXc1OS1LYVlCTElaUGd3Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Kyoto Xanadu Western Release Set For 2027 On PS5, Switch, Switch 2, And PC; Falcom Lists Three Unannounced Ports  Noisy Pixel",
-      "published": "Fri, 25 Dec 2026 21:00:46 GMT",
-      "publisher": "Noisy Pixel",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "I changed these hidden settings on my old $200 Android; now it feels brand new - Android Police",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDhIbU9YNGh3ckFWTWdwbi0xZUNzX2k1eXZuVGRSdEZuT0lublJGNFRVS2R4M1UzODNSa1g2R2pkd1Z1dmxwcnp1a0s5cXhiN3otWjhhTjUyZm13UkxLb1ZIZmxJbzhneGxJVFJTSGtodmcwODFQREF6ZU5LVGN5OGRWSVFnNmI4RFgwNlF4TTFmX0U4?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "I changed these hidden settings on my old $200 Android; now it feels brand new  Android PoliceMake your old Android phone super fast this way  TechPanaHow to tune an old budget Android so it runs faster  \u0413\u043e\u043b\u043e\u0441 \u0421\u043e\u043a\u0430\u043b\u044c\u0449\u0438\u043d\u0438Are you thinking of buying a new Android phone just because it has become slow? Try this trick once.  TechPanaPhone Running Slowly? Here are 7 Ways to Make Your Old Smartphone Feel Faster  TechPana",
-      "published": "Fri, 25 Dec 2026 11:00:10 GMT",
-      "publisher": "Android Police",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Geologists studying rocks buried off the coast of eastern England have traced them to a volcano more than 450 million years old. Debris from one of its eruptions points to a possible supervolcano - Futura, le m\u00e9dia qui explore le monde",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRURlZG44SjlCNE9mVTRpc3Z1MjlGZTJXYUdHZ0Q4Q04xODVJMVRHazJJYUZWc1BIdEM0S2RmRTNVcVgtOVlUZk1aa3FlQnQ0NUl0azc3VS1tenMyMDJ5MnY0S1BLNVoyMnhQQTg3ZExmRm93dkhXazBjMlJwM2txbmZVeVlmYXNGSDNlT0oxZ3ZXZ2RvUWlXZ3JHUGdwX0ZEbmZaVzRNd21UYUFoWWtCMHNsY0t5dkZZS0xCSzJNZXJiRjN3TXBxWl9aa3Y1NElPUkN5eTRDWS1XX1FjdlNBQ0VIbS12ZzJ5U3lpY1VmREJrUHNJejg1a3J5LXZIc2hmLU9GU0wtV2g5U0R0LVZQNFJQYmx4WHpBVHVpdWprSERaZ1YxYVptOFNhbGYyVWhFTXRpNVpMUzE1U3FrZjJjUVZTU2ZzWko3WldjZEZoamN0c1A5MG1BVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Geologists studying rocks buried off the coast of eastern England have traced them to a volcano more than 450 million years old. Debris from one of its eruptions points to a possible supervolcano  Futura, le m\u00e9dia qui explore le monde",
-      "published": "Fri, 25 Dec 2026 22:41:46 GMT",
-      "publisher": "Futura, le m\u00e9dia qui explore le monde",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery] - 9to5Google",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aY3NKM0s2T29PdENOYTlLX2FIMFZFRkhNODhuZHNKakg3OHN0Y05xRkhyMTg5SDRjQ1RNVERvcjg5TlcxV3N1b1V5Sjl2WktBN3FMaTN6NHFZMV8wVzk0RmtlTzFkU2tEOHJKYUFWazhNVWh3Tnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]  9to5GoogleFrom Pixel 1 to Pixel 11, Google just showed what's inside its Pixel phones  PhoneArenaFree Google wallpapers turn a decade of Pixel phones inside out  Kursiv Media \u0423\u0437\u0431\u0435\u043a\u0438\u0441\u0442\u0430\u043dEver wanted X-Ray vision? \u2013 You can have it (sort of) for your Google Pixel  EFTM",
-      "published": "Fri, 25 Dec 2026 15:40:00 GMT",
-      "publisher": "9to5Google",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Muse Charm Review: This AI Gadget Made Me Feel Like a Chump - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZTY2aHdWdlZkckRLSnBVYVdKX1QwS2wyZDBpZ29ROHJ1SVQ4RGhOaDBTcEdpWHdCdEcySC1xVTlVRzMyUWVwa1JHYk5mWjhXQUxodGtrY2lJZWhpMG1zWlpzOW9MSVU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Muse Charm Review: This AI Gadget Made Me Feel Like a Chump  GizmodoMeta Muse Charm Review: The AI Agent Device You Knew You Didn\u2019t Need  CNETMeta Made a Handheld Device for Its Muse AI Agent. The Muse Phone App Is Better.  The New York Times",
-      "published": "Fri, 25 Dec 2026 11:00:00 GMT",
-      "publisher": "Gizmodo",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjBDSmtPMnhnZmtkcG5UZTBWZmJxZkc5cTlZMWwxVWk3SU50UWh3QVNDWUkyVmlMWlJoUk9NRTExQ2d6eXc3RWRoN3JNWUYyaER6cVhGa2E5dTlJTWNBTk1DZkVKbjNBN1JVb1FRRjB5d2ZmdGRUQVdjeDBIMk5DWWs4SWhLR0lVeFRJTmhCU1JBeGtud2ZHcDdfdnItdGRSUG80dGlQUEg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "We made some big predictions for 2026 in spaceflight. How did we do?  Ars TechnicaSee more headlines & perspectives on Google News",
-      "published": "Thu, 24 Dec 2026 12:00:10 GMT",
-      "publisher": "Ars Technica",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "NASA releases holiday image of celestial 'Christmas tree' - upi",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSHBOQ2RweUZWN24xVGFTdE0yNUhHc1lWVmlvZmItc1ZPSkVsYkFLRjlHZjdrdERnLXdyNmJhWDlsakd4OEp4Z010am1zWExjNEJhM1Y4TGExWjRqbU42NVlaNnh2Y2hMY3g3aVh0MG9jQmkyZG5ORHhYY3ZWNm9EckhTamV5RklQTWRoZi1YMDJxcWdHa25XcTdLaGlnazlBOExvRS1OT2tYQ2U0Y1Rr0gG0AUFVX3lxTE9JVVVsTW5CbWpiSjhGcW1ha3NBWFpxU05BVXp5QmVORmhwdkZRQTFKSFdHT3hiSjBmZUtmZVM5RW5LR01HVGdncTJQRk5XdmU2VXB2U2pKRjZQeFpSdElhQXNocDRpNGhWYzl5N2xsWlhONXEwVnMtb0ZBVy1nUkdKZnBXczl2S3VlamRvU0l6c2V0NENlMk56a2c0Q1MwUjR4a3hXcXZQcFJiaWN0YzR2MjlDcQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "NASA releases holiday image of celestial 'Christmas tree'  upiNasa shares image of 'Christmas Tree' star cluster on holiday eve  BBCEven the cosmos has a Christmas tree: NASA photos show festive star cluster  WBAL-TVSee it: NASA releases images of cosmic Christmas tree glowing light-years away  FOX WeatherCosmic Christmas tree: NASA releases new image of young star cluster  KSN.com",
-      "published": "Thu, 24 Dec 2026 23:36:03 GMT",
-      "publisher": "upi",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "APOD: 2026 December 26 - Starry Night by Jean-Fran\u00e7ois Millet - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnkxRGFZTi1KbGlGWkE4X0pMcjdIVXJYaVdUbzFLQ051TW9ZdVFLYXROZ1M4OFdVeTBnUjhDeUxHMGx0VnlUTEEwcFZLaUs2cE5HZ09vU3J6V1hUVWdIWXRtZDlyUno4ZnNiREJ5NWd3WDBlbnNSSEdLcEViaWRSVlp5RjVYcmY4WW5LbEZjY1Z5cWIyeXBwRnh4Z0lIM2M?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "APOD: 2026 December 26 - Starry Night by Jean-Fran\u00e7ois Millet  NASA Science (.gov)",
-      "published": "Sat, 26 Dec 2026 05:05:00 GMT",
-      "publisher": "NASA Science (.gov)",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "5 years of the James Webb Space Telescope! 5 gifts NASA space telescope has given astronomers - Space",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTjd4N2twM0l0SHNiZXY2dUNIRHY4aUhuZG5MNUM3a1JFdTcycVF3XzdIZ0gtYWJwWHJ5VnF6a29kSnpqdVRaRjFEQXdYWHY1Mm1JRXBUaWVFcFI1cTR1RVE4cHVER0kwQlozQXAwMlZOYm9uYWdwT0Frd1BKWXkyWmpsZnNVanM5SksxX0ZqVzRaMFVTems1OFJzTU13WVNyRGRfOUZBTkxSZ2hhQU1EVlZxQjdHeHFHX0FuVlc0U2RoRFY2OXF0SkJiVllpM0FKcXRSVktXWU5DUGVjLVhFRjJrNjRLM2VPTnliWjNrakhhai1aSDNJdTlGa0VobW92V3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "5 years of the James Webb Space Telescope! 5 gifts NASA space telescope has given astronomers  SpaceThe Best Images from the James Webb Space Telescope  Nautilus | Science Connected7 things the James Webb telescope taught us since its Christmas Day launch 5 years ago  Live ScienceThe best gifts in science are worth waiting for  The Iola RegisterFabio Pacucci: The best gifts in science are worth waiting for  The Spokesman-Review",
-      "published": "Fri, 25 Dec 2026 13:00:00 GMT",
-      "publisher": "Space",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027 - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80LVRsbkR6Q2R1Q1FLaFhCc2xzQ21nYzBjdFJFZXlXSVN5Yno1dFpZOGxaYWV1OUJGZ1RoZHFaMWxXbDVLbzBheWlmN085WGpXZnlaNGlkenZldFAzWjFNOXZIbXM2VEZ4TEZNYVFpdFU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027  The GuardianSee more headlines & perspectives on Google News",
-      "published": "Fri, 25 Dec 2026 13:00:00 GMT",
-      "publisher": "The Guardian",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "From Artemis II to the zeptoverse: 2026's scientific successes - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42amJ0UWZBTGtTeXFUeWhrejB6YzZVcGVLak9RU1VwVnRfX1UzMGozSUlRa05GeGM1djB2dlNhN1hnWWtnYXdNNXo0R3R3Z0pFYUpIaXZKaGY0cU0?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "From Artemis II to the zeptoverse: 2026's scientific successes  BBCThe 26 Coolest Scientific Achievements of 2026  The New York TimesThe Ten Most Significant Science Stories of 2026  Smithsonian MagazineTen reasons for optimism: What humanity achieved in 2026  Neos KosmosHow Chinese scientists became the first to find a glueball  People's Daily Online",
-      "published": "Tue, 22 Dec 2026 01:03:42 GMT",
-      "publisher": "BBC",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Perspective: Stars of wonder - Deseret News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmJ0Vmw2NVdhRHJBLU1kOUQyOHltNUdLc0RvT2tBZHo5RW9qNUNucVhBZ3lON2Z0VS1ocmNQMFpWYk9OVmtmT3JsZ0Z6Vmx4ODlESW9YazhDZHpSc2d6T3loRGs4WWJQb0FPMXJvZVhHdExPWkpjeUNzTFBEUm0wWHJ2SkE4UUZHUzRJa0gyNU4zUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Perspective: Stars of wonder  Deseret NewsSpace Out in the Large Magellanic Cloud  NASA (.gov)First images from Roman telescope foretell bright future  Phys.orgNASA\u2019s Roman Telescope Reveals the Birth, Life, and Death of Stars in One Stunning Image  SciTechDailyMark O'Connell: Just sometimes, technology can be a portal to a primal state of wonder and awe  The Irish Times",
-      "published": "Fri, 25 Dec 2026 03:56:00 GMT",
-      "publisher": "Deseret News",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock - Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OTzA5b09qbHlMSzRyS2xtLTBRS2x4TExubUpRa3dYNkx1TjNGQnVXM1ZpSHZMZWw0RUlzVHI2T2ZhYmYtMXRtZnVCZnF2eHV1Q1pqSV9KRzJsOW1pNkdsNHJCNnNnRi1HVWF2bzF5aw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock  Science Daily",
-      "published": "Sat, 26 Dec 2026 04:29:46 GMT",
-      "publisher": "Science Daily",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries. - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSG5ZVzMtUWQ3akJBd21BU0FNTlBKYW1KLXA5X2NnN3lnbk1kblBCcW9wZzNqMnFYZE1KVFplMGRaR0dQZU8tOGFVYzdRbDl5OVZMWXVxb0FsTUpfQlhQb0VkcG1tM1ZqdEVBb19RNDZGMVVMZWRoVzk0SFE1Wm1zM0U3bXVRUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.  The New York Times",
-      "published": "Mon, 21 Dec 2026 10:00:22 GMT",
-      "publisher": "The New York Times",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan - Space",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORTJwZkdTV3BJd25zVUQ4dm5VNGdGdm5sNmU4ODZZZ1FhQTRCLXZwS3d0NUZXT2ZwWlR6ZlliNm9BMFNVdWdDWC1NVERSWWstdGhhanRnaFVWQjk5NXNFX3pfcmZFN2pMUHB1cU5NMkdZZGxQeG1QUEEycEYzSkU1SDRySQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan  Space",
-      "published": "Fri, 25 Dec 2026 16:02:17 GMT",
-      "publisher": "Space",
+      "topic": "BUSINESS",
+      "title": "Americans are arming up for an uncertain 2027 - Axios",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55WlJyNk03cC1SLWNtZGc0X2czVUt3LTZKNFUyeGJweUFZTVM5M2VWMzBnMEY1Z2dlZUVYcEFXMGplYlBCOWc3dHo1a0JpS3diOHZ0eEVURldFclJvUnBvWG4teWRobXJwZEtB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Americans are arming up for an uncertain 2027  AxiosSee more headlines & perspectives on Google News",
+      "published": "Sat, 26 Dec 2026 12:13:36 GMT",
+      "publisher": "Axios",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8903,10 +7858,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Ebola death toll surpasses 7,000 in DR Congo",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-      "content": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
-      "published": "Sat, 26 Dec 2026 11:35:49 +0000",
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "content": "Members of Peru\u2019s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "published": "Sat, 26 Dec 2026 17:24:30 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8922,10 +7877,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "India\u2019s women Gen Z protesters fighting for change",
-      "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-      "content": "As protests against India\u2019s government continue, 101 East meets the young female leaders defying a severe crackdown.",
-      "published": "Sat, 26 Dec 2026 11:30:00 +0000",
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "content": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "published": "Sat, 26 Dec 2026 17:05:04 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8941,10 +7896,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "\u2018The fish almost disappeared\u2019: At the Aral Sea\u2019s edge, a fight for survival",
-      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-      "content": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
-      "published": "Sat, 26 Dec 2026 10:31:39 +0000",
+      "title": "Al Jazeera responds to Pakistan\u2019s closure of its Islamabad bureau",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "content": "Al Jazeera responds to Pakistan\u2019s closure of its Islamabad bureau",
+      "published": "Sat, 26 Dec 2026 15:46:05 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8960,10 +7915,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "What\u2019s happening along the Sudan-Ethiopia border?",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "content": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-      "published": "Sat, 26 Dec 2026 09:48:32 +0000",
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "content": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+      "published": "Sat, 26 Dec 2026 15:43:43 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8979,10 +7934,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "content": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-      "published": "Sat, 26 Dec 2026 09:08:28 +0000",
+      "title": "Hezbollah supporters block Beirut airport road as protests resume",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+      "content": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut\u2019s airport.",
+      "published": "Sat, 26 Dec 2026 15:42:01 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8998,10 +7953,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Sudan says Ethiopian \u2018aggression\u2019 through RSF is a \u2018declaration of war\u2019",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "content": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
-      "published": "Sat, 26 Dec 2026 07:55:15 +0000",
+      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+      "content": "Supporters of Bangladesh\u2019s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
+      "published": "Sat, 26 Dec 2026 15:13:38 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -9017,10 +7972,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-      "content": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
-      "published": "Sat, 26 Dec 2026 07:22:36 +0000",
+      "title": "South Sudanese refugee honoured as \u2018Poet of the Year\u2019 in Kenya",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "content": "A South Sudanese poet living in one of the world\u2019s largest refugee camps has been recognised as \u2018Poet of the Year&#039;.",
+      "published": "Sat, 26 Dec 2026 15:04:20 +0000",
       "tags": {
         "players": [],
         "theaters": [],
