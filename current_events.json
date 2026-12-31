@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-30T14:27:04.426086",
+  "timestamp": "2026-12-30T20:34:02.304541",
   "date": "2026-12-30",
   "meta": {
-    "total_events": 110,
+    "total_events": 90,
     "sources": {
       "tavily": 0,
       "brave": 0,
       "google_cse": 0,
-      "gnews": 80,
+      "gnews": 60,
       "rss": 30
     },
-    "high_relevance_events": 20,
+    "high_relevance_events": 9,
     "prediction_markets": {
-      "polymarket": 12,
+      "polymarket": 14,
       "manifold": 91
     },
     "x_pulse_total_7d": 0,
     "research_papers": 30,
-    "gdelt_articles": 10,
+    "gdelt_articles": 0,
     "fred_metrics": 0,
     "world_bank_indicators": 6,
     "insider_filings": 35,
@@ -57,34 +57,34 @@
   },
   "market_data": {
     "VIX": {
-      "price": 17.02,
-      "change_5d": 14.84,
-      "high_5d": 17.29,
+      "price": 16.82,
+      "change_5d": 13.5,
+      "high_5d": 17.51,
       "low_5d": 14.69
     },
     "SP500": {
-      "price": 7306.75,
-      "change_5d": -0.97,
+      "price": 7331.44,
+      "change_5d": -0.64,
       "high_5d": 7436.59,
-      "low_5d": 7301.82
+      "low_5d": 7300.64
     },
     "DXY": {
-      "price": 106.87,
-      "change_5d": 0.76,
-      "high_5d": 107.02,
+      "price": 106.96,
+      "change_5d": 0.85,
+      "high_5d": 107.0,
       "low_5d": 105.97
     },
     "BTC": {
-      "price": 48214.95,
-      "change_5d": -2.2,
-      "high_5d": 50279.95,
-      "low_5d": 47681.39
+      "price": 51019.89,
+      "change_5d": 3.62,
+      "high_5d": 51566.57,
+      "low_5d": 47681.77
     },
     "TLT": {
-      "price": 79.32,
-      "change_5d": -0.71,
+      "price": NaN,
+      "change_5d": NaN,
       "high_5d": 80.06,
-      "low_5d": 79.15
+      "low_5d": 79.27
     },
     "10Y": {
       "price": 5.06,
@@ -96,10 +96,22 @@
   "prediction_markets": {
     "polymarket": [
       {
+        "question": "Xavier Musketeers vs. Georgetown Hoyas: O/U 161.5",
+        "outcome_prices": "[\"0.455\", \"0.545\"]",
+        "volume": "9.999998",
+        "liquidity": "28011.9248",
+        "end_date": "2026-12-31T01:00:00Z",
+        "slug": "cbb-xav-george-2026-12-30-total-161pt5",
+        "priorities": [],
+        "players": [
+          "Musk"
+        ]
+      },
+      {
         "question": "Will Ousmane Dieng win the 2026-27 NBA Most Improved Player?",
-        "outcome_prices": "[\"0.0035\", \"0.9965\"]",
+        "outcome_prices": "[\"0.01\", \"0.99\"]",
         "volume": "999.76",
-        "liquidity": "1321.8024",
+        "liquidity": "1257.98133",
         "end_date": "2027-07-01T03:59:00Z",
         "slug": "nba-2026-27-most-improved-player-ousmane-dieng",
         "priorities": [],
@@ -109,9 +121,9 @@
       },
       {
         "question": "Will the Seattle Kraken make the 2026-27 NHL Playoffs?",
-        "outcome_prices": "[\"0.17\", \"0.83\"]",
+        "outcome_prices": "[\"0.19\", \"0.81\"]",
         "volume": "9992.437412",
-        "liquidity": "5304.6047",
+        "liquidity": "4512.6224",
         "end_date": "2027-04-16T03:59:00Z",
         "slug": "will-the-seattle-kraken-make-the-2026-27-nhl-playoffs",
         "priorities": [],
@@ -120,10 +132,22 @@
         ]
       },
       {
+        "question": "Israel military action on Damascus by December 31, 2026?",
+        "outcome_prices": "[\"0.0215\", \"0.9785\"]",
+        "volume": "9991.41588",
+        "liquidity": "1365.41868001",
+        "end_date": "2027-01-01T04:59:00Z",
+        "slug": "israel-military-action-on-damascus-by-december-31-2026",
+        "priorities": [],
+        "players": [
+          "Israel"
+        ]
+      },
+      {
         "question": "Will DeepSeek have the #1 AI model at the end of January 2027?",
         "outcome_prices": "[\"0.0015\", \"0.9985\"]",
         "volume": "999.115711",
-        "liquidity": "5058.25834",
+        "liquidity": "4971.58911",
         "end_date": "2027-02-01T04:59:00Z",
         "slug": "will-deepseek-have-the-1-ai-model-at-the-end-of-january-2027",
         "priorities": [],
@@ -133,9 +157,9 @@
       },
       {
         "question": "Will Neuralink's valuation hit (HIGH) $75B by December 31, 2027?",
-        "outcome_prices": "[\"0.635\", \"0.365\"]",
+        "outcome_prices": "[\"0.665\", \"0.335\"]",
         "volume": "99.906522",
-        "liquidity": "25.8106",
+        "liquidity": "22.8977",
         "end_date": "2028-01-01T04:59:00Z",
         "slug": "will-neuralinks-valuation-hit-high-75b-by-december-31-2027",
         "priorities": [],
@@ -147,7 +171,7 @@
         "question": "Will Chronicle play for GIANTX in 2027?",
         "outcome_prices": "[\"0.0005\", \"0.9995\"]",
         "volume": "99.87",
-        "liquidity": "1068.47775",
+        "liquidity": "933.18285",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-chronicle-play-for-giantx-in-2027-1788364450495",
         "priorities": [],
@@ -157,9 +181,9 @@
       },
       {
         "question": "Will an xAI model reach 1475 Overall Arena Score by December 31, 2027?",
-        "outcome_prices": "[\"0.635\", \"0.365\"]",
+        "outcome_prices": "[\"0.67\", \"0.33\"]",
         "volume": "998.369859",
-        "liquidity": "2074.6111",
+        "liquidity": "2094.7768",
         "end_date": "2028-01-01T04:59:00Z",
         "slug": "will-an-xai-model-reach-1475-overall-arena-score-by-december-31-2027",
         "priorities": [],
@@ -169,9 +193,9 @@
       },
       {
         "question": "House votes on Trump impeachment by June 30, 2027?",
-        "outcome_prices": "[\"0.48\", \"0.52\"]",
+        "outcome_prices": "[\"0.515\", \"0.485\"]",
         "volume": "997.683241",
-        "liquidity": "13429.0787",
+        "liquidity": "13655.2289",
         "end_date": "2027-07-01T03:59:00Z",
         "slug": "house-votes-on-trump-impeachment-by-june-30-2027",
         "priorities": [],
@@ -183,7 +207,7 @@
         "question": "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?",
         "outcome_prices": "[\"0.185\", \"0.815\"]",
         "volume": "99722.818556",
-        "liquidity": "16209.6562",
+        "liquidity": "15621.8241",
         "end_date": "2028-01-01T04:59:00Z",
         "slug": "will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028",
         "priorities": [],
@@ -195,7 +219,7 @@
         "question": "Will SpaceX (SPCX) close above $70 end of December?",
         "outcome_prices": "[\"0.992\", \"0.008\"]",
         "volume": "997.07",
-        "liquidity": "6479.01798",
+        "liquidity": "956.97031",
         "end_date": "2026-12-31T21:00:00Z",
         "slug": "spcx-above-70-on-december-31-2026",
         "priorities": [],
@@ -204,24 +228,22 @@
         ]
       },
       {
-        "question": "Will Elon Musk post 440-459 tweets from December 29 to January 5, 2027?",
-        "outcome_prices": "[\"0.0085\", \"0.9915\"]",
-        "volume": "9960.918567",
-        "liquidity": "30476.39726",
-        "end_date": "2027-01-05T17:00:00Z",
-        "slug": "elon-musk-of-tweets-december-29-january-5-2027-440-459",
-        "priorities": [
-          "player_movements"
-        ],
+        "question": "Will Camila represent Israel at Eurovision 2027?",
+        "outcome_prices": "[\"0.148\", \"0.852\"]",
+        "volume": "996.3956",
+        "liquidity": "1921.690054",
+        "end_date": "2027-02-16T04:59:00Z",
+        "slug": "will-camila-represent-israel-at-eurovision-2027",
+        "priorities": [],
         "players": [
-          "Musk"
+          "Israel"
         ]
       },
       {
         "question": "Will Lithuania come in 2nd place at Eurovision 2027?",
-        "outcome_prices": "[\"0.051\", \"0.949\"]",
+        "outcome_prices": "[\"0.0505\", \"0.9495\"]",
         "volume": "99.6",
-        "liquidity": "10900.69289",
+        "liquidity": "10003.06915",
         "end_date": "2027-05-16T03:59:00Z",
         "slug": "will-lithuania-come-in-2nd-place-at-eurovision-2027",
         "priorities": [],
@@ -233,7 +255,7 @@
         "question": "Will Hassan Rouhani be head of state in Iran end of 2026?",
         "outcome_prices": "[\"0.0005\", \"0.9995\"]",
         "volume": "995937.238033",
-        "liquidity": "46273.94106",
+        "liquidity": "46151.21456",
         "end_date": "2027-01-01T04:59:00Z",
         "slug": "will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026",
         "priorities": [],
@@ -425,8 +447,8 @@
       },
       {
         "question": "AI bubble pops in 2026?",
-        "probability": 9.4,
-        "volume": 86412.66100510333,
+        "probability": 11.0,
+        "volume": 87811.0907531324,
         "total_liquidity": 2750,
         "unique_bettors": 264,
         "url": "https://manifold.markets/Louis_Z/ai-bubble-pops-in-2026",
@@ -436,9 +458,9 @@
       {
         "question": "Will the AI bubble pop in 2026?",
         "probability": 4.2,
-        "volume": 166710.0375531528,
+        "volume": 166780.74865401653,
         "total_liquidity": 1000,
-        "unique_bettors": 449,
+        "unique_bettors": 450,
         "url": "https://manifold.markets/256/will-the-ai-bubble-pop-in-2026",
         "priority": "model_collapse",
         "search_term": "AI bubble"
@@ -734,22 +756,22 @@
         "search_term": "Elon Musk"
       },
       {
-        "question": "Did Elon Musk control the SATANZ0Gpo tripcode, used in 4chan's /pol/ board?",
-        "probability": 4.4,
-        "volume": 78625.1680948488,
-        "total_liquidity": 10000,
-        "unique_bettors": 64,
-        "url": "https://manifold.markets/NoelleBruenker/did-elon-musk-control-the-satanz0gp",
-        "priority": "player_movements",
-        "search_term": "Elon Musk"
-      },
-      {
         "question": "Will Elon Musk ever walk on Mars?",
         "probability": 12.2,
         "volume": 55479.634712514526,
         "total_liquidity": 11000,
         "unique_bettors": 155,
         "url": "https://manifold.markets/strutheo/will-elon-musk-ever-walk-on-mars",
+        "priority": "player_movements",
+        "search_term": "Elon Musk"
+      },
+      {
+        "question": "Did Elon Musk control the SATANZ0Gpo tripcode, used in 4chan's /pol/ board?",
+        "probability": 3.0,
+        "volume": 88625.1680948488,
+        "total_liquidity": 10000,
+        "unique_bettors": 65,
+        "url": "https://manifold.markets/NoelleBruenker/did-elon-musk-control-the-satanz0gp",
         "priority": "player_movements",
         "search_term": "Elon Musk"
       },
@@ -1521,108 +1543,7 @@
     "source_owner": "OpenAlex (OurResearch nonprofit) \u2014 open scholarly index, inherits academic publishing bias"
   },
   "gdelt": {
-    "articles": [
-      {
-        "title": "Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
-        "url": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation/",
-        "source_country": "United States",
-        "language": "English",
-        "domain": "dailycaller.com",
-        "seendate": "20261226T230000Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "Iran nuclear policy remains unchanged : Foreign minister",
-        "url": "https://aa.com.tr/en/middle-east/iran-s-nuclear-policy-remains-unchanged-foreign-minister/4172122",
-        "source_country": "Turkey",
-        "language": "English",
-        "domain": "aa.com.tr",
-        "seendate": "20261226T233000Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "\u5409\u5229\u62db\u6838\u80fd\u5c08\u5bb6 \u7814\u7a76\u8eca\u7528\u6838\u52d5\u529b\u53ca\u539f\u5b50\u96fb\u6c60",
-        "url": "https://unwire.hk/2026/12/28/geely-nuclear-specialist/life-tech/auto/",
-        "source_country": "Hong Kong",
-        "language": "Chinese",
-        "domain": "unwire.hk",
-        "seendate": "20261228T101500Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "\u4e09\u6fb3\u6838\u7535\u8fbe\u6210\u56fd\u5185\u9996\u6279\u96f6\u78b3\u7535\u529b\u8bc1\u4e66\u5212\u8f6c\u610f\u5411 \u6838\u7535\u6709\u4e86  \u7eff\u8272\u8eab\u4efd\u8bc1  ",
-        "url": "https://news.hangzhou.com.cn/zjnews/content/2026-12/27/content_9443587.htm",
-        "source_country": "China",
-        "language": "Chinese",
-        "domain": "news.hangzhou.com.cn",
-        "seendate": "20261227T033000Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "La Germania ci ripensa sul nucleare : il caro energia riapre la strada alle centrali atomiche",
-        "url": "https://www.meteoweb.eu/2026/12/la-germania-ci-ripensa-sul-nucleare-il-caro-energia-riapre-la-strada-alle-centrali-atomiche/1002021475/",
-        "source_country": "Italy",
-        "language": "Italian",
-        "domain": "meteoweb.eu",
-        "seendate": "20261230T133000Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "Geely \u03ba\u03b1\u03b9 \u03c0\u03c5\u03c1\u03b7\u03bd\u03b9\u03ba\u03ae \u03b5\u03bd\u03ad\u03c1\u03b3\u03b5\u03b9\u03b1 : \u0391\u03bd\u03b1\u03b6\u03b7\u03c4\u03ac \u03b5\u03b9\u03b4\u03b9\u03ba\u03cc \u03c3\u03b5 \u03c0\u03c5\u03c1\u03b7\u03bd\u03b9\u03ba\u03ac \u03bf\u03c7\u03ae\u03bc\u03b1\u03c4\u03b1 NEV",
-        "url": "https://www.tanea.gr/2026/12/28/autonea/geely-etoimazei-aytokinita-me-pyriniki-energeia/",
-        "source_country": "Greece",
-        "language": "Greek",
-        "domain": "tanea.gr",
-        "seendate": "20261228T120000Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "Nucleare in Italia dal 2035 , Pichetto Fratin :  sono determinato a completare il percorso entro la fine della legislatura  ",
-        "url": "https://www.meteoweb.eu/2026/12/nucleare-in-italia-dal-2035-pichetto-fratin-sono-determinato-a-completare-il-percorso-entro-la-fine-della-legislatura/1002021531/",
-        "source_country": "Italy",
-        "language": "Italian",
-        "domain": "meteoweb.eu",
-        "seendate": "20261230T180000Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "\u03a0\u03c5\u03c1\u03b7\u03bd\u03b9\u03ba\u03ae \u03b5\u03c0\u03ad\u03bb\u03b1\u03c3\u03b7 \u03c4\u03b7\u03c2 \u03a4\u03bf\u03c5\u03c1\u03ba\u03af\u03b1\u03c2 \u03bc\u03b5 \u03b1\u03bd\u03c4\u03b9\u03b4\u03c1\u03b1\u03c3\u03c4\u03ae\u03c1\u03b5\u03c2 4 . 800 MW \u03ba\u03b1\u03b9 \u03c1\u03c9\u03c3\u03b9\u03ba\u03ae \u03c3\u03c6\u03c1\u03b1\u03b3\u03af\u03b4\u03b1 \u2013 \u0397 \u0395\u03bb\u03bb\u03ac\u03b4\u03b1 \u03c0\u03b1\u03bb\u03b5\u03cd\u03b5\u03b9 \u03bc\u03b5 ... \u03b1\u03bd\u03b5\u03bc\u03cc\u03bc\u03c5\u03bb\u03bf\u03c5\u03c2",
-        "url": "https://www.bankingnews.gr/diethni/articles/919734/pyrenike-epelase-tes-tourkias-me-antidrasteres-4-800-mw-kai-rosike-sphragida-e-ellada-enklobismene-stous-anemomylous%20title=",
-        "source_country": "Greece",
-        "language": "Greek",
-        "domain": "bankingnews.gr",
-        "seendate": "20261229T093000Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "\u03a0\u03c5\u03c1\u03b7\u03bd\u03b9\u03ba\u03ae \u03b5\u03c0\u03ad\u03bb\u03b1\u03c3\u03b7 \u03c4\u03b7\u03c2 \u03a4\u03bf\u03c5\u03c1\u03ba\u03af\u03b1\u03c2 \u03bc\u03b5 \u03b1\u03bd\u03c4\u03b9\u03b4\u03c1\u03b1\u03c3\u03c4\u03ae\u03c1\u03b5\u03c2 4 . 800 MW \u03ba\u03b1\u03b9 \u03c1\u03c9\u03c3\u03b9\u03ba\u03ae \u03c3\u03c6\u03c1\u03b1\u03b3\u03af\u03b4\u03b1 \u2013 \u0397 \u0395\u03bb\u03bb\u03ac\u03b4\u03b1 \u03c0\u03b1\u03bb\u03b5\u03cd\u03b5\u03b9 \u03bc\u03b5 ... \u03b1\u03bd\u03b5\u03bc\u03cc\u03bc\u03c5\u03bb\u03bf\u03c5\u03c2",
-        "url": "https://www.bankingnews.gr/diethni/articles/919734/pyrenike-epelase-tes-tourkias-me-antidrasteres-4-800-mw-kai-rosike-sphragida-e-ellada-enklobismene-stous-anemomylous",
-        "source_country": "Greece",
-        "language": "Greek",
-        "domain": "bankingnews.gr",
-        "seendate": "20261229T093000Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      },
-      {
-        "title": "La Asociaci\u00f3n Nuclear Mundial ve a Espa\u00f1a  a tiempo  de revisar el cierre nuclear :  Tenemos una industria incre\u00edble  ",
-        "url": "https://www.europapress.es/sociedad/noticia-asociacion-nuclear-mundial-ve-espana-tiempo-revisar-cierre-nuclear-tenemos-industria-increible-20261227124455.html",
-        "source_country": "Spain",
-        "language": "Spanish",
-        "domain": "europapress.es",
-        "seendate": "20261227T121500Z",
-        "priority": "genesis_mission",
-        "search_term": "nuclear energy"
-      }
-    ],
+    "articles": [],
     "source_owner": "GDELT (Kalev Leetaru / Google Jigsaw) \u2014 global news monitor, inherits media editorial bias"
   },
   "fred_sdt": {
@@ -6293,301 +6214,296 @@
   "short_volume": {
     "tickers": {
       "AMD": {
-        "date": "20261229",
-        "short_volume": 2968570,
-        "short_exempt": 16580,
-        "total_volume": 5744064,
-        "short_ratio": 0.5197,
+        "date": "20261230",
+        "short_volume": 3636879,
+        "short_exempt": 17160,
+        "total_volume": 6845208,
+        "short_ratio": 0.5338,
         "category": "genesis_adjacent"
       },
       "AVGO": {
-        "date": "20261229",
-        "short_volume": 2533392,
-        "short_exempt": 7588,
-        "total_volume": 5367440,
-        "short_ratio": 0.4734,
+        "date": "20261230",
+        "short_volume": 2455426,
+        "short_exempt": 4994,
+        "total_volume": 5404738,
+        "short_ratio": 0.4552,
         "category": "genesis_adjacent"
       },
       "CCJ": {
-        "date": "20261229",
-        "short_volume": 346788,
-        "short_exempt": 1013,
-        "total_volume": 899809,
-        "short_ratio": 0.3865,
+        "date": "20261230",
+        "short_volume": 279063,
+        "short_exempt": 867,
+        "total_volume": 867207,
+        "short_ratio": 0.3228,
         "category": "genesis_adjacent"
       },
       "CEG": {
-        "date": "20261229",
-        "short_volume": 683840,
-        "short_exempt": 7366,
-        "total_volume": 1347324,
-        "short_ratio": 0.513,
+        "date": "20261230",
+        "short_volume": 280501,
+        "short_exempt": 2676,
+        "total_volume": 791754,
+        "short_ratio": 0.3577,
         "category": "genesis_adjacent"
       },
       "DIA": {
-        "date": "20261229",
-        "short_volume": 301356,
-        "short_exempt": 437,
-        "total_volume": 575143,
-        "short_ratio": 0.5247,
+        "date": "20261230",
+        "short_volume": 305446,
+        "short_exempt": 1804,
+        "total_volume": 759801,
+        "short_ratio": 0.4044,
         "category": "rug_candidates"
       },
       "FSLR": {
-        "date": "20261229",
-        "short_volume": 346735,
-        "short_exempt": 1245,
-        "total_volume": 608354,
-        "short_ratio": 0.572,
+        "date": "20261230",
+        "short_volume": 347084,
+        "short_exempt": 590,
+        "total_volume": 591537,
+        "short_ratio": 0.5877,
         "category": "genesis_adjacent"
       },
       "GD": {
-        "date": "20261229",
-        "short_volume": 99934,
-        "short_exempt": 6,
-        "total_volume": 271153,
-        "short_ratio": 0.3686,
+        "date": "20261230",
+        "short_volume": 44518,
+        "short_exempt": 220,
+        "total_volume": 189041,
+        "short_ratio": 0.2367,
         "category": "genesis_adjacent"
       },
       "IYR": {
-        "date": "20261229",
-        "short_volume": 1225017,
-        "short_exempt": 0,
-        "total_volume": 1538219,
-        "short_ratio": 0.7964,
+        "date": "20261230",
+        "short_volume": 654910,
+        "short_exempt": 30,
+        "total_volume": 992909,
+        "short_ratio": 0.6596,
         "category": "rug_candidates"
       },
       "KRE": {
-        "date": "20261229",
-        "short_volume": 1338502,
-        "short_exempt": 1378,
-        "total_volume": 3353687,
-        "short_ratio": 0.3995,
+        "date": "20261230",
+        "short_volume": 2454394,
+        "short_exempt": 1633,
+        "total_volume": 4564482,
+        "short_ratio": 0.5381,
         "category": "rug_candidates"
       },
       "LEU": {
-        "date": "20261229",
-        "short_volume": 121734,
-        "short_exempt": 264,
-        "total_volume": 272745,
-        "short_ratio": 0.4473,
+        "date": "20261230",
+        "short_volume": 169965,
+        "short_exempt": 304,
+        "total_volume": 420595,
+        "short_ratio": 0.4048,
         "category": "genesis_adjacent"
       },
       "LMT": {
-        "date": "20261229",
-        "short_volume": 106740,
-        "short_exempt": 110,
-        "total_volume": 228177,
-        "short_ratio": 0.4683,
+        "date": "20261230",
+        "short_volume": 161607,
+        "short_exempt": 101,
+        "total_volume": 291280,
+        "short_ratio": 0.5552,
         "category": "genesis_adjacent"
       },
       "MRVL": {
-        "date": "20261229",
-        "short_volume": 1584350,
-        "short_exempt": 13573,
-        "total_volume": 4160456,
-        "short_ratio": 0.3841,
+        "date": "20261230",
+        "short_volume": 2134828,
+        "short_exempt": 18732,
+        "total_volume": 5012793,
+        "short_ratio": 0.4296,
         "category": "genesis_adjacent"
       },
       "NEE": {
-        "date": "20261229",
-        "short_volume": 1319425,
-        "short_exempt": 1682,
-        "total_volume": 2044390,
-        "short_ratio": 0.6462,
+        "date": "20261230",
+        "short_volume": 1088608,
+        "short_exempt": 4314,
+        "total_volume": 1737159,
+        "short_ratio": 0.6291,
         "category": "genesis_adjacent"
       },
       "NNE": {
-        "date": "20261229",
-        "short_volume": 435881,
-        "short_exempt": 460,
-        "total_volume": 975221,
-        "short_ratio": 0.4474,
+        "date": "20261230",
+        "short_volume": 379853,
+        "short_exempt": 0,
+        "total_volume": 879263,
+        "short_ratio": 0.432,
         "category": "genesis_adjacent"
       },
       "NOC": {
-        "date": "20261229",
-        "short_volume": 80582,
-        "short_exempt": 1029,
-        "total_volume": 166635,
-        "short_ratio": 0.4898,
+        "date": "20261230",
+        "short_volume": 47959,
+        "short_exempt": 72,
+        "total_volume": 124825,
+        "short_ratio": 0.3848,
         "category": "genesis_adjacent"
       },
       "NVDA": {
-        "date": "20261229",
-        "short_volume": 16465446,
-        "short_exempt": 241259,
-        "total_volume": 64667521,
-        "short_ratio": 0.2583,
+        "date": "20261230",
+        "short_volume": 20246368,
+        "short_exempt": 234799,
+        "total_volume": 75010580,
+        "short_ratio": 0.273,
         "category": "genesis_adjacent"
       },
       "PLTR": {
-        "date": "20261229",
-        "short_volume": 3229903,
-        "short_exempt": 11614,
-        "total_volume": 5290705,
-        "short_ratio": 0.6127,
+        "date": "20261230",
+        "short_volume": 5877929,
+        "short_exempt": 41274,
+        "total_volume": 9601388,
+        "short_ratio": 0.6165,
         "category": "genesis_adjacent"
       },
       "QQQ": {
-        "date": "20261229",
-        "short_volume": 4878938,
-        "short_exempt": 17888,
-        "total_volume": 8524943,
-        "short_ratio": 0.5744,
+        "date": "20261230",
+        "short_volume": 5621150,
+        "short_exempt": 40358,
+        "total_volume": 11507285,
+        "short_ratio": 0.492,
         "category": "rug_candidates"
       },
       "RTX": {
-        "date": "20261229",
-        "short_volume": 494445,
-        "short_exempt": 922,
-        "total_volume": 1376172,
-        "short_ratio": 0.36,
+        "date": "20261230",
+        "short_volume": 565566,
+        "short_exempt": 1108,
+        "total_volume": 1181306,
+        "short_ratio": 0.4797,
         "category": "genesis_adjacent"
       },
       "SMR": {
-        "date": "20261229",
-        "short_volume": 12468941,
-        "short_exempt": 38652,
-        "total_volume": 21591975,
-        "short_ratio": 0.5793,
+        "date": "20261230",
+        "short_volume": 7967232,
+        "short_exempt": 29230,
+        "total_volume": 13863620,
+        "short_ratio": 0.5768,
         "category": "genesis_adjacent"
       },
       "SPY": {
-        "date": "20261229",
-        "short_volume": 6764087,
-        "short_exempt": 17135,
-        "total_volume": 10676379,
-        "short_ratio": 0.6352,
+        "date": "20261230",
+        "short_volume": 8624906,
+        "short_exempt": 20311,
+        "total_volume": 15217060,
+        "short_ratio": 0.5681,
         "category": "rug_candidates"
       },
       "TSM": {
-        "date": "20261229",
-        "short_volume": 410998,
-        "short_exempt": 2241,
-        "total_volume": 2796843,
-        "short_ratio": 0.1478,
+        "date": "20261230",
+        "short_volume": 639515,
+        "short_exempt": 9472,
+        "total_volume": 3058131,
+        "short_ratio": 0.2122,
         "category": "genesis_adjacent"
       },
       "UEC": {
-        "date": "20261229",
-        "short_volume": 2125595,
-        "short_exempt": 5071,
-        "total_volume": 4885617,
-        "short_ratio": 0.4361,
+        "date": "20261230",
+        "short_volume": 1710639,
+        "short_exempt": 3860,
+        "total_volume": 4354207,
+        "short_ratio": 0.3938,
         "category": "genesis_adjacent"
       },
       "VST": {
-        "date": "20261229",
-        "short_volume": 326635,
-        "short_exempt": 1374,
-        "total_volume": 888995,
-        "short_ratio": 0.369,
+        "date": "20261230",
+        "short_volume": 496421,
+        "short_exempt": 6118,
+        "total_volume": 1241652,
+        "short_ratio": 0.4047,
         "category": "genesis_adjacent"
       },
       "XLC": {
-        "date": "20261229",
-        "short_volume": 758375,
-        "short_exempt": 33734,
-        "total_volume": 1060478,
-        "short_ratio": 0.7469,
+        "date": "20261230",
+        "short_volume": 1507369,
+        "short_exempt": 48242,
+        "total_volume": 2051115,
+        "short_ratio": 0.7584,
         "category": "rug_candidates"
       },
       "XLF": {
-        "date": "20261229",
-        "short_volume": 3078951,
-        "short_exempt": 10774,
-        "total_volume": 5121990,
-        "short_ratio": 0.6032,
+        "date": "20261230",
+        "short_volume": 4683057,
+        "short_exempt": 3303,
+        "total_volume": 6313413,
+        "short_ratio": 0.7423,
         "category": "rug_candidates"
       },
       "XLY": {
-        "date": "20261229",
-        "short_volume": 602308,
-        "short_exempt": 1077,
-        "total_volume": 894496,
-        "short_ratio": 0.6746,
+        "date": "20261230",
+        "short_volume": 551199,
+        "short_exempt": 1846,
+        "total_volume": 1097498,
+        "short_ratio": 0.5039,
         "category": "rug_candidates"
       },
       "XRT": {
-        "date": "20261229",
-        "short_volume": 520695,
-        "short_exempt": 0,
-        "total_volume": 751471,
-        "short_ratio": 0.6929,
+        "date": "20261230",
+        "short_volume": 819441,
+        "short_exempt": 3564,
+        "total_volume": 1151022,
+        "short_ratio": 0.715,
         "category": "rug_candidates"
       }
     },
     "summary": {
       "high_short_ratio": [
         {
-          "ticker": "IYR",
-          "ratio": 0.7964,
+          "ticker": "XLC",
+          "ratio": 0.7584,
           "category": "rug_candidates"
         },
         {
-          "ticker": "XLC",
-          "ratio": 0.7469,
+          "ticker": "XLF",
+          "ratio": 0.7423,
           "category": "rug_candidates"
         },
         {
           "ticker": "XRT",
-          "ratio": 0.6929,
+          "ratio": 0.715,
           "category": "rug_candidates"
         },
         {
-          "ticker": "XLY",
-          "ratio": 0.6746,
+          "ticker": "IYR",
+          "ratio": 0.6596,
           "category": "rug_candidates"
         },
         {
           "ticker": "NEE",
-          "ratio": 0.6462,
+          "ratio": 0.6291,
+          "category": "genesis_adjacent"
+        },
+        {
+          "ticker": "PLTR",
+          "ratio": 0.6165,
+          "category": "genesis_adjacent"
+        },
+        {
+          "ticker": "FSLR",
+          "ratio": 0.5877,
+          "category": "genesis_adjacent"
+        },
+        {
+          "ticker": "SMR",
+          "ratio": 0.5768,
           "category": "genesis_adjacent"
         },
         {
           "ticker": "SPY",
-          "ratio": 0.6352,
+          "ratio": 0.5681,
           "category": "rug_candidates"
         },
         {
-          "ticker": "PLTR",
-          "ratio": 0.6127,
+          "ticker": "LMT",
+          "ratio": 0.5552,
           "category": "genesis_adjacent"
         },
         {
-          "ticker": "XLF",
-          "ratio": 0.6032,
-          "category": "rug_candidates"
-        },
-        {
-          "ticker": "SMR",
-          "ratio": 0.5793,
-          "category": "genesis_adjacent"
-        },
-        {
-          "ticker": "QQQ",
-          "ratio": 0.5744,
-          "category": "rug_candidates"
-        },
-        {
-          "ticker": "FSLR",
-          "ratio": 0.572,
-          "category": "genesis_adjacent"
-        },
-        {
-          "ticker": "DIA",
-          "ratio": 0.5247,
+          "ticker": "KRE",
+          "ratio": 0.5381,
           "category": "rug_candidates"
         },
         {
           "ticker": "AMD",
-          "ratio": 0.5197,
+          "ratio": 0.5338,
           "category": "genesis_adjacent"
         },
         {
-          "ticker": "CEG",
-          "ratio": 0.513,
-          "category": "genesis_adjacent"
+          "ticker": "XLY",
+          "ratio": 0.5039,
+          "category": "rug_candidates"
         }
       ]
     },
@@ -6595,190 +6511,50 @@
   },
   "dimension_summary": {
     "WHO": {
-      "China": 22,
-      "Trump_Admin": 12,
-      "Altman": 7,
-      "AI_Industry": 7,
-      "Israel": 4,
-      "Iran": 3,
-      "Genesis_Mission": 3,
-      "Musk": 1
+      "China": 23,
+      "Trump_Admin": 6,
+      "Israel": 5,
+      "AI_Industry": 4,
+      "Altman": 4,
+      "Musk": 3,
+      "Iran": 1,
+      "Genesis_Mission": 1
     },
     "WHERE": {
-      "Europe": 24,
-      "Domestic_US": 18,
-      "Latin_America": 10,
+      "Europe": 12,
+      "Domestic_US": 9,
       "Middle_East": 6,
-      "Indo_Pacific": 4,
-      "Fortress_Hemisphere": 3,
-      "Financial_System": 3,
-      "Energy_Markets": 1,
+      "Latin_America": 3,
+      "Indo_Pacific": 2,
+      "Financial_System": 2,
       "Dead_Internet": 1
     },
     "WHY": {
       "Military_Tech": 5,
-      "Bifurcation_Signals": 2,
-      "Resource_Grab": 1
+      "Compute_Control": 3,
+      "Bifurcation_Signals": 2
     }
   },
   "events": [
     {
       "source": "gnews",
-      "topic": "WORLD",
-      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say  ReutersNetanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba  Al JazeeraInside the U.S. strike on Cuba: The Venezuelan connection and Iran\u2019s drones  Miami HeraldTrump says Cuba could have obtained weapons from Iran during Shield of the Americas summit  NBC 6 South FloridaNetanyahu denies claim Israeli intelligence behind Cuba strikes  Newsweek",
-      "published": "Wed, 30 Dec 2026 12:30:30 GMT",
-      "publisher": "Reuters",
+      "topic": "BUSINESS",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjZsWWZOb1Y5RXg3QWI4eFZ3aHN2U3Q2V2RVS2VqangzdWh4VjlZZXhXYlpTeGM0TURMaDVYWDlJY1FqaWVxSjFmMHFpbUY0WDFSNnNfdTk1WWJ0MGhScTg0TnBfXy1fYXAzdEQ1NFgtcm9NU1dwcVV6NXNDV05QQWc5TjA0T3hHbXNzQ2NqNFdEWmNuT2NSem9YSHpoZjhhb19hZjRQVnNtcDVwZVRoX21YeGw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography  BleepingComputerUSG Follow-Up Joint Statement on Post-Quantum Cryptography  National Security Agency (NSA) (.gov)N.S.A. Warns of A.I.\u2019s Threat to Encryption for Messaging, Banking and More  The New York TimesAfter weeks of speculation, NSA identifies vulnerable cryptographic algorithms  ReutersAI advances could weaken internet encryption, US agencies warn  CNN",
+      "published": "Wed, 30 Dec 2026 22:47:28 GMT",
+      "publisher": "BleepingComputer",
       "tags": {
         "players": [
-          "Trump_Admin",
-          "Israel",
-          "Iran"
+          "AI_Industry"
         ],
         "theaters": [
-          "Fortress_Hemisphere",
-          "Middle_East",
-          "Europe",
-          "Latin_America"
+          "Domestic_US",
+          "Europe"
         ],
         "incentives": [
-          "Military_Tech"
+          "Compute_Control"
         ],
-        "relevance": 8,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Kim Jong Un says U.S. actions in Cuba justify North Korea\u2019s military expansion - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHVFMkZlMFEtb2Zod3AwamdBUms0THZUM0h4MHBtUWdJcEpzdXY1VnZmNUJpa2NMMldmYUQ3X1BUM2o1TEp3aUlaWXBlaGFXY2oyOTAyWnl2Q05kdVJEZGxoYWh0THFFdHJsNmpBNVZaYjQxdThCcnlUQlFRZkxNYVg1QVJRN3ROS0EwUTdLODU4V0lvQVdxMThhRWs5MFloNHlCS05jNFpmNm03cVd0emhhaG8wUVM3TE54ZUhR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Kim Jong Un says U.S. actions in Cuba justify North Korea\u2019s military expansion  The Washington PostKim Rebukes U.S. for Strike on Cuba but Praises Trump  WSJNorth Korean leader condemns U.S. over Cuba and says nuclear weapons expansion protects his country  NBC NewsAfter U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles  The New York TimesNorth Korea\u2019s Kim Jong Un avows \u2018good feelings\u2019 for Donald Trump  Financial Times",
-      "published": "Wed, 30 Dec 2026 16:59:16 GMT",
-      "publisher": "The Washington Post",
-      "tags": {
-        "players": [
-          "Genesis_Mission",
-          "Trump_Admin"
-        ],
-        "theaters": [
-          "Domestic_US",
-          "Indo_Pacific",
-          "Europe",
-          "Latin_America"
-        ],
-        "incentives": [],
-        "relevance": 6,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "China joins global condemnation of US attack as Trump vows a 'free Cuba'  ReutersTrump defends airstrike on Havana, vows to secure a \u2018free Cuba\u2019 and says Rubio has delivered U.S. terms \u2014 follow live updates  YahooWorld in Brief: Trump says America in \u201cextremely good talks\u201d with Cuba; Dollar caps best year since 2024  The EconomistFULL: Trump defends Cuba strikes at Shield of the Americas meeting  The HillAt Mar-a-Lago, a respite for Trump from global criticism  The Washington Post",
-      "published": "Wed, 30 Dec 2026 14:30:12 GMT",
-      "publisher": "Reuters",
-      "tags": {
-        "players": [
-          "Trump_Admin",
-          "China"
-        ],
-        "theaters": [
-          "Domestic_US",
-          "Europe",
-          "Latin_America"
-        ],
-        "incentives": [],
-        "relevance": 5,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Chinese State Media Hypes Taiwan Reunification After Trump Attacks Cuba - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSC1WLWh0UzNjNXAzLXlpUEhEWEYwNTUtbnk2QUl2bUJ0X2RzOG9NRVAtWFJkbzdQNkpsREFlYUhsS3J2M0RJYVhIV3Y1bU5Gal9NcnpuYWl3dHBBZU1PTDJFbW5qeDNoTFNpc05Fa1Q5NUxfeDRacm9QcDlWWF9LYUVSQ2N3V2JCVThzZlFoUXljeGZuOU9B?oc=5",
-      "content": "Chinese State Media Hypes Taiwan Reunification After Trump Attacks Cuba  NewsweekWhat Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans  CNBCXi Has Reasons to Wait on Taiwan Despite Trump Invasion Warning  Bloomberg.comRipple Effects From the Cuba Strikes  The New York TimesAs U.S. Attacks Cuba, What About China and Taiwan?  WSJ",
-      "published": "Tue, 29 Dec 2026 21:00:00 GMT",
-      "publisher": "Newsweek",
-      "tags": {
-        "players": [
-          "Trump_Admin",
-          "China"
-        ],
-        "theaters": [
-          "Indo_Pacific",
-          "Europe",
-          "Latin_America"
-        ],
-        "incentives": [],
-        "relevance": 5,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTA5bFotUFoxVXBWeWxyUjd2ajRONVQxRmI2Vnp6bkwzQzB1MHNkVzVDd3ZmN1RhMmhIaFB0V1piUzc3X1M4Y3hTTnFMRzlnM3VLT3hEdzhJVElqdS1ORFpkWXRpeFNjS2dYMExCWmU2M3F2ZzhkTjY4WHd5bTdTZ2lfYzVhd0JudHgtenh6ZlUtckI4dFZYSElPa1ZOMmRmWFl5LUF4YnJtczNyN29YRWFiMFTSAboBQVVfeXFMUDE2clEzUFZ5MGpJQnNDQkUzclJaOXFoX1d2RmxIdXo1UmR3VTZPazZSSWh5a1hsNzJzYVRVMmZGek5HcTZUZ0RNbEduZG81ZEVyUUJ6dmpIZzdFYUlKd2xaa0E0YlM1bEd6WkkzUjVXd0sxZVBzSW90T1M0VHVNLTktck5CMGZvYVdoUXdKbmRucmFxa2hVcFVyREZMT1V1TFJuV1NlRW4tS21GVUQwS0twV1VkaEdkQWRB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking  Al JazeeraCo-pilot charged with terrorism in attempted hijacking of FlyDubai flight: Prosecutors  ABC News - Breaking News, Latest News and VideosFlydubai co-pilot to stand trial in UAE on hijacking and terrorism charges  BBCUAE orders trial of flydubai co-pilot over suicide crash plan in Israel  ReutersU.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda  WSJ",
-      "published": "Wed, 30 Dec 2026 11:56:43 GMT",
-      "publisher": "Al Jazeera",
-      "tags": {
-        "players": [
-          "China",
-          "Israel"
-        ],
-        "theaters": [
-          "Middle_East",
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 4,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "PlayStation Plus Free Games For January 2027 Revealed - GameSpot",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDhKZC1fSkNTVGVGWTJRX1EwQzItZi1UZmRBOGNSR1AxeVFRUVFXQ2M2ak5vcXlCTU14SnA3bE1YT1gtUlZSamNkcnBhNXdsUnViLWtBYVVsNDNQbGd2MWtIVkptU3F6X01nTGlrS0ZXa0pGbks4SWczTVRDX2JxbEp1eThlam5CZ2dVU1AtRzFkMG8?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "PlayStation Plus Free Games For January 2027 Revealed  GameSpotPlayStation Plus Monthly Games for January: Ghost of Y\u014dtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter  PlayStation.BlogPlayStation Plus January 2027 Free Games Lineup Officially Revealed  Polygon.comPlayStation Plus Free Games January 2027: Reveal Date, Rumors, Predictions And More  ForbesJanuary 5 Is A Big Day For PlayStation Plus Gamers  ScreenRant",
-      "published": "Wed, 30 Dec 2026 16:39:01 GMT",
-      "publisher": "GameSpot",
-      "tags": {
-        "players": [
-          "Altman",
-          "China"
-        ],
-        "theaters": [
-          "Domestic_US",
-          "Europe"
-        ],
-        "incentives": [],
         "relevance": 4,
         "source_owner": "gnews",
         "owner_note": "Google News \u2014 Google controls ranking and visibility"
@@ -6790,21 +6566,20 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-      "content": "Havana&#039;s state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
-      "published": "Wed, 30 Dec 2026 18:56:01 +0000",
+      "title": "Will the US strike on Cuba bolster China\u2019s claim on Taiwan?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "content": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "published": "Wed, 30 Dec 2026 21:00:10 +0000",
       "tags": {
         "players": [
-          "Trump_Admin"
+          "Trump_Admin",
+          "China"
         ],
         "theaters": [
-          "Fortress_Hemisphere",
+          "Indo_Pacific",
           "Latin_America"
         ],
-        "incentives": [
-          "Resource_Grab"
-        ],
+        "incentives": [],
         "relevance": 4,
         "source_owner": "rss",
         "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
@@ -6815,120 +6590,19 @@
     },
     {
       "source": "gnews",
-      "topic": "WORLD",
-      "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace  The GuardianRussia and Ukraine trade deadly strikes ahead of New Year ceasefire  CNNRussia Strikes Ukrainian Cities Hours Before a Truce, Again  The New York TimesRussia bombards Kyiv with missiles hours before 2nd holiday ceasefire  ABC News - Breaking News, Latest News and VideosRussian Missiles, Drones Strike Ukraine Ahead Of New Cease-Fire And POW Exchange  Radio Free Europe/Radio Liberty",
-      "published": "Wed, 30 Dec 2026 16:25:26 GMT",
-      "publisher": "The Guardian",
-      "tags": {
-        "players": [
-          "Trump_Admin"
-        ],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [
-          "Military_Tech"
-        ],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Trump defies midterm lessons, 2028 risks with strikes on Cuba - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYjNkT0dJcE9JLVZJSXhnYzVWSnNBelJvb1VkUkpZQ2hJaGdqMHBfZFFzSHZ3a1hGdE9OLTVDdm1abDU4R0praVRSck10Sk1Kcm1oRmh5RTZtbWNsb0ZlUUwtTTZ1eFZLZlp3QS1XT3VVUWUxa0dJVVB3VWNFaHpfbXJ5SklpQXJTOW80SDBEN1hIbktPaWFRVnB2WXJ0VmZtcS1fcDIxVzlHZFNKWkRGRkYtMl9rTkU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Trump defies midterm lessons, 2028 risks with strikes on Cuba  USA TodayQuestions Congress should ask about the Cuba strike  CNNWhy Trump Is the Only Answer to a Hard Power World  NewsweekOpinion | Trump\u2019s invocation of the Monroe Doctrine should set off our alarm bells  MS NOWTrump\u2019s Cuba strike threatens to stretch an already strained military even thinner  ABC News - Breaking News, Latest News and Videos",
-      "published": "Wed, 30 Dec 2026 13:45:00 GMT",
+      "topic": "BUSINESS",
+      "title": "Musk, Altman, Zuckerberg called before Congress on AI - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXU0azI4aVUyUDRxTUlDcEFJNUhPSFFUU1EyZTY3T3RkZnVONVNhWG9XTFJMRTNsdG56ZWJ1b1JUN2hNYnVkMDZjcHFBaGxHUXdqMTVndTdISV9EamdLZ1V3czRhRmdPSk1vUU9RUW9nN25SWmxfelJvdWpSbmZGRnhoN2ZBSFVTN3Vtcjg2ZjdWVHFIVEVMQjZuSzJoVFI0ZTZXeUtVeFJwMVVUN3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Musk, Altman, Zuckerberg called before Congress on AI  USA TodaySanders invites Big Tech CEOs to testify over AI concerns  The Washington PostMusk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety  The New York TimesDemocrats Turn Up Heat on AI\u2019s Top Executives  WSJHouse Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February  CNBC",
+      "published": "Wed, 30 Dec 2026 17:45:00 GMT",
       "publisher": "USA Today",
       "tags": {
         "players": [
-          "Trump_Admin"
+          "Musk",
+          "Altman"
         ],
         "theaters": [
-          "Domestic_US",
-          "Latin_America"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Trump and Putin discuss final steps of fragile holiday truce - Axios",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1abTZxN0ZvWXVFcV80dzRwTmZmb1NxVTE2YTVXallmSW5USU11R1I5bGdPc29WcjdFQk1sdWJlbmo1NHZGT180WkJaOTREaXE1am5HUURhNFYwQWVYUnZBRHZ5UHIyd01XclZFWXZQVDlXMEhVb0hCdVB0WWg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Trump and Putin discuss final steps of fragile holiday truce  AxiosKyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce  ReutersRussia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins  AP NewsTrump says he has \u2018strong feeling\u2019 Putin wants to end Ukraine war  The HillUkraine and Russia swap hundreds more prisoners after night of deadly airstrikes  CBS News",
-      "published": "Wed, 30 Dec 2026 15:34:19 GMT",
-      "publisher": "Axios",
-      "tags": {
-        "players": [
-          "Trump_Admin",
-          "AI_Industry"
-        ],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Israel\u2019s new prime minister is living in a hotel because Netanyahu won\u2019t vacate the official residence - CNN",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWdTYWFuNzZ3VEVoRi1iNzBNcnhHNkN4UElHSTNwZDVFM1ZqNHFkVWd5a2ZTTm5IdnZLS3RjRElhRGRmTThJeEwyakhOWFF3dFQ1ckFfNVJlMjlta2tqMGE3MlVWT0lHQmZHRnB3MThTOHQyZGRJeWxxMTkwQ08wcHpxaW85NS1CU2t0aUJ6a1A0Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Israel\u2019s new prime minister is living in a hotel because Netanyahu won\u2019t vacate the official residence  CNNNetanyahu refusing to leave Israeli prime minister's residence, citing security at private home  CBS NewsNetanyahu won\u2019t vacate state-owned apartment after losing Israeli election  The Washington PostNetanyahu Refuses to Vacate Prime Minister's Residence Intended for Eisenkot  HaaretzNetanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence  Time Magazine",
-      "published": "Wed, 30 Dec 2026 15:03:22 GMT",
-      "publisher": "CNN",
-      "tags": {
-        "players": [
-          "Israel"
-        ],
-        "theaters": [
-          "Domestic_US",
-          "Middle_East"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "China urges Mongolia to heed its views on Dalai Lama - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1lGOWRNeDNkbldaOHpqV25OQzRjR2hnQlFLenlpcDVpT3N1SFhlT0FCampJSVBPcURRYzJxOTZnUmF3SEdWRlMwUUoza01LeVlvYXFzRXlqS09NcWRLWGNzTTJNXzcwV1MzalBUSW5VanhEcnJfelNTanR5Z2pTbWVtTm5Gb1FvbTdicE5mY2d3OVkwVzBicWVn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "China urges Mongolia to heed its views on Dalai Lama  ReutersUS-born 11-year-old boy enthroned as new Mongolian spiritual leader  CNNEleven-year-old becomes Mongolia's top Buddhist leader  BBCChina warns Mongolia over 11-year-old\u2019s elevation as Buddhist leader  Financial TimesBoy, 11, becomes Mongolia\u2019s new Tibetan Buddhist leader  NPR",
-      "published": "Tue, 29 Dec 2026 08:55:27 GMT",
-      "publisher": "Reuters",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Domestic_US",
-          "Europe"
+          "Domestic_US"
         ],
         "incentives": [],
         "relevance": 3,
@@ -6942,35 +6616,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Meta AI Chief Alexandr Wang Reportedly Called Humans \u2018Retards\u2019\u2014Said AI Will Replace Us - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWJ1eXByOGx0UXkzMFl0WG9ISmpyc3pIQWJvaWliVWpmMF9fNWRHcmhpWVpLT1Z4WDIzU212am13RU8xdXZ1ekprRXVlWTdvSVVaX0J3ckdGeDJoZkQtRzZBZkhuMEJxUlFtRUdvQmRwZmdleFpqSXFoOG9KY0pOM1dWT1FrZG1zTDRWNFcwZXVOUmlLdW5aLW9FRGZDLW9leU5ETWtoTHgzb0lpY3psQTV5NHpZT1pfYzdnTkJxYWVWSk1kWXVjYlM2V2ZHZ2o3QWc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Meta AI Chief Alexandr Wang Reportedly Called Humans \u2018Retards\u2019\u2014Said AI Will Replace Us  ForbesAt Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant  The New York TimesMeta AI chief apologizes after using a slur to describe \u2018stupid\u2019 humans  CNNMeta exec said AI tech will slowly hollow out \u2018the entirety of human society\u2019: Report  The HillMeta AI boss apologises for using slur and calling humans 'stupid' in leaked audio  BBC",
-      "published": "Wed, 30 Dec 2026 16:04:00 GMT",
-      "publisher": "Forbes",
-      "tags": {
-        "players": [
-          "Altman",
-          "China",
-          "AI_Industry"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports  ReutersHow Elon Musk Copied Anthropic\u2019s A.I. and Got Caught  The New York TimesMusk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok  Yahoo FinanceSpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok  DecryptSpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says  Bloomberg",
-      "published": "Wed, 30 Dec 2026 17:39:45 GMT",
-      "publisher": "Reuters",
+      "title": "Elon Musk Says SpaceX\u2019s Anthropic Access Restored After Dispute - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+      "content": "Elon Musk Says SpaceX\u2019s Anthropic Access Restored After Dispute  Bloomberg.comHow Elon Musk Copied Anthropic\u2019s A.I. and Got Caught  The New York TimesMusk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute  ReutersSpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok  Yahoo FinanceU.S. Stocks Drop on SpaceX Report  WSJ",
+      "published": "Wed, 30 Dec 2026 20:49:05 GMT",
+      "publisher": "Bloomberg.com",
       "tags": {
         "players": [
           "Musk"
@@ -6992,11 +6642,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "The End of the Affair: A Spy Warning, Trump\u2019s Silence and the Undoing of Jensen Huang - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The End of the Affair: A Spy Warning, Trump\u2019s Silence and the Undoing of Jensen Huang  The New York TimesNvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: \u2018We had a short celebration\u2019  YahooJensen Huang forced Washington to get serious on China. Here come the consequences  CNNAM Markets: Nvidia's China channel, Naver deal blocked, and more (SPX)  Seeking AlphaWhy America Must Win the AI Race at Home  The National Interest",
-      "published": "Wed, 30 Dec 2026 10:02:19 GMT",
-      "publisher": "The New York Times",
+      "title": "Nvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: 'We had a short celebration' - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbnZ4UmRpaEgwSmpGYzBZcUhPQ29QTzlXNkdmdmItbVpxRWdtOHgwbG9ZYzZwN2VPSXI2Z1hNQzRFcnctbGg3VlBmQ2ZqOVZDS2RMclJUWkNlWUlkTTA1S2NrOWFCenNhOFNzTE1zeHZYZm5ndE9IbmZMdGtCaW1Xd0E2ZXVSdFJEZ0pWb0MzSzAtSEtCSzhMQVktNE5yeHRmSXZEeDI2eHlaeHUzYWNIQ1B3UzhpRW56RmxYeUJqVzB1NFA3Q0JzQnh1emFFelNrQ1NiU19hb0ducTNWTFVVYTBES0hqcUhRc0lDektZdUJGNnM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Nvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: 'We had a short celebration'  New York PostA Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang  The New York TimesJensen Huang forced Washington to get serious on China. Here come the consequences  CNNNvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: \u2018We had a short celebration\u2019  YahooHow Jensen Huang\u2019s affair sparked a Chinese fash",
+      "published": "Wed, 30 Dec 2026 18:13:00 GMT",
+      "publisher": "New York Post",
       "tags": {
         "players": [
           "Trump_Admin",
@@ -7016,37 +6666,12 @@
     },
     {
       "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "2026 was a roller-coaster year for fuel prices. What\u2019s next for 2027? - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1l3M2FHYUpBb2wyUldOMnlWblN6Z1ExWTl0UG1UYmpWUkI4UzU5U1ZtMmRGMmVyMjRLZkxlX2VKVlZMSTBDa1VERVdWc0VPR3FRMllDU1MtOEl2SzJianctZUNHdl9LUlVwMC1CZERGdEkzQ1ZjTVRKOVdLVC1TanVn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "2026 was a roller-coaster year for fuel prices. What\u2019s next for 2027?  NPRThis Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next.  WSJWars Cost Energy Importers $680 Billion in Extra Fuel Costs  Crude Oil Prices Today | OilPrice.comThe Iran War Didn\u2019t Break Global Oil Markets  The DispatchAnalyst Who Nailed Iran War\u2019s Impact on Oil Says What\u2019s Next  Magzter",
-      "published": "Wed, 30 Dec 2026 10:00:00 GMT",
-      "publisher": "NPR",
-      "tags": {
-        "players": [
-          "Iran"
-        ],
-        "theaters": [
-          "Middle_East",
-          "Energy_Markets"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "A \u2018GTA 6\u2019 Patch Made Something Players Already Hate Even Worse - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdS1nVnZfVmEzY1I5M2lWN3g4V1phQTl1TTlhVDFBeU8xa2tsUlI0VWEwRXdrVkUwbG1FbkRLRVRlSi1tSW82ejJyYkhGY1pNTkxELXUxQk1RX1otME13UnJ6eDJEaWJQQ3d1bTRfYUVPNG40UU5ybE9XVC1od0tFN3haMWtiRFI0U2ZncXlPSEJlZGIzNHFfYmM4MGMzenF3Q1NSRVl3R0hGRVAxaFFVVA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "A \u2018GTA 6\u2019 Patch Made Something Players Already Hate Even Worse  ForbesGTA 6 quietly adjusts relationship system as players brand the update 'disappointing' and 'wild work'  GAMINGbibleGTA 6 relationship system update could cost Jason, Lucia five points in just 15 minutes  Geo NewsGTA 6 Update Quietly Makes It Harder To Maintain Your Relationship  Pure XboxGTA 6's Latest Update Apparently Made A Key Change Rockstar Didn't Tell Us About  OpenCritic",
-      "published": "Wed, 30 Dec 2026 14:42:52 GMT",
-      "publisher": "Forbes",
+      "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch - IGN",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WcXhEU1cyeGpkRmVBQnFwRGdQRW9fejRnNjZIUU1LWFBibHVoaGQzUExobFBoMW9CVmduSndXZEU0T3hRcjBpVU1BbVNkVnFhTWdsVXJ3clNKOTRRMWcySndTQ05HSV9aVFNz?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch  IGNA \u2018GTA 6\u2019 Patch Made Something Players Already Hate Even Worse  ForbesGTA 6 quietly adjusts relationship system as players brand the update 'disappointing' and 'wild work'  GAMINGbibleGTA 6 relationship system update could cost Jason, Lucia five points in just 15 minutes  Geo NewsGTA 6 Update Quietly Makes It Harder To Maintain Your Relationship  Pure Xbox",
+      "published": "Wed, 30 Dec 2026 12:20:16 GMT",
+      "publisher": "IGN",
       "tags": {
         "players": [
           "Altman",
@@ -7065,133 +6690,12 @@
       ]
     },
     {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy - CNN",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "AI helps discover possible dwarf planet, ushering in a new era for astronomy  CNNAI looked for Planet Nine: Here\u2019s what it found : Short Wave  NPRClaude didn\u2019t find Planet Nine. Its consolation prize: a dwarf-planet candidate  DiggHas Planet 9 finally shown up? Why astronomers may have fresh evidence of a new world in our Solar System  BBC Sky at Night MagazineArtificial Intelligence Search for Planet Nine Spots Dwarf Planet Candidate  \uc7ac\uacbd\uc77c\ubcf4",
-      "published": "Thu, 24 Dec 2026 15:00:20 GMT",
-      "publisher": "CNN",
-      "tags": {
-        "players": [
-          "China",
-          "AI_Industry"
-        ],
-        "theaters": [
-          "Domestic_US"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Cuban president says US claims of drone threat \u2018completely ridiculous\u2019",
-      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-      "content": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-      "published": "Wed, 30 Dec 2026 16:57:55 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Domestic_US",
-          "Latin_America"
-        ],
-        "incentives": [
-          "Military_Tech"
-        ],
-        "relevance": 3,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-      "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-      "content": "Switzerland has a long history of acting as a diplomatic intermediary between Washington \u200cand Havana \u200bunder a mandate.",
-      "published": "Wed, 30 Dec 2026 16:51:37 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Domestic_US",
-          "Europe",
-          "Latin_America"
-        ],
-        "incentives": [],
-        "relevance": 3,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "At Miami\u2019s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba - AP News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmg3MVB5VTVtLVBMVWNNb1NCWlBJRi1EeVN5c1pVR3h3MnhRTzNKQWNkRm1wZVctVXNsbU9rYnpYYnN3VU10VldhTk5jWjV6SE9EV05raGJHZmRidmJrajhGa09qalBiR1BlcVNVdDBrd0ppaVZEMkpORnFSZWcxcWkwU19fVktQTmNQY2U2VkNBbWthak9YNEw2cUNhMUhfaXRyaWYtdDdqMXRP?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "At Miami\u2019s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba  AP NewsYoung Cuban Americans Have Mixed Feelings About the U.S. Attack  The New York TimesArchbishop Wenski: \u2018We place the destiny of Cuba under Our Lady of Charity\u2019  OSV News\u2018Communism is like a tick\u2019: In Hialeah, Cuban exiles debate what comes next  Miami HeraldCuban family in Cary reacts to strikes on Cuba: 'People can have hope'  ABC11 News",
-      "published": "Wed, 30 Dec 2026 14:44:00 GMT",
-      "publisher": "AP News",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Latin_America"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "At Least 15 Killed in Ukrainian Strike on Kursk Region - The Moscow Times",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTXgtSURtWHFsMVUzcW5QdmlndzNNSTV1ZFdmYnNQeE8taTRoRUxkX0ZHLXpHTXFqM1dhY0NodVBWdktjZkhScFZvelF2MzVjR1pNdnFELXFqX3F0alJucjJnc0Z4MjlsQzk5cEVkX04ycW9UUVZiRHNvMnJqXzhFSW9rVWN5eTZsWGd5Y3NWNFkySmJFZmJINUNrSjhsNTlJZ0FFZGhqTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "At Least 15 Killed in Ukrainian Strike on Kursk Region  The Moscow TimesRussia and Ukraine carry out deadly strikes ahead of new year ceasefire  BBCUkrainian drone attack kills 15 in Russia's border Kursk region, governor says  ReutersThe governor of the Kursk region reports 10 dead and 27 injured following a Ukrainian attack, a few hours before the New Year\u2019s ceasefire  Informat.roRussia, Ukraine exchange deadly strikes hours before New Year truce  Yahoo",
-      "published": "Wed, 30 Dec 2026 10:45:10 GMT",
-      "publisher": "The Moscow Times",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [
-          "Military_Tech"
-        ],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Hezbollah military chief attended engagement party before fatal Israeli strike, report says - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWN5V0N0aGxMeUlhYWxpX1dieUVnVndQZ3BESlp6LUtaTkJGa2N0YWdqbHltaTYtdHg2cmxVem1tQnpzem1nZnV0d2hrZVJVN0ludlV2aHBjdVlsNnJudVZFWFpWNHZfWTVXM21fSThCcEZFOGFJbnZfSzk5Ti0xUnpMYWdjOFpUTVlEZWFzbFlSTGlIVVZLd0ZrVlRiUTJRc0Rn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Hezbollah military chief attended engagement party before fatal Israeli strike, report says  YahooSee more headlines & perspectives on Google News",
-      "published": "Wed, 30 Dec 2026 12:07:21 GMT",
-      "publisher": "Yahoo",
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "content": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "published": "Thu, 31 Dec 2026 00:45:45 +0000",
       "tags": {
         "players": [
           "Israel"
@@ -7199,34 +6703,60 @@
         "theaters": [
           "Middle_East"
         ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+        "incentives": [
+          "Military_Tech"
+        ],
+        "relevance": 3,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
       },
       "windows": [
         "W3"
       ]
     },
     {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Putin\u2019s rare admission raises new questions over Russian missile incursion - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdV96WkppNjRlSlB2Zmx6V01GS1RTbEMyTDRhYVRYUVRUakw3QW9wYW9oSTF4TnJXd082TG4yTUdiS2ZJbVB4NU0yenVydGdBeUxFR2sxeGh6V2RTa2oxMlRhTjBFX3g4bkVRU2dXdjktQWJrZU1oZG1aUzkxOFF0b29iMXpRcXhzaklXcWQtS2NRYlExMUdHdjVXMWJqdUVudkx1b0NGeFotQ1JGUkR6QTd3?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Putin\u2019s rare admission raises new questions over Russian missile incursion  NBC NewsPutin Apologized For Missile Over Finland. Here\u2019s What We Know  The New York TimesAs Russia gets desperate, the grey zone gets nastier  The EconomistFinland buys $85 million anti-drone radar system after airspace incursions  ReutersA rare near-apology from Putin \u2013 but was Finland incursion really an accident?  The Guardian",
-      "published": "Tue, 29 Dec 2026 13:23:51 GMT",
-      "publisher": "NBC News",
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "content": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "published": "Thu, 31 Dec 2026 00:00:00 +0000",
       "tags": {
-        "players": [],
+        "players": [
+          "Trump_Admin",
+          "Iran"
+        ],
         "theaters": [
-          "Europe"
+          "Middle_East"
         ],
-        "incentives": [
-          "Military_Tech"
+        "incentives": [],
+        "relevance": 3,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "\u2018A sad, sick joke\u2019: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "content": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "published": "Wed, 30 Dec 2026 21:02:50 +0000",
+      "tags": {
+        "players": [
+          "Israel"
         ],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+        "theaters": [
+          "Domestic_US",
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 3,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
       },
       "windows": [
         "W3"
@@ -7235,11 +6765,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Stock Market Today: Dow drops more than 500 points, S&P 500 and Nasdaq also fall as investors react to release of Fed minutes \u2014 live updates - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Stock Market Today: Dow drops more than 500 points, S&P 500 and Nasdaq also fall as investors react to release of Fed minutes \u2014 live updates  MarketWatchStock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view  Yahoo FinanceFed officials see more rate hikes ahead, with some open to bigger moves, minutes show  CNBCUS stocks slide for third straight day as Wall Street rounds out final days of trading in 2026  AP NewsFed minutes to detail debate over inflation",
-      "published": "Wed, 30 Dec 2026 19:18:00 GMT",
-      "publisher": "MarketWatch",
+      "title": "Stock Market News From Dec. 30, 2026: The Market\u2019s Worst Day in 2 Weeks Has Stocks Reeling Into New Year\u2019s Eve - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4UXVkeUdXVjNYbW1Tb3oxV1dBN2l0dXVobl90RTlrNk9pblE4RjZqRG8wTllYSHdXVHpoMlJHMXpjSXpRVXZmQXg0bFpjbER6T3FpRi1lVDRjWUtjMWd3WXh2N3lZSGlnM004TWUwVG5La1JULWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Stock Market News From Dec. 30, 2026: The Market\u2019s Worst Day in 2 Weeks Has Stocks Reeling Into New Year\u2019s Eve  Barron'sStock futures are flat as traders limp into final trading day of 2026: Live updates  CNBCFed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027  Yahoo FinanceWall Street\u2019s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day  AP NewsFed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019  The New York Times",
+      "published": "Wed, 30 Dec 2026 21:50:00 GMT",
+      "publisher": "Barron's",
       "tags": {
         "players": [],
         "theaters": [
@@ -7258,17 +6788,16 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Snap to pay up to $500 million, overhaul platform in U.S. teen safety harm settlement - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1N3NUkzX0k2MnU5YWpUMGk4a2dUUXFxRGxFZzdOaldfd0c5eDBLRGw1V3ZkeUJjXzZrcWgtOHRGZER3M1ZocUViMndlZGZfWlRkaHI1alRnM2wyVXE3WWxvMW1Hc1k1V1o5TVRiS1c4N3hockhmek5xbHBtbnB6Szg5THJsNUFsTFRJdXpjMzhUSkpFRE5RYW5hNWVKcjVzVGVoRW4tdEFLZ3BfeEpsTk1XRGE4SmdnNUJz?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Snap to pay up to $500 million, overhaul platform in U.S. teen safety harm settlement  NBC NewsSnap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims  The New York TimesSnapchat and Massachusetts reach settlement for new safety features on app, including 90-minute time limit  WBURSnap settles child safety claims with dozens of states, D.C. for $350 million  The Washington PostOhio to get $13M in $337M Snapchat child safety settlement  Cleveland.com",
-      "published": "Wed, 30 Dec 2026 15:00:14 GMT",
-      "publisher": "NBC News",
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern  ReutersSee more headlines & perspectives on Google News",
+      "published": "Wed, 30 Dec 2026 20:50:41 GMT",
+      "publisher": "Reuters",
       "tags": {
-        "players": [
-          "China"
-        ],
+        "players": [],
         "theaters": [
-          "Domestic_US"
+          "Europe",
+          "Financial_System"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7284,13 +6813,85 @@
       "topic": "BUSINESS",
       "title": "AI will bring \u2018magical\u2019 medical advances in 2027 but humans run risk of losing control, says expert - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "AI will bring \u2018magical\u2019 medical advances in 2027 but humans run risk of losing control, says expert  The Guardian10 AI Predictions For 2027  ForbesMicrosoft AI CEO Warns 2027 Could Be the Start of a \u2018Battle Between Humanity and AIs\u2019  Barron'sTech, Media & Telecom Roundup: Market Talk  WSJIf you think AI in 2026 was wild, get ready for 2027 to be 10x more bananas  Business Insider",
-      "published": "Wed, 30 Dec 2026 14:36:00 GMT",
+      "content": "AI will bring \u2018magical\u2019 medical advances in 2027 but humans run risk of losing control, says expert  The GuardianMicrosoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027  ReutersMicrosoft AI CEO's predictions for 2027 are straight out of science fiction (and that should frighten you)  MashableTech, Media & Telecom Roundup: Market Talk  WSJProject Overview \u2039 12 Predictions for AI 2027  MIT Media Lab",
+      "published": "Wed, 30 Dec 2026 20:12:00 GMT",
       "publisher": "The Guardian",
       "tags": {
         "players": [
-          "Altman",
           "AI_Industry"
+        ],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1NNdEcxSWZfNlBrMUVESFd4aFR4Y05EZS1saW80ZTJLcmJVZnI1YVI4UHJHQkVuRnJZbk42Qm9ScTZ1LUQzeVFFdi1UdW5JSG9DNEZnYWFxNWFEdDdaOEEwQzdnV1J4cDcwcWdwemxuUmpxOWI0ZkIwT0xfY3NTZGxDWENGQ0F6SVlTWXpYN3dyQ3hsNzNoRzhuZE5LWjBTYi1icTRoYUVaZFJ6WFlCZGtYazNlY0hjWjBZTkl6TUI2Zy1xaUJYRmlEYUxLbWx5Y2xOVTZwckhDNkQtZWM0QnJCZzB1cEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China  The Motley FoolI'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason  Yahoo FinanceNvidia may be a coiled spring. Here's how Mike Khouw is trading it  CNBCNvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade) (NASDAQ:NVDA)  Seeking AlphaNvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.  The Motley Fool",
+      "published": "Wed, 30 Dec 2026 15:43:02 GMT",
+      "publisher": "The Motley Fool",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [],
+        "incentives": [
+          "Compute_Control"
+        ],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Sony can now use PlayStation players' personal data to train AI. Here's what you can do about it - Eurogamer.net",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFgydEhKa3NQSHZXYy1GRlFMb0ZUdHdzaHRNN3VtdmlVTzIxSlJ1T2VaSkV5b3VWd1dNZ181V0VxcjRtV3JRaTJ0dnhCWmN5dlNhandXWURYRlh0QlZJYUY4bUxZR09vSWl0TklhU1NMN1FPRC1fTDBVUU01X0Iwb1BBU2U?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Sony can now use PlayStation players' personal data to train AI. Here's what you can do about it  Eurogamer.net\"AI powered tools and capabilities\": PlayStation privacy policy says personal data may train AI  Inven GlobalSony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out  PC GamerPlayStation has been training AI on your personal data for months  The VergeNew PlayStation Privacy Policy lets Sony train AI on personal data, with no opt",
+      "published": "Wed, 30 Dec 2026 16:14:20 GMT",
+      "publisher": "Eurogamer.net",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "January 2027 Free PS Plus Monthly Games Include Ghost Of Yotei Multiplayer - Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSGFvdk9tZE1CQkRtLWl0NkQ3OVBrUkdiM0JSSWI2RkxySjZ1YWJhalI5anFJQ0FkTE10MTAzbDhSbzk2X0NVZGtybDMxRnFPNXhRQW9JOFpCeHc0U2lOazRFSTF3d0tRS09SZDRMUGVoUURBc0Z3TkMwZm42end4c3VZVEIyZlRCaUtPU1Z3ZTZjY1lVNi1CQWpZQ3hKSnRrbVE2RGhvTVNlRGlscnRneFRtV2tNYl93RVZmQ1Rock0ydzlmbF9KLVZLVUpkZ203NnNWbFJtQ1BlUXgxVk0tdmhR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "January 2027 Free PS Plus Monthly Games Include Ghost Of Yotei Multiplayer  KotakuPlayStation Plus Monthly Games for January: Ghost of Y\u014dtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter  PlayStation.BlogGhost Of Y\u014dtei Legends And Kena: Bridge Of Spirits Lead The January 2027 PlayStation Plus Free Games Drop  Game InformerPlayStation Plus Free Games January 2027: Reveal Date, Rumors, Predictions And More  ForbesFirst PlayStation Plus Games for 2027 Confirme",
+      "published": "Wed, 30 Dec 2026 22:04:28 GMT",
+      "publisher": "Kotaku",
+      "tags": {
+        "players": [
+          "Altman",
+          "China"
         ],
         "theaters": [],
         "incentives": [],
@@ -7304,16 +6905,65 @@
     },
     {
       "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "2027 Will Kick Off With A 'Fireball' Shower Of 'Blue' Meteors - HuffPost UK",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjRWelQ3ZW0yQUlSYjZHVnFBU2hPM3FkVHdpWjhvSktPRThvV01LdHZ6SmZDSkEtNE5ZRFdETm5sS0hjcGZJN3JvN0FrSzRuUE5odHJRU2hUX0VDd3p5a3JJd0lvMlFHdFJaU1QtS3FPclprcXdFOHlmYzhReTB1VHkyTDNwaUlLVGlaS1FRZWNIU3FXVUNUZHFVaWlTUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "2027 Will Kick Off With A 'Fireball' Shower Of 'Blue' Meteors  HuffPost UK'Fireball' meteor shower to end the year and start 2027  BBCOne of the year\u2019s strongest meteor showers will kick off 2027 under nearly moonless skies  Cleveland.comQuadrantid meteor shower could bring 120 meteors per hour  FOX 8 NewsThe Quadrantid meteor shower peaks Sunday night in the Philadelphia region. Here\u2019s how to see it.  Inquirer.com",
-      "published": "Tue, 29 Dec 2026 11:42:18 GMT",
-      "publisher": "HuffPost UK",
+      "topic": "TECHNOLOGY",
+      "title": "Samsung Is Bringing A TV-Sized OLED Gaming Monitor To CES - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2NrYVM4b3RYYkN6blRSR0t4MDc0NUpvOHZBVEMtaFY3SWM2QTE2cjB1Q1BiT192YnEyTzVmcFRzN2psV2doemEtSW92S0NXcXlWalhtbk40dU9oQWIwOHh2WWNzaHZFQWFNUFBNM3dOamw0dUQ4YkNncnUyZlN4YlBOQVB2dUZFVm9SZElqNUxpYnNMRVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Samsung Is Bringing A TV-Sized OLED Gaming Monitor To CES  EngadgetSamsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027  samsung.comSamsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027  Samsung Display Newsroom2027 QD-OLED monitor panels to hit up to 5K or 1100Hz  FlatpanelsHDSamsung Will Show the Fastest QD-OLED Monitor at CES 2027  Gizmodo",
+      "published": "Wed, 30 Dec 2026 20:13:55 GMT",
+      "publisher": "Engadget",
       "tags": {
-        "players": [],
+        "players": [
+          "China"
+        ],
         "theaters": [
-          "Indo_Pacific",
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "\u2018You\u2019re the third most hated person in America\u2019: Despite public backlash, Joe Rogan guest thinks Rogan and Elon Musk \u2018saved free spech\u2019 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzhyUHloNmQzWnFFV0FWa2JfUld5bFdubU9WYnJoR1BVNGhMeWFoTjhrY1RDUzdaTWNPWVBQaWR0UDM0dllpOXlJVmRfMGQ4eVRUTXF4ZXhGc3FmTC1hb3B6cnp6TzVxdXBhNGtkMmpwMXVnam4xeUFRb2Z5eFo4bGpWZHRVU1B5YlNaWGpiQU1pZ09MY0VCUGFhc0JvdERySGQ0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "\u2018You\u2019re the third most hated person in America\u2019: Despite public backlash, Joe Rogan guest thinks Rogan and Elon Musk \u2018saved free spech\u2019  YahooWhat Is the Simulation Hypothesis? Could Reality Be Computer-Generated?  Parade Magazine'Chaotic soup of existence': Joe Rogan offers conflicting view to Elon Musk's theory that we're living in a simulation  thecomeback.com",
+      "published": "Wed, 30 Dec 2026 20:40:21 GMT",
+      "publisher": "Yahoo",
+      "tags": {
+        "players": [
+          "Musk"
+        ],
+        "theaters": [],
+        "incentives": [
+          "Compute_Control"
+        ],
+        "relevance": 2,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th) - RockstarINTEL",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3FWRnlEZGliZERXUXRfbmhDeFA1d3Bvb3E5UTk3bHZDSGVNdzBjMDR0aEZReTVjdkxVRERCRlVEaGQtZ0pNMnR4MmF5N3JoMFBQRjNBUjJqYkNrN2F0RWtfOTh3eWpuOHNHMFI2T3dmS1djZnY2eGRPeHFEMU5MZ1VzMTdLOTRnaVE3QzF4ZUJLcTVWbzhHNjExcDM3R0xLN2FNZA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th)  RockstarINTELRockstar Gives GTA Online Players a Free GTA$1.49 Million Car for Christmas  International Business Times UKGTA Online and Red Dead Online: How to claim your free Christmas gifts and rewards  GAMINGbibleGTA Online New Year update is here: free MonstroCiti and 5X pizza payouts  SoftonicGTA Online December 30 Update: 5X Pizza Deliveries to January 6, the 10-Delivery Challenge, Comet Safari, and the Project",
+      "published": "Wed, 30 Dec 2026 10:11:54 GMT",
+      "publisher": "RockstarINTEL",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [
           "Europe"
         ],
         "incentives": [],
@@ -7328,17 +6978,16 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "Scientists Spent Nearly 30 Years Chasing Dark Energy. It May Have Been Hiding in an Unlikely Place All Along. - Yahoo News Canada",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BTTVUVDRnUVB6ekhTSlMzVU5KMDVxS0xFb0dmWklwbTB0VUVqUlU5LVhucURiT3FxUW1kS21NSXg4NDl3a3NFM0tVZENocUo1TzlIR0xjcUU1ZFEzLVprT1B6akMzSndGTlBqeVpybzI4X2w2UU9QREUwTm1KUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Scientists Spent Nearly 30 Years Chasing Dark Energy. It May Have Been Hiding in an Unlikely Place All Along.  Yahoo News Canada",
-      "published": "Wed, 30 Dec 2026 14:00:00 GMT",
-      "publisher": "Yahoo News Canada",
+      "title": "2027 Will Kick Off With A 'Fireball' Shower Of 'Blue' Meteors - HuffPost UK",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjRWelQ3ZW0yQUlSYjZHVnFBU2hPM3FkVHdpWjhvSktPRThvV01LdHZ6SmZDSkEtNE5ZRFdETm5sS0hjcGZJN3JvN0FrSzRuUE5odHJRU2hUX0VDd3p5a3JJd0lvMlFHdFJaU1QtS3FPclprcXdFOHlmYzhReTB1VHkyTDNwaUlLVGlaS1FRZWNIU3FXVUNUZHFVaWlTUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "2027 Will Kick Off With A 'Fireball' Shower Of 'Blue' Meteors  HuffPost UK'Fireball' meteor shower to end the year and start 2027  BBCQuadrantid meteor shower could bring 120 meteors per hour  FOX 8 NewsThe Quadrantids: How to watch the first meteor shower of 2027  The IndependentOne of the year\u2019s strongest meteor showers will kick off 2027 under nearly moonless skies  Cleveland.com",
+      "published": "Tue, 29 Dec 2026 11:42:18 GMT",
+      "publisher": "HuffPost UK",
       "tags": {
-        "players": [
-          "China"
-        ],
+        "players": [],
         "theaters": [
-          "Fortress_Hemisphere"
+          "Indo_Pacific",
+          "Europe"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7374,86 +7023,15 @@
       ]
     },
     {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "The \u201cimpossible\u201d LED breakthrough that could change everything - Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jb24tMnRfQnQ0aGViOEVVeVozTHNyVy1VT2RiOWxTVEhDeDJRMGVRUlZGVWdpMDFSZW1ocEpkUDFNWnV0d1JnVHBtLXlYWUZidUMxMkpXYW1CVzhXTHVwaF9IQmdXc0t1R3ZsQTF3SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The \u201cimpossible\u201d LED breakthrough that could change everything  Science DailyMolecular antennas let electrically insulating nanoparticles emit unusually pure light, posts report  DiggWhat is the Cavendish Laboratory's 'impossible' LED? The nanoparticle discovery explained, and how new it is  NacionaleThe \u2018impossible\u2019 LED: molecular antennas light up insulating nanoparticles  dukagjini.comCambridge physicists build LEDs from non-conducting nanoparticles  infohub.kz",
-      "published": "Tue, 29 Dec 2026 23:08:14 GMT",
-      "publisher": "Science Daily",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa0J0b05qUVFnUlNuc3B1emZDX1RwUDFRRk5qcnh3ZjhmeTE3U2luZUJOR3RNbXpNTUgtS3V1dlhINVYzS0F4Z3JwYThNVlZYOEx0TjJoMXhLNGEzOHJiMG4wQ1k5RkNaNDdQV0EwV05jX3B6eVhlQWFmQWpJSWdyVDVtN09TcFQtUWlKRFVOLUpIS1dSa1hPV1hmbWs3eEhnNk9kZ2l1MmxpYU5WVHkzWllmSlg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets  Ars TechnicaA Glimmer of Light From Earth Could Help NASA Find Another Habitable World  SciTechDailyWhen searching for signs of life on exoplanets, Earth provides a great reference image  KJZZIf Aliens Pointed Their Telescopes Our Way, How Would They View Earth?  Discover MagazineEarth's ocean glint may help identify water on exoplanets  KarloBag.eu",
-      "published": "Thu, 24 Dec 2026 15:00:23 GMT",
-      "publisher": "Ars Technica",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "An AI Model Spotted a Hidden Nuclear Test Inside a 60-Year-Old Apollo 8 Photo - ZME Science",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMk9YekxBVGZkb1lWZ0FzbUt2UFdmMmdhTkFjMlktbC1VQWF2dVp0bzJucU0yZEVQY1ZJVTZfZlBPc09KQVJ1UzcxV3RVTlhJSkZjTGY2WWdHZzdYRURPR3J4Q3ZfRDR6Z010VjlfUE55bHpmZXRTa2Naa1dKV0xndl9CejN4bkRobk0tWTQ5ZTBqZS1CWFlDMnFfUDFWbm50ckJqRXRpRllsNFV6OUxmc1ZhcVdqOUNqX1dENmFTaU1jX0h3aE9NdTdR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "An AI Model Spotted a Hidden Nuclear Test Inside a 60-Year-Old Apollo 8 Photo  ZME ScienceA New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test  The New York TimesAnthropic Researcher Says AI Found a Nuclear Test in Old Apollo 8 Photos  GizmodoNASA photo may reveal that astronauts captured massive nuclear explosion from space  New York PostThe only photo of a nuclear explosion taken from space  Boing Boing",
-      "published": "Tue, 29 Dec 2026 11:01:52 GMT",
-      "publisher": "ZME Science",
-      "tags": {
-        "players": [
-          "Genesis_Mission",
-          "AI_Industry"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 2,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-      "content": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-      "published": "Wed, 30 Dec 2026 15:56:32 +0000",
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "content": "Herzog tells Palestinian citizens of Israel that there is \u2018zero tolerance\u2019 for racism in any form.",
+      "published": "Wed, 30 Dec 2026 23:29:19 +0000",
       "tags": {
         "players": [
-          "Iran"
+          "Israel"
         ],
         "theaters": [
           "Middle_East"
@@ -7470,16 +7048,16 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "content": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "published": "Wed, 30 Dec 2026 15:31:35 +0000",
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "content": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "published": "Wed, 30 Dec 2026 20:55:39 +0000",
       "tags": {
         "players": [
-          "AI_Industry"
+          "Israel"
         ],
         "theaters": [
-          "Europe"
+          "Middle_East"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7493,15 +7071,61 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Germany questions legality of US strikes on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-      "content": "Germany has said the US strikes on Cuba have no basis in international law.",
-      "published": "Wed, 30 Dec 2026 15:02:12 +0000",
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "content": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "published": "Wed, 30 Dec 2026 20:41:40 +0000",
       "tags": {
         "players": [],
         "theaters": [
-          "Europe",
           "Latin_America"
+        ],
+        "incentives": [
+          "Military_Tech"
+        ],
+        "relevance": 2,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "content": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "published": "Wed, 30 Dec 2026 20:40:36 +0000",
+      "tags": {
+        "players": [
+          "Israel"
+        ],
+        "theaters": [
+          "Middle_East"
+        ],
+        "incentives": [],
+        "relevance": 2,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Greece to enforce social media ban for under-15s from January 1",
+      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "content": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "published": "Wed, 30 Dec 2026 20:35:04 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Domestic_US",
+          "Europe"
         ],
         "incentives": [],
         "relevance": 2,
@@ -7514,39 +7138,17 @@
     },
     {
       "source": "gnews",
-      "topic": "WORLD",
-      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0VDVEwwcWtTVWdiQWxURVFIbmtyZC1DcWlvRGRzN25wQk5CS21CRnU5Qms0RFk3M0dmQ0xFQmRSbHF1amxyYmlHU3FJMXVVUXRienA2QXBhdU04U3JYT0RRamhJYVAxUnZqRVl0cHpZekp0OEpFbTQ0UHlVM2dJU0ZR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe  The New York TimesWhy France\u2019s choice matters for all of Europe  The Economist",
-      "published": "Wed, 30 Dec 2026 12:31:35 GMT",
-      "publisher": "The New York Times",
+      "topic": "BUSINESS",
+      "title": "Meta AI chief Alexandr Wang\u2019s provocative remarks set off an online firestorm - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1I3M0U0WUlSQjNwNS1iZjVQUzBJdzJDUl9wdFQ3M05xTlQwd2JtS18yV3lqbDFiRmlGbEMwVEc0d0pkb1U3UVp3aWZUNHpvMm15YzhpODNCUjh3a3Bzb0lyMWtIenVodTBZUzN3ZExEbW5pT19tQnVHS0ZPdFh1bnhha0tMU0pBVlY4RGhNUE1RRHBFdXhuLWpyX2Ztdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Meta AI chief Alexandr Wang\u2019s provocative remarks set off an online firestorm  Business InsiderMeta AI chief apologizes after using a slur to describe \u2018stupid\u2019 humans  CNNAt Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant  The New York TimesMeta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture  TechCrunchAI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity  The Intercept",
+      "published": "Wed, 30 Dec 2026 18:04:00 GMT",
+      "publisher": "Business Insider",
       "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
+        "players": [
+          "China"
         ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Social media ban for children under 15 goes into effect in Greece on New Year\u2019s Day - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcS0zd0dMNHEzU2Rsd1FqSV81ZV9lUXNTd3VZQ3J6cG40Nm94NFdRMHUwV3UyOERscVZ3Z0VDMUtiZzFfOUY1S2d0NndSQ3phUDZEeTBmWmVfMTZCcldVTmwwLURrOTQ4R3RRU2Z4a1oyZDQwNUZESlBEUXY1MHVuMk9meVlBOWF0V0VNTTJOOWs3LWNIWndmR09n?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Social media ban for children under 15 goes into effect in Greece on New Year\u2019s Day  AP NewsSee more headlines & perspectives on Google News",
-      "published": "Wed, 30 Dec 2026 07:38:00 GMT",
-      "publisher": "AP News",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Domestic_US"
-        ],
+        "theaters": [],
         "incentives": [],
         "relevance": 1,
         "source_owner": "gnews",
@@ -7561,7 +7163,7 @@
       "topic": "BUSINESS",
       "title": "Hacker steals Google's powerful AI code, feds search for attacker - NPR",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Hacker steals Google's powerful AI code, feds search for attacker  NPRGoogle says the Gemini hack was material. It hasn\u2019t said why  CNBCAnthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says  ReutersHacker stole Gemini 4 AI code in Christmas intrusion, Google says  AP NewsGoogle's Gemini AI code stolen by unknown hacker on Christmas  DW.com",
+      "content": "Hacker steals Google's powerful AI code, feds search for attacker  NPRGoogle says the Gemini hack was material. It hasn\u2019t said why  CNBCEXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says  ReutersWhy Cybersecurity Stocks Okta, CrowdStrike and Palo Alto Are Climbing Wednesday, and What Wall Street Sees Next  Yahoo FinanceSchumer calls for AI guardrails after Google data breach  The Hill",
       "published": "Wed, 30 Dec 2026 17:16:54 GMT",
       "publisher": "NPR",
       "tags": {
@@ -7581,77 +7183,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Restaurant bankruptcies hit record high in 2026 - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OOW1JOGhYQ3BzWVFBNXZhM1hNRnJrY0dnREhPN041aFhzTFF6Y1Noc01GVW5YTFhWTXVVZDhsamRYeTZEYVV1cEg4MlpyOGZRRml4R2ZVOXZ1WTR6MHFkYXRQQzhPby1WOS1lb3NFNEZneTjSAXhBVV95cUxQWFl5MkFkN1pIeEJDN0VBYXZOTUlwOFBBNEZqYXRwZE1KWWVQTVNPYjc0UVl2a0hfY0JxdGhtQkhnZWZJanF1WmlUa3FTU0VmNHZWeUpHX0JJM1lmcm1VLU1LU2c4SzhNZHhsek8zUGJSeEZ3TkY5X2s?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Restaurant bankruptcies hit record high in 2026  CNBCRestaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs  Yahoo FinanceRestaurant franchisee bankruptcies in 2026 top pandemic levels, with more expected in 2027  Seeking AlphaEvery restaurant chain we lost in 2026  TheStreetFranchise margins squeezed by costs, GLP-1s, debt  Briefs Finance",
-      "published": "Wed, 30 Dec 2026 14:42:56 GMT",
-      "publisher": "CNBC",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Financial_System"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading  WSJSee more headlines & perspectives on Google News",
-      "published": "Tue, 29 Dec 2026 21:35:00 GMT",
-      "publisher": "WSJ",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Financial_System"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Starbucks planning new food items in a bid to boost afternoon sales - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeVJlWHY1OWV1c0huLUt6b0xEczFOVkl3aUZnVW9GWjVJb1RTMUFXVGc1QXdIdU9NT3A0NmJMamNwcGhQQmx5TXFPamU2RG04QjhPeTNDYTFmR3RuYmFKTy0zYUdDMEhsY3pQLVE0eUtmUENZcUFkb0ZzbHJSMUN0czVvbzFycDR1ak9XSVZ1ME9tT2FGbHJGR2Rua0JtODBNZTAtYVh6NkppQ1I5REVRX0gtdnAyQWRy?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Starbucks planning new food items in a bid to boost afternoon sales  NBC NewsStarbucks to test new food items in 2027 as turnaround gains steam  CNBCBeloved coffee chain plans major food menu expansion in 2027  AL.comStarbucks Is Trying to Fix Its Afternoon Problem  WSJStarbucks reveals plans for 2027 menu changes: 'Pizza-inspired bites,' thicker bacon, new cookies  ABC News - Breaking News, Latest News and Videos",
-      "published": "Tue, 29 Dec 2026 18:17:21 GMT",
-      "publisher": "NBC News",
-      "tags": {
-        "players": [
-          "China"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "The secret to value stocks\u2019 blowout success in 2026 came from an unlikely source - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVQ2azF4TVR0eU5fU1lueUVhWmctT3BBa1prY3duTTltTzBBbGE3bEVOeGJUbHFUMkJJNWo5aXV6Z056WDRIQVBKTTFLZFdBaVZtX1BFYTRNM05Wel9jWFJfb1NfenFKOFZQSnFEa1VHOF9ibE1JV2hwd2FpaGstNGxYV0FuWGc5WTBodEQ3Qk4zSkkwN3laeVpjNWxuLWFaNGZMZmR6SWpETFJqZzV6eDZoOHdUbVBqeGdVSlZNOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The secret to value stocks\u2019 blowout success in 2026 came from an unlikely source  MarketWatchHow Value Stocks Beat Growth\u2014and Why It Probably Won\u2019t Happen Again Next Year  Barron's2027 Market Outlook - I'm Betting On Value Over The S&P 500 (NYSEARCA:VTV)  Seeking AlphaValue Stocks Are Beating Growth Stocks in 2026. But Some Value Funds Are Secretly Buying Yesterday's Growth Winners.  The Motley FoolWall Street\u2019s value stocks beat growth by widest margin in decades  Financial Times",
-      "published": "Wed, 30 Dec 2026 15:33:00 GMT",
-      "publisher": "MarketWatch",
+      "title": "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair' - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcHg4WU9OTnBvOVlGMWN2c0JkVGZldDhuZFJFY1lBeEZwMlR1dkNrSXRPdjBRNDQ3QmhMNkVmN3AzdENUOUg3N24yZkoxVTlPNVoxMjRnU0Z0c1V2WWZLYUs1U0VCRDQxem4xS0dwZ09naXdiQ3dGR2xHWVBqa0t1UnhYZjN3azhTNHpDVTNkUkdLOU1oZ0FFbTN1UlJhSXc0X3o5Ti1DdGtRamMxdUJPRzdHMzdNNnpjampnd2VITWh1SGgyQXpVLXRvTWlwck8yeXFrTnZqTlFiQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'  Yahoo FinanceWhy Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity  The Motley FoolBitcoin Is Almost 18. It\u2019s Having a Midlife Crisis.  WSJBitcoin heads for worst year since FTX collapse over encryption fears  Financial TimesBitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom  Bitcoin Magazine",
+      "published": "Wed, 30 Dec 2026 18:23:45 GMT",
+      "publisher": "Yahoo Finance",
       "tags": {
         "players": [],
         "theaters": [
@@ -7669,33 +7205,11 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Elizabeth Holmes pushes to vacate fraud conviction as prosecutors counter she is relitigating her trial - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSEl4MHNIanctdzU0Z212TW1GUS02QWNyYm9XUE9aY1BaZzdSYkFaS3lNbkt5X0xYYms3dUVULS1oTTR3aUNvZG1fVkxFZi0yN01GOHJtY0xuQmxzVTEySmNibHBxeDFnSGhocWpPSzNwNllqbm5NRzdWY3VvZ1FJc1dVdUc1ZFotc2VjUnZ2V0M5bEl1V216eA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Elizabeth Holmes pushes to vacate fraud conviction as prosecutors counter she is relitigating her trial  CBS NewsElizabeth Holmes\u2019 new court fight rests on \u2018repackaged\u2019 failed arguments, prosecutor says  CNNElizabeth Holmes lawyers ask judge to throw out fraud conviction  The GuardianElizabeth Holmes\u2019s new legal team has past ties to Trump  The HillWhat to Know About Elizabeth Holmes\u2019s New Legal Fight  The New York Times",
-      "published": "Tue, 29 Dec 2026 23:43:04 GMT",
-      "publisher": "CBS News",
-      "tags": {
-        "players": [
-          "Trump_Admin"
-        ],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Bombshell court ruling takes down one of crypto\u2019s hottest trades - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmlXU2I5RTAwVWc5ZzNZQ2h4d3MwUHFkU0tFUXNVeHF4TldSekcyMmd1T3JSRlRZZmhUMXk4RlJJeEluN29fcng4S0xBSkZ0QUE2eDNOOEI0QWtBZUo4NllhRWRUSE5nMlZhUFd4LWNLblBuNVhjbk1aSFJhOTBWZU5tb2c1RTE4V3VZcFVHMG8wUDFxeUlYWng1dXFhend6V0HSAacBQVVfeXFMT3lWRTJIYkluSm1CUlNDajBWT1M4NXZDRExTSkhDVkpfNlNzYlBVbDlkY081Ql9WZlhyblAzRi1BYlRtcXE3amQ5b1ZXOG93blI5bThJbUs3YnUwVjg1ZWxKZk03b1l6bU5Kb2VEdTBLUXZuVmwzT3YwQ0RWbFhzbGV4YjBRd21abmF5Ry1odUkzRF82Q09uZk5JTFVEVzFkODBJVWs3R3M?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Bombshell court ruling takes down one of crypto\u2019s hottest trades  CNBCHyperliquid (PURR) Takes Massive Hit as Court Ruling Poses Threat to US Expansion  Yahoo FinanceHyperliquid\u2019s Wall Street Ambitions Clouded by US Perps Ruling  BloombergUS judge blocks Kalshi, Coinbase stock perpetuals  ReutersJudge halts CFTC approval of single-stock perpetual futures, says agency 'acted unlawfully'  The Block",
-      "published": "Wed, 30 Dec 2026 13:15:01 GMT",
-      "publisher": "CNBC",
+      "title": "Stocks drop as AI uncertainty mounts - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Stocks drop as AI uncertainty mounts  ReutersSee more headlines & perspectives on Google News",
+      "published": "Thu, 31 Dec 2026 00:03:00 GMT",
+      "publisher": "Reuters",
       "tags": {
         "players": [],
         "theaters": [
@@ -7713,16 +7227,16 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "3 of the worst restaurant trends of 2026 - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWFwSWE2OXRHT0p3cENLNVBGbHpiblJHMHdtd3hXS0t1cHFHR1ZOc3J2ZGIyd3FhaXpMYXFnVXBwUm5UVGM2c1Jxb2V1dFBkY1RoU05lbkFERVg5SHUzekNuZW5NdDUzZzFkM3J2V0FrUmxTZ2VGR0hvZzJYVFRDY3hMRTk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "3 of the worst restaurant trends of 2026  The Washington PostFood critic shares this year's worst restaurant trends  NPRProtein Maxxing, AI-Generated Food, and Other 2026 Food Trends Our Editors Have Had Enough Of  Serious EatsPeople Are Begging For One Of 2026\u2019s Biggest Food Trends To Go Away\u2014And They Have STRONG Opinions  YahooAs We Enter 2027, Here Are 6 Food Trends We Want The Indian Food Industry To Leave Behind | Food News  News18",
-      "published": "Wed, 30 Dec 2026 15:59:16 GMT",
-      "publisher": "The Washington Post",
+      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFucmZFN29mRU5hc3VwM25oRlFlUGtXMUlHcnNyaVdEa2tYcVJhNm9RSG1oYlNURl8yWTV2MnJQWHNIX3UwY3NwdktPNUN2ekhycFZlVXU0aXJ5aVZncXNWa0todXVuRU9lUlAxSXczdGFrUHI2SlJpMTFKbWVKMzFNNFZMazJ2eU1ZOQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "A Boom in Weight Loss Drugs Has U.S. Factories Humming  The New York TimesAmerica is making drugs again. Thank GLP-1s  The Seattle TimesGLP-1 Drug Manufacturing Processes and Industry Developments  Precedence ResearchHolly Springs Becomes Ground Zero as GLP-1 Boom Fuels $2 Billion Genentech Plant  Hoodline",
+      "published": "Wed, 30 Dec 2026 18:29:29 GMT",
+      "publisher": "The New York Times",
       "tags": {
-        "players": [],
-        "theaters": [
-          "Domestic_US"
+        "players": [
+          "China"
         ],
+        "theaters": [],
         "incentives": [],
         "relevance": 1,
         "source_owner": "gnews",
@@ -7734,15 +7248,15 @@
     },
     {
       "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "S27 Ultra tipped to miss out on yet another Ultra-worthy upgrade - PhoneArena",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWk51MUd1aDJpZkxRWEVYZDQ1bTAxRmprbXlIVFlncl9YamZrdTV1eGg2YkhfZnk1czlYdEVpY2FvSkxjQlZsWU9kdXk0Y3VZM1E0d2d6U2h6cktYb1NndHFtY3U0Zm5yYXhaRWpmZE5LTTdTY0NMUm51RzhibkhkNktKM1Z6Vng3VjJxRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "S27 Ultra tipped to miss out on yet another Ultra-worthy upgrade  PhoneArenaGalaxy S27 Release Date: Samsung Upstages Its Own Ultra Camera  ForbesThe Galaxy S28 Ultra may finally offer an upgraded telephoto camera - GSMArena.com news  GSMArena.comSamsung\u2019s Huge 200MP ISOCELL HPU Sensor Brings 4x In-Sensor Zoom and 16-Bit RAW  PetaPixelA 200MP zoom camera might be coming to Samsung's Ultra phones, but you'll have to skip a generation  Digital Trends",
-      "published": "Mon, 28 Dec 2026 21:37:52 GMT",
-      "publisher": "PhoneArena",
+      "topic": "BUSINESS",
+      "title": "12 Trend Predictions for Life in 2027 - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFc4eGxLSlN0S3JaMjdHaTBJZVdJUXhoNnROUXRwS3ozcTQ5SF9jU00zbWZ1aWg0dW9JaFRmczczV2xxS2l5V1paZ1JPYXlnSF81UU1QSkV2TzZvWng4WG9qT2EtYnlRWmpmaXZjZ0t2X2FsbjMw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "12 Trend Predictions for Life in 2027  The New York TimesOpinion | What Will 2027 Bring? Students Make Their Predictions  WSJLongtime fund manager offers blunt market opinion for 2027  TheStreetBig tech backlash, and even more datacenters: predictions for 2027  The GuardianFortune commentators\u2019 predictions for 2027: CEOs 'need to find their inner Trump'  Fortune",
+      "published": "Wed, 30 Dec 2026 20:54:21 GMT",
+      "publisher": "The New York Times",
       "tags": {
         "players": [
-          "Altman"
+          "Trump_Admin"
         ],
         "theaters": [],
         "incentives": [],
@@ -7757,11 +7271,11 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "SwitchBot\u2019s new AI Art Frame made me rethink color E Ink - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1E0ZERLVFllN2RwZ0tJLXlVUFdqNUlxMDlwTGhydTZ6dVAtM0JHVGdwQUphaVJwSmVlT3dOdGxReWFhVHc0MTRhUk9QSmF2Xy16R1B4LVR6MmphVk0taEd3N2ZPbG5KcVhkazFoZjF5WkI1Tm5xY2dVbkFyNmJ3VnNGOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "SwitchBot\u2019s new AI Art Frame made me rethink color E Ink  The Verge",
-      "published": "Wed, 30 Dec 2026 14:00:00 GMT",
-      "publisher": "The Verge",
+      "title": "I\u2019m a tech editor \u2013 these are the 10 gadgets I can\u2019t wait to get my hands on in 2027 - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUhpMGYyMEFNaFRvRUp2bURHS196dlZ5cXRJOUFBVU5VM2R0WmlGOGFkTnVQTUlidVNsLXJTcjNhaVQzOFpTZThScENHSHVBU3F1UjRzRWpfWXlLOUZEV2dYMHctdUVpcVFrSGVPeUlCaE4xQ052Nk1icFAyYWtpNFI2ZUU2NTIxR3pvSTkwMkFDdkpsX3RhSDRyMXI?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "I\u2019m a tech editor \u2013 these are the 10 gadgets I can\u2019t wait to get my hands on in 2027  The IndependentVR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027  BBCTop Tech 2027  IEEE Spectrum16 tech trends to watch in 2027, according to VCs  Business InsiderTech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots  WSJ",
+      "published": "Wed, 30 Dec 2026 06:00:00 GMT",
+      "publisher": "The Independent",
       "tags": {
         "players": [],
         "theaters": [
@@ -7779,11 +7293,11 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\" - GamesRadar+",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHoxcjJ1Wkl6R0xmdHpXX1pYMXZuOTdhSEgxb0dvMElrTHc4VTBGakJNQVZPa2k5bncxdUd4dV94VlJTdGFIVEg4MmVCNFpzQW1WZWREejQ3LUttbFI0TVZOenFJTFNJbUJlVW5XanVwU0s0OTA5QWxkaURibnlkVXI3OHFrR3ZLR0tHR21taTlIaVRnNE9qd3NYSHZCT1F0cHFhbFpoeldUUjZHV3ktV3hnMFRqVTBvUnhvcVB5Y0FHYS15TngxVTZzdFM5M1Nw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\"  GamesRadar+GTA 6: Jason is supposed to teach young men respect, hopes one developer.  PlayFrontDev Hopes GTA 6 Teaches Men to Respect Women  Yahoo Tech",
-      "published": "Tue, 29 Dec 2026 08:00:00 GMT",
-      "publisher": "GamesRadar+",
+      "title": "Amanda (aka Pando)'s Top 10 Games of 2026 - Giant Bomb",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oOU8xVXRFZy0wSU1QWFpxSm85UXMycGh5WVBnUEk5SmJvbkhicWpZdlFSM0NJSU9MaXhTOXdiazFmMWxSbTd0RTBzLWhiWk0yRHlLN1pWWThFdERMZktfemJ5ejlsQzJZRk93TGVtSml2THpBN3NnZA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Amanda (aka Pando)'s Top 10 Games of 2026  Giant Bomb3 Enchanting Games You May Have Missed in 2026  The New York TimesMy favorite game of 2026 looks like it comes from 1996  PC GamerThe 10 Best Games I Played In 2026 - Bradford Edition  MMORPG.comGames Of The Year 2026, According To Kotaku Readers  Kotaku",
+      "published": "Wed, 30 Dec 2026 17:00:00 GMT",
+      "publisher": "Giant Bomb",
       "tags": {
         "players": [
           "China"
@@ -7801,33 +7315,11 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "Games Of The Year 2026, According To Kotaku Readers - Kotaku",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTZXNE9Ua0h6NkE4bEdWSGRkREs4N2loRWFKRUZRdkpFMUstalp5OUhEbVZ2YXJfeVlkZndMRXdHN1Y0ckZ2RExFVlF0ZUhQQnhiNDNsNXM1enZZdmxEV29Jd0ZwU3NqdHM0RTdRTkxIYl8wdVZhNVM1X1g4eG5hdHl6RjZDRVE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Games Of The Year 2026, According To Kotaku Readers  KotakuKenneth Shepard\u2019s Top 10 Games Of 2026  KotakuMy favorite game of 2026 looks like it comes from 1996  PC GamerGiant Bomb Discord Moderators' Top Games of 2026  Giant Bomb3 Enchanting Games You May Have Missed in 2026  The New York Times",
-      "published": "Wed, 30 Dec 2026 18:00:07 GMT",
-      "publisher": "Kotaku",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "RPGFan\u2019s 35 Most Anticipated Games of 2027 (Part 2) - RPGFan",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWpWSGVvQkdyVXNaMkNxRmU0eGowWnpjd1dqRkZYdlBfOUpYR1pWcGRWQnd5dGpJTlREb1k1V1BFb011UFZoQi1qQ3lrQ2piN3B4LVV1Y3ZKOExFdmlSX3pRczJnUGtpMnVac1Q4Ul9Od0hqZ3ZyLWRYelF0V000M0Znd0pvdk0?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "RPGFan\u2019s 35 Most Anticipated Games of 2027 (Part 2)  RPGFan2027 video games: Resident Evil and Fable among ones to watch  BBCThe 10 most anticipated video games of 2027  The GuardianWhat to Expect from PlayStation in 2027  IGNMark's most anticipated PC games for 2027  Rock Paper Shotgun",
-      "published": "Wed, 30 Dec 2026 13:00:00 GMT",
-      "publisher": "RPGFan",
+      "title": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\" - GamesRadar+",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHoxcjJ1Wkl6R0xmdHpXX1pYMXZuOTdhSEgxb0dvMElrTHc4VTBGakJNQVZPa2k5bncxdUd4dV94VlJTdGFIVEg4MmVCNFpzQW1WZWREejQ3LUttbFI0TVZOenFJTFNJbUJlVW5XanVwU0s0OTA5QWxkaURibnlkVXI3OHFrR3ZLR0tHR21taTlIaVRnNE9qd3NYSHZCT1F0cHFhbFpoeldUUjZHV3ktV3hnMFRqVTBvUnhvcVB5Y0FHYS15TngxVTZzdFM5M1Nw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\"  GamesRadar+Opinion: GTA VI lets women take the wheel  Winnipeg Free PressGTA VI broke records. So why has it made some gamers so angry?  SBSGTA 6: Jason is supposed to teach young men respect, hopes one developer.  PlayFront",
+      "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+      "publisher": "GamesRadar+",
       "tags": {
         "players": [
           "China"
@@ -7867,14 +7359,14 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDlab09KOHN1b2FGU1FyZDZDRzl4SDFRNURPb3Zrd05SMzR0MEJzdHQ1a2ozbHl1S3FUaUNqUjBQaTNDNm1XeHlWTW1YTktINHA2SnBfajlja1AzQ2MtMEZadjVTSzRXQnNobzZ1S2QzU2Z3Zlh3RUJMbzllZmhvRHhQM2daY1ZMdDZXVHk3WTdJTjEza2xDZzZQRExoelk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes  MashableThe Galaxy S27 Ultra's camera samples sound downright depressing  PhoneArenaGalaxy Unpacked date for Galaxy S27 series announcement leaks  SamMobileSamsung Galaxy S27 Ultra Release Date: Leaker's 3x Zoom Claim  ForbesReport: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news  GSMArena.com",
-      "published": "Wed, 30 Dec 2026 16:37:13 GMT",
-      "publisher": "Mashable",
+      "title": "RPGFan\u2019s 35 Most Anticipated Games of 2027 - RPGFan",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZQ3p0VTg5cmh1NVJrTnprd0pCZHRtZTlNMGJzMzQ1U2kxYXFzblc4TEwwWGxtbml2ZDg5aWdtU3RrVFVBRGxIdXFpYnRxeTFwazBNRE1hVzFxc3BBa18tRVQ1M0Z1ODY5SFFMRW9RcVB5RTZTcS0zanhNTWxkUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "RPGFan\u2019s 35 Most Anticipated Games of 2027  RPGFan2027 video games: Resident Evil and Fable among ones to watch  BBCThe 10 most anticipated video games of 2027  The GuardianWhat to Expect from PlayStation in 2027  IGNMark's most anticipated PC games for 2027  Rock Paper Shotgun",
+      "published": "Wed, 30 Dec 2026 13:00:00 GMT",
+      "publisher": "RPGFan",
       "tags": {
         "players": [
-          "Altman"
+          "China"
         ],
         "theaters": [],
         "incentives": [],
@@ -7889,16 +7381,38 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027 - TechPowerUp",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaV9pTmhWMnoyUUJNaVBtTjl6V2xldmNNOHRSZlpFaVRKR2pmeG51dDBBMDY1U193MGJnZ3c3N0FwMEg2Ukctd3hwUjJUdnBBVlVIdGZzTDdfWG5hUGxqemZxN1dzd1R6TXlGSGdubFZ1aTRLaGJFb3lSbVk1NnJHcV9VR3A3eFh1NFpQNGhaTkljQUNkanFGeTNlcXBRaXgtT0HSAacBQVVfeXFMTXI2cHhlOGpZQUdDd2x3ZWc2MWE0MTJzYXFMbk9RaEpQYU9aVGVCb241MnRoVDQ2eFo0a0dwWVIzbHJjMmZ6MTlITTU2dm5CYUFVa1hFX2RtSXZ2QXlMdXpybUN3TkxkdTJXSEVwSUpkQWJQM3JBT0RHWjdPMThEOUJaUzZmNlk0Z2NmNVRwTk9JWm1Kdl9HMC1yWUhxYTB1eXZPb3cxWGc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027  TechPowerUpSee more headlines & perspectives on Google News",
-      "published": "Wed, 30 Dec 2026 09:01:13 GMT",
-      "publisher": "TechPowerUp",
+      "title": "Amazon Games Continues Its MMO Exit, Shutting Down Community Efforts To Preserve New World - MMORPG.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdzVaSnVpY2V6Q01Nb212ckJlUWE3c2dCR2ZVUVhMcVFxaXFsQTBjcXo3eXpZLUVHV3ZTMVlObmxnMVZpcTRJcWxCdzF0UkRVY0xoSTNaMzZMUm5mTC1JcDNsZHhBQ2RSdFpvRGl2TVppd2pRRVN3TDN2VkJ4a2NIckhMSEZUUHhHUUxpY1ZVdUNvMHNnV3RVaXc5a19LRm55LXp1QThGSmNaM1dFLUhXOFN2UmlDeDVlbGFPVktXWE5RLXN5c2hN?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Amazon Games Continues Its MMO Exit, Shutting Down Community Efforts To Preserve New World  MMORPG.comNew World rogue server Project Azoth shuts down after Amazon threatens legal action  Massively OverpoweredPlayStation Kicking Off 2027 By Taking 4 Games Offline, 1 Will Be Completely Unplayable Forever  ScreenRantA Nintendo Switch Game Is Being Delisted December 31  Yahoo Tech3 PlayStation games are shutting down for good in rough start to 2027  GAMINGbible",
+      "published": "Wed, 30 Dec 2026 21:00:00 GMT",
+      "publisher": "MMORPG.com",
       "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
+        "players": [
+          "China"
         ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Queen\u2019s Domain Creators Have a Bigger Plan Than Making a Sequel - Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDekhhZFJIUnVYM1dSblBYdXRKdFR6S0ZZSnRSQkxlc2xIenZXUnRueTdLSzhUbzU4bGZBMDZsT3JjQkZQN1JTenNFLWdpTWJGMHkwd3lDbkFqbk54T29uUg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Queen\u2019s Domain Creators Have a Bigger Plan Than Making a Sequel  Polygon.com",
+      "published": "Wed, 30 Dec 2026 17:11:40 GMT",
+      "publisher": "Polygon.com",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [],
         "incentives": [],
         "relevance": 1,
         "source_owner": "gnews",
@@ -7913,7 +7427,7 @@
       "topic": "SCIENCE",
       "title": "Astronauts restore ISS functionality on third spacewalk to repair station\u2019s cooling system - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjF1Sm5BVGJMcGR4cHZjYlh0S3ZPaVFVZmtnN2RjTldXOHkwR0FyODZlVEVNX3dTMHFtRjVQQ3pXazBzS3l0S0VsX0U1a29qTENib2xDWnRZc2lXWUZDOVBTUFhZbnVUVEVlRkk0TGdHUGcwM2RheG1tMWhGejFQbXRLQ0x3NVFGd19aZ044RDRVbEVGWFl3Yg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Astronauts restore ISS functionality on third spacewalk to repair station\u2019s cooling system  The GuardianSuccessful spacewalk complete; replacement coolant pump up and running  Spaceflight NowAstronauts Complete Spacewalk, Restore Station Cooling Functionality  NASA (.gov)Astronauts completing repairs on the International Space Station, NASA says  ABC7 Los AngelesSpacewalk to replace faulty pump on ISS successful  NPR",
+      "content": "Astronauts restore ISS functionality on third spacewalk to repair station\u2019s cooling system  The GuardianSpacewalk to replace faulty pump on ISS successful  NPR'All on us': Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS | CBC News  CBCAstronauts Complete Spacewalk, Restore Station Cooling Functionality  NASA (.gov)Successful spacewalk complete; replacement coolant pump up and running  Spaceflight Now",
       "published": "Tue, 29 Dec 2026 21:03:00 GMT",
       "publisher": "The Guardian",
       "tags": {
@@ -7933,11 +7447,77 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
+      "title": "The moon and sun team up for another banner year of space spectaculars in 2027 - AP News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmNhaFh3X2ZIR2IzNl9VSWVmcGZrUEdfakdkYWNrUUxCREJtT09SYTBJX1JSbDNCQllfUzFlcHVzaDJKSmRhU25memJ0endFMjNrcXdNOUJHWWdHTlF0ZmNmelIwOVNVcjdxOGdtSmFJNmJSX0NmcW84M2kzNWhFaDllRGNiZmI1YkYzTFRYSXZ4V0hEb3Br?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "The moon and sun team up for another banner year of space spectaculars in 2027  AP NewsTop Spaceflight Missions to Watch in 2027  Sky & TelescopeThings to come: space exploration and Mars in 2027  SpaceNewsJanuary 2027 Astronomy Events: A Meteor Shower, Supermoon and Planetary Pairings  WeatherBugDownload your free guide to the night sky in 2027  Astronomy Magazine",
+      "published": "Mon, 28 Dec 2026 18:28:00 GMT",
+      "publisher": "AP News",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "For 100 Years, Scientists Have Been Glued to This Offbeat Experiment - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUS0xYkxYNEJqVGVxMURDNTQxaXhXVUlGemJGWnlQRndPcmRfQkJielpnbUsxaHBKMm1EN1hDTnRoeHlwUkU1YjNaLWVCRVJkUTI2UXdTU0hZZmszOGVXa3NyenI5LUlGUFhWaHZZUnJMNWYzMExFRWFjTFFtcmMzODNuWnJQMktOMnN6RmJn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "For 100 Years, Scientists Have Been Glued to This Offbeat Experiment  The New York Times100 Years of Waiting to Watch a Drop Drop  Improbable ResearchImagine Spending 52 Years Trying to Observe a Scientific Event You Never Actually Witness  YahooThe World\u2019s Longest-Running Science Experiment Is Still Waiting for Its Next Drop  University Herald",
+      "published": "Mon, 28 Dec 2026 10:00:54 GMT",
+      "publisher": "The New York Times",
+      "tags": {
+        "players": [
+          "AI_Industry"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
       "title": "Black Holes Could Burrow Into The Bellies of Giant Stars And Form 'Black Hole Stars' - ScienceAlert",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXJBYmdZaFZOS1NIaTBvMHVjdFRkTjNmam5FY1lVeW12ZU1ndTBVSmt2Vll6Sm5nWEZlREJhRnktZzBoUFgzekFOUTBsN1RPc3pVZXpidGFRdENwSWZUd0xESVBrbndvUUZPT3BTMERkLW1wNXE2SmxldktTcC1qX1BYN1Q0QTVrek1lYzlVOENtWEgwY0M2ZUk4eDBSNEptWHdaaG1uU084eHR0cWRRLQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "content": "Black Holes Could Burrow Into The Bellies of Giant Stars And Form 'Black Hole Stars'  ScienceAlertViolent Cosmic Collisions Could Create Stars with Black Holes at Their Centers  Sci.NewsMax Planck team simulates birth of black hole stars from stellar collisions  DongA ScienceBlack Holes Could Become Trapped Inside Giant Stars, Forming \u2018Black Hole Stars\u2019  Periskopi",
       "published": "Wed, 30 Dec 2026 11:03:50 GMT",
       "publisher": "ScienceAlert",
+      "tags": {
+        "players": [
+          "China"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "Scientists Spent Nearly 30 Years Chasing Dark Energy. It May Have Been Hiding in an Unlikely Place All Along. - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdnFla1FaZ2QxbVpnLXl3aDhud2RsU29ueWFobjZtc3hnRDV0QlZ6bWc5dW5CVG9aRGxvcDAwazdLbDZkblJBV2FweGEtNExYMmhYcWZKUXZZOTZ1OGZEZWRoRDFHVDB0MXUyemVJcm1mYWRHb1VKVnRNOGZSUWV2NUdXcEZoS2RrZzhUbG5RdGZqcHpZSlE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Scientists Spent Nearly 30 Years Chasing Dark Energy. It May Have Been Hiding in an Unlikely Place All Along.  Yahoo",
+      "published": "Wed, 30 Dec 2026 14:00:00 GMT",
+      "publisher": "Yahoo",
       "tags": {
         "players": [
           "China"
@@ -7977,6 +7557,50 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
+      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CcHNpckFVMHRZR0MxSEI1OFk2YlZpaDU3SDFsVmVmZ0V4WS1ocnBzWHpWZzlZeEhLM2Fscl9kNU91MWluaFJ5bUl6Y25HLUR1eDhnVW1fNFlkRHpybFFGX20wOEZ1TDA3M1N5TUt0a0RPcXVZT09zeQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force  Phys.org",
+      "published": "Wed, 30 Dec 2026 17:00:01 GMT",
+      "publisher": "Phys.org",
+      "tags": {
+        "players": [
+          "Genesis_Mission"
+        ],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "The \u201cimpossible\u201d LED breakthrough that could change everything - Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jb24tMnRfQnQ0aGViOEVVeVozTHNyVy1VT2RiOWxTVEhDeDJRMGVRUlZGVWdpMDFSZW1ocEpkUDFNWnV0d1JnVHBtLXlYWUZidUMxMkpXYW1CVzhXTHVwaF9IQmdXc0t1R3ZsQTF3SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "The \u201cimpossible\u201d LED breakthrough that could change everything  Science DailyWho is Akshay Rao? The Cambridge physicist who led the 'impossible' LED research  NacionaleMolecular antennas let electrically insulating nanoparticles emit unusually pure light, posts report  DiggThe \u2018impossible\u2019 LED: molecular antennas light up insulating nanoparticles  dukagjini.comCambridge physicists build LEDs from non-conducting nanoparticles  infohub.kz",
+      "published": "Tue, 29 Dec 2026 23:08:14 GMT",
+      "publisher": "Science Daily",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Europe"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
       "title": "APOD: 2026 December 29 - The Rings and Moons of Uranus - NASA Science (.gov)",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzNvVVAtMGQwQi1FSm94cFJQUDdtTU94T3VhMlRMMWt1UlRCcm5uOVVJSWRIRzdHQk9VdjZ2NzYxblAtaXZ0dEpBcG01clFWSWVyMW5YTGRmbmRCalh4T1F3UmxlQ2VHRUVkRGpXSFluTURBczVlOUdIMDZLdklfZ0pMTEFINWVjM0lmNVNoQ2R6WWR6dlE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "content": "APOD: 2026 December 29 - The Rings and Moons of Uranus  NASA Science (.gov)What two new rings around Uranus are revealing about the planet  Boise State Public RadioNASA\u2019s Astronomy Picture of the Day captures the unusual rings and moons of Uranus  primetimer.comNASA features image of Uranus\u2019 rings and moons  Qazinform",
@@ -7997,82 +7621,41 @@
       ]
     },
     {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "South Korean regulator blocks Naver\u2019s $11b purchase of crypto exchange",
-      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-      "content": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-      "published": "Wed, 30 Dec 2026 16:23:27 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Indo_Pacific"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Sudan\u2019s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "content": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
-      "published": "Wed, 30 Dec 2026 15:25:56 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Europe"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-      "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-      "content": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
-      "published": "Wed, 30 Dec 2026 15:08:04 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [
-          "Domestic_US"
-        ],
-        "incentives": [],
-        "relevance": 1,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-      "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "content": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-      "published": "Wed, 30 Dec 2026 15:00:00 +0000",
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy - CNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "AI helps discover possible dwarf planet, ushering in a new era for astronomy  CNNAI looked for Planet Nine: Here\u2019s what it found : Short Wave  NPRHas Planet 9 finally shown up? Why astronomers may have fresh evidence of a new world in our Solar System  BBC Sky at Night MagazineClaude didn\u2019t find Planet Nine. Its consolation prize: a dwarf-planet candidate  DiggAI Finds Dwarf Planet Candidate in Five Hours  \uc870\uc120\uc77c\ubcf4",
+      "published": "Thu, 24 Dec 2026 15:00:20 GMT",
+      "publisher": "CNN",
       "tags": {
         "players": [
-          "Genesis_Mission"
+          "China"
         ],
         "theaters": [],
         "incentives": [],
         "relevance": 1,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "content": "This is a breaking news story.",
+      "published": "Thu, 31 Dec 2026 00:40:46 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [
+          "Military_Tech"
+        ],
+        "relevance": 1,
         "source_owner": "rss",
         "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
       },
@@ -8083,10 +7666,73 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Trump\u2019s tariffs have been \u2018abject failure\u2019 in achieving any goals: Experts",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-      "content": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-      "published": "Wed, 30 Dec 2026 14:26:40 +0000",
+      "title": "Hong Kong lights up skies with its largest-ever drone show",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+      "content": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+      "published": "Thu, 31 Dec 2026 00:00:45 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [
+          "Military_Tech"
+        ],
+        "relevance": 1,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "How are Cubans reacting to the US attack on Havana?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "content": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+      "published": "Wed, 30 Dec 2026 22:42:02 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [
+          "Latin_America"
+        ],
+        "incentives": [],
+        "relevance": 1,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Al Jazeera",
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "content": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "published": "Wed, 30 Dec 2026 21:48:32 +0000",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [
+          "Military_Tech"
+        ],
+        "relevance": 1,
+        "source_owner": "rss",
+        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "rss",
+      "feed": "Ars Technica",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "content": "The administration's approach to science is even more confused than it needs to be.",
+      "published": "Wed, 30 Dec 2026 20:12:33 +0000",
       "tags": {
         "players": [
           "Trump_Admin"
@@ -8095,7 +7741,7 @@
         "incentives": [],
         "relevance": 1,
         "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+        "owner_note": "RSS (Ars Technica) \u2014 editorial selection bias"
       },
       "windows": [
         "W3"
@@ -8166,72 +7812,12 @@
     },
     {
       "source": "gnews",
-      "topic": "WORLD",
-      "title": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3BwdXotZy1WUWh0TFpNaWVlWmN0TU1iT1Vxc3QxWGFTMFdwSVBBWVJRUzRLQW42RXBiWDNmQ0UtS3lMaU05LTRiVnRKYTFsbVl6enFuNmtzY3k1RDJzOEJxNjdvNVRTLXdkNG45ZU5nSXNaOVNmMGF2VmNRNUo4UzBXbmtreG1rV0FDdFRQd1dIZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians  CBS NewsMozambique condemns attacks as Catholic bishop says 34 worshippers beheaded  BBC34 men beheaded after being kidnapped from church in Mozambique, aid group says  CBS NewsChristians found beheaded in Mozambique after jihadists raid pre-Christmas church service  Fox NewsArchbishop in Mozambique: 'Our only weapon is prayer'  Vatican News",
-      "published": "Wed, 30 Dec 2026 13:09:17 GMT",
-      "publisher": "CBS News",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Vessel ablaze after being struck off the United Arab Emirates\u2019 coast, and other Mideast news - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Vessel ablaze after being struck off the United Arab Emirates\u2019 coast, and other Mideast news  AP NewsSee more headlines & perspectives on Google News",
-      "published": "Wed, 30 Dec 2026 16:12:00 GMT",
-      "publisher": "AP News",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "Vatican confirms chow chow puppy is part of Pope Leo\u2019s household - PBS",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjBWTmZ1dDhQQkx6R1ZJdUpVNzBlOGQwVnRYXzVqRy0ydEZUU25aWk9TX3M4cmJwYURlMkg4UzNqX21zankwTE4wRWFiOHJWcVFoRmN3RENQSW5NeWNOajZVY0hJOFVUZS1qNFZlTHpxSlR0Z0VMdG9LU0tHTmJRb3ZvTm1MNWJNd0lnN3V2VmkxNmJjeUw0Ykp1ZDlybDA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Vatican confirms chow chow puppy is part of Pope Leo\u2019s household  PBSMax, a puppy welcomed into the papal household  Vatican NewsThe Pope Got a Surprise Present: A Puppy  The New York TimesMeet Max, the new Chow Chow puppy gifted to Pope Leo  CNNNeed a breviary? And be like Max  The Pillar",
-      "published": "Tue, 29 Dec 2026 16:50:18 GMT",
-      "publisher": "PBS",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "WORLD",
-      "title": "German police suspect Leverkusen explosion that killed eight was deliberate - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzE3QW1vQ2ZFYlVBVm0yQ2F5eDdYTFJqcE9FUTVOM3F6THF4QWU5MEl1VEVWbG93NjJ5T0RYejNWXzdkLW1yLVhiZXlVa3Rkc1RSOVh4RGR1SGRkZkJmaE0tMzR3WGpFZklJTEZOVUpIMjJFb25WZXNqQ3ZyUzRtb1FxZFBfMmlZWmlhMTlGQnY4bXQ0dzlpVUEyR01pQ0JDcGd5Z0hjTzJrMnpaVk1yM0hBalVyQm5F0gG-AUFVX3lxTE5jeE8tRmstSDdaU05HTzZxV3NJd0tqVnVLLVp0WFgxSHJrSXdjUG9PRmFxNUpBYlBoSktURDF4R1kxaFJBU3ZNVVc4cVllZW9mZl9DZ180RWhaNlU3QVQ1MGJXT2JlMHFHdm1iQ0hGUnRqR3o4eVdGNTRlTDBfWVp6MEpmcEY1SnVvUlJxUWhYdDFRRm1vanZ1OVE4SHpLN0dCb0o2Rm5IQldmNWVqQ2JSZ2hCSFFjaXVHbF96Wmc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "German police suspect Leverkusen explosion that killed eight was deliberate  Al JazeeraSee more headlines & perspectives on Google News",
-      "published": "Wed, 30 Dec 2026 12:54:53 GMT",
-      "publisher": "Al Jazeera",
+      "topic": "BUSINESS",
+      "title": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019 - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2FkczJFUXVSbjFSbVAtTEdzS3ExWFJZQ3pkRFdBSzBJZ0REWk1vbWNsRlRmME1yV2laVktmcEpUMlpqQjBpLVk0NzViOFBrMXgxS0FFRENxd09pOE5LRllMbTl6U2NmQVpidzBTQXJ3SlN5VVgwYUg2cmYyTkRXRldaR3AyOVVZbnpXbmdIb1ZnNGR6a1lXR3pzemh1bDFuaGRwcWZ0SzdDSFHSAbABQVVfeXFMTmtWVUpsQk9lQURFV3NyMTZCZGw0N0lXbTRJcWRnSjVlcXJxR0NCNXVWREVJdEk3d2FkM0FnalpSU2tLUjFEeHgwZlFZN2Y5N3FwYjFMLTFDb3FZSTR4R1M5RTJXLXVjeWZSb0VJaWZrcmlnbGRmbndiR1dhRUZqTWgwaTR0eFgtNjFNYm1VWlczTGRZN0ROU2ZIb1VZMGZ4eUdSMTF0SlJaRjkxQndEYUU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019  ABC News - Breaking News, Latest News and VideosGucci battles PR disaster after boss says top customers \u2018milked like cows\u2019  The GuardianLuxury C.E.O. Apologizes for Saying Clients Were Milked \u2018Like Cows\u2019  The New York TimesBoss of Gucci owner apologises after saying they 'milk' big spenders like cows  BBCGucci sparks backlash after top exec says of big spenders: \"You milk them like cows\"  CBS News",
+      "published": "Wed, 30 Dec 2026 20:01:41 GMT",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8247,30 +7833,10 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019 - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019  AP NewsGucci battles PR disaster after boss says top customers \u2018milked like cows\u2019  The GuardianKering CEO Luca de Meo Apologizes for Calling Gucci Customers \u2018Crazy People\u2019: \u2018I Went Too Far\u2019  YahooBoss of Gucci owner apologises after saying they 'milk' big spenders like cows  BBCGucci faces backlash after executives say customers were \u2018ripped off\u2019 and milked 'like cows'  ABC News - Breaking News, Latest News and Vi",
-      "published": "Wed, 30 Dec 2026 16:01:00 GMT",
-      "publisher": "AP News",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "I got AI slop for Christmas. Apparently, I'm not the only one - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnTE5YaHZXbEMyZ1U5Qkg0OWJBTGh6NGV1M1Z6Xy1ia013WkVJWmQ1WG83UVZXdnh4eEZwcFlrNzJ4d0ZXVUJVLWRwSU5UMTUzWktxNzNBSk5jdFhqbEx0YlhjMkNGTF9xR0JqY25tLUU2ZkxnZl9JcGQ1NWgtYjJ6SEIwUkxBUHpORXJ5c09UQkpVc3Y4Q3hqWTN3dW5Nd0ZuU1ZoamNvX0o5TGh1Q0Iwams1VDA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "I got AI slop for Christmas. Apparently, I'm not the only one  USA TodayChristmas Open Thread: What Is Your Family Using AI For?  404 MediaWhat the Holidays Teach Us About Being Human in the Age of AI  DCReport.orgGenerative AI arrives at Christmas and experts warn about minors data  Foro3DAre we machines or gods? Christmas has a better answer  Christian Post",
-      "published": "Wed, 30 Dec 2026 14:34:00 GMT",
+      "title": "Hyundai, Lincoln plunge in car brand rankings as Toyota misses top 10 - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzlBRVZKQ3JXanQtelJGQ0cxVzNOU1A4ODl2TzlFVW9hTVQyN20yaGF0SjJoUHJBSVNkTUc0Z1owa0d3VExHYlljTEpDZWhVb3ZRUUUxdHhhNlM2QjVMMS1EOHlIVkRtRTM3a1lOejhfcEktX2xTTnhMYk84NzN4Q2lsbzVhQUsxM2pFSDFBWjlFZnRrSE1lY1hTTktNNlZhRmJXTXdNc3BhY1NKYVVkTjhVMDZpSUJsbENWQ3ZTN1ItMk91?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Hyundai, Lincoln plunge in car brand rankings as Toyota misses top 10  USA Today",
+      "published": "Wed, 30 Dec 2026 20:53:00 GMT",
       "publisher": "USA Today",
       "tags": {
         "players": [],
@@ -8287,30 +7853,10 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "Millions of Americans to get a pay bump in days \u2014 states with minimum wage increases for 2027 - Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQlFnVXloZEVjSVNRdXlUWEVKejBsc2g3cXQxOU1yNDFQV3l4NjNsWE5wc0E2OVE0YkNVSHRjdEJNeHdFNUFuYUNucDdxdWhCQmRvay1leWpvQWJRVU5QaUw2SkxpbHlDTm1OT3pyZ1g4TVc0Q3pBNzNvUlFTZVpSRTdMZkdiNURaU3VqT0ladU83ZnBTS1IxcDVnR241TmVWM0psX1J5STd5cjTSAbABQVVfeXFMTU9feTVGNEp4ODlkbE15aG9TM0VwamFXcHR4ZTQ1U01qbnJxczhLZzB5WFhjcEhRQ3ZuZUxBT2J0X1ZXeUhaMDZwaHIyanE2R3R3V2RQMTJkR2FIZkFPYUFsNlJQREg4R08yc3hxTnVSNnVHV3VFaTJVTWRaT1hBME8tVjdZY19BRWV3NmFvYUFXNmhhZWtReFNxTlBNVWdsd3dsR1BtSlFXTWgwdUFGeVM?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Millions of Americans to get a pay bump in days \u2014 states with minimum wage increases for 2027  Fox BusinessNew Michigan minimum wage hike set for Jan. 1  WOODTV.com'We deserve it': Metro Detroit workers react to Michigan's minimum wage increase  WXYZ 7 News Detroit16 States Are Raising Their Minimum Wages For 2027  HuffPost$15 Minimum Wage, Medicare Work Requirements among new Michigan laws for 2027  ClickOnDetroit | WDIV Local 4",
-      "published": "Wed, 30 Dec 2026 17:24:00 GMT",
-      "publisher": "Fox Business",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "BUSINESS",
-      "title": "Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTEFSUEdaS1pJOVhoUWZsZTRlTVpKMkxPaHdJVGZiQTFKWjFLUXRrMGVIS3ZyY3ZHd0JaajY2dm9iWnhySkxXdWFJMmRGOUw4Z2l3aTdXYlBJQk5RaFFnOXc2WUtLNVhOWGUxN0pHMlB3WFRzUl8ySGNTQzRRMG5jZm1naDNVaDloeXVYM09HMkdCWlZkRXpvelpnR291dm43ekR0ZkoxZ1RvRmFwMms4ekNaUzlzaFF0bVhYVXFzZERNZHNnQS1WLUdhRExYbUptZ1Vud1hORQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning  Yahoo FinanceFour predictions for cybersecurity in 2027  MIT Technology ReviewAI super-hackers will make masses of small attacks possible in 2027  New ScientistAI\u2019s gift to workers in 2027 could be more security holes to patch  TechCrunchCybersecurity\u2019s New Job in 2027 Is Protecting Revenue  PYMNTS.com",
-      "published": "Wed, 30 Dec 2026 16:03:26 GMT",
+      "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTVVod1pCWnVxekZoektQdVFwZDdKU00yWVBFRFN6YnhlN2huNy1ldUhHeXVtMGltcm9lTHBpSlJuZkRPb1RpTDgwc01oU3FZdV9JQlRkY3NYWG5hYV9oYTJSaC13SUNWSnhXUk5rdkJHbVY1aVJMdjBKSFhLWHB2Qk9pVFpmUXV5dHdNc2lTczllVjhHM1NzOFc2c2xiZU5WYzNXcjlWcFI1X2NrSzdGYWU1dTB2WTBRcTY4TkFmbWRsa0RDbFhOZlNSSV9MZTJRcXRv?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns  Yahoo FinanceWill the stock market crash at last in 2027?  The EconomistRally or Roller Coaster? What Could Make or Break Markets in 2027.  The New York TimesThe Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History.  The Motley FoolFive key questions the market faces in 2027  Axios",
+      "published": "Wed, 30 Dec 2026 18:11:53 GMT",
       "publisher": "Yahoo Finance",
       "tags": {
         "players": [],
@@ -8327,11 +7873,51 @@
     {
       "source": "gnews",
       "topic": "BUSINESS",
-      "title": "12 Predictions for Life in 2027 - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFc4eGxLSlN0S3JaMjdHaTBJZVdJUXhoNnROUXRwS3ozcTQ5SF9jU00zbWZ1aWg0dW9JaFRmczczV2xxS2l5V1paZ1JPYXlnSF81UU1QSkV2TzZvWng4WG9qT2EtYnlRWmpmaXZjZ0t2X2FsbjMw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "12 Predictions for Life in 2027  The New York TimesFrom atrophied legs to flabbiness, 100-year-old predictions about 2027  Akron Beacon JournalOpinion | What Will 2027 Bring? Students Make Their Predictions  WSJBig tech backlash, and even more datacenters: predictions for 2027  The GuardianLongtime fund manager offers blunt market opinion for 2027  TheStreet",
-      "published": "Wed, 30 Dec 2026 10:00:38 GMT",
-      "publisher": "The New York Times",
+      "title": "Thrown Out With The Sector: 3 Quant Strong Buy Stocks - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdE1WYllpcHc2QkxhMEZPdUltMkJjVzh4MzMtWndQSHF3cmhaUFc2LVdPa1ZWTGJITm9hcVF4c0g3M3o2YVBPZ1ljUGN0dEFFQWFNMm9wdllWYlNhWlhTN1VxS3J2N3FkVmhvNUVNQ05JTjJXUjhJbW9ua1JBY19XdF81dTg3aXdQenR3WTBlUVVwdjdqUE5RWg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Thrown Out With The Sector: 3 Quant Strong Buy Stocks  Seeking Alpha",
+      "published": "Wed, 30 Dec 2026 19:22:20 GMT",
+      "publisher": "Seeking Alpha",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap  Bloomberg.comSee more headlines & perspectives on Google News",
+      "published": "Wed, 30 Dec 2026 22:53:03 GMT",
+      "publisher": "Bloomberg.com",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "BUSINESS",
+      "title": "Employers are subverting traditional health insurance. A new law could accelerate the trend. - Politico",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTMtSE1EdEhSSno4YTFaa0JYcWd0a0hwNjRIbk1QXzM3dGZ6bE5ycGRYTV80cjE5VVFXaVlYMlRzQTE4azRJZmU3a216NnJSYzZDdzNpZlFvVklDajJ5RGxXTGtxd1RTa2YxZ3VjRlZncjZDT3ppc3QxTEJiTjJPaWpUM2R6TS16cmtleGtHVkQ4OFhxWEhienJOLWhIemU5?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Employers are subverting traditional health insurance. A new law could accelerate the trend.  PoliticoHealth Costs Are Skyrocketing\u2014and Companies Are Facing Brutal Choices  WSJEmployers laying off workers to cope with steep health insurance hikes  The Independent8 charts that show just how broken the U.S. health insurance system really is  STATVoices of Small Business: Ohio Small Business Owner Talks About Employee Health Benefit Costs  NFIB",
+      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
+      "publisher": "Politico",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8347,11 +7933,11 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "Customers paid the price for smart gadget companies\u2019 growing pains in 2026 - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZDhyVUIxOUYzXzF0S0M5ZHhjazgtUVdrQThWRXBCaFFEZ212M3ROMXlvSDBYT3o4RnE2VUtjbzRvX3lRZDl6VkJzandpc19KN1J3M2g1eGpDMjBsdkQ3MkZnSmNUOFY1UTVqNW5JOGE2V1dlVXp4VGtWaV84LWV2MUVEbXpGckt2Y0RWUlM5ZUlHazZMZEVBaEsyWVRVZzA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Customers paid the price for smart gadget companies\u2019 growing pains in 2026  Ars TechnicaTech's Biggest Losers Of 2026  EngadgetConnection Lost: The Tech That Died in 2026  PCMagThe tech that deserves coal for Christmas in 2026  Yahoo Tech\u2018Nobody asked for this\u2019: The 12 worst tech \u2018innovations\u2019 that were thrust upon us in 2026, from pervert glasses to AI toys and TVs that spy on us  TechRadar",
-      "published": "Wed, 30 Dec 2026 13:00:27 GMT",
-      "publisher": "Ars Technica",
+      "title": "New iPhone 20 Pro leak signals an unexpected size change - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFduaktjcDh3b1l1WUQxQko4Z0NTQk53X3ZsT2Vkck81d21WNlVHV0F1UEJoN3h1Zng2cjVYU3ZOV2NJSmRxWDEybndiTWxNNFdNWTlWWnJtbFNyQXVnX2tubmF6bVh2Z2NURnFicUlmT0FyYmJYN0hOWjEyNm04NkFUaVdsTXZpMzd5UWZhVHpyQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "New iPhone 20 Pro leak signals an unexpected size change  9to5MacEverything rumored about the 20th anniversary iPhone 20  AppleInsiderTitanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro  MacRumorsFreshly leaked iPhone 20 Pro trait might win over an underserved demographic  PhoneArenaFour iPhone Pro models in 2027?Apple wants you to pick your curve  Gadget Flow",
+      "published": "Wed, 30 Dec 2026 14:58:00 GMT",
+      "publisher": "9to5Mac",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8367,31 +7953,11 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "Grado GW200 Review: Open-Back Sound That Sizzles, With The Usual Caveats - Engadget",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QX3ZwRjEyUXdEWGc1MnkzZ0h0NEhwcjlJdUoyb2k5bkU2UTFFUDVRVmhGTFVlNHE0TXp5WVcxdjNBQTRDcXdvUWY5VU5PMzRDSERTWmMydDRxc1pOYTBYLU9R?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Grado GW200 Review: Open-Back Sound That Sizzles, With The Usual Caveats  Engadget",
-      "published": "Wed, 30 Dec 2026 13:00:00 GMT",
-      "publisher": "Engadget",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMllTOVUwaW1MMXlQZlU3UWh4bEhZandmMEtVcVFsV0IxQTJZSWdWQ25XX1lyQ3hUakJHRm94Qkp1ZlBhX0pJalFtcXRqcnpidDVjZlFvakpKZVFlSlBBeG5taHY1eWtnTlJDOExFR191YlU3NWZsZWlfeEphR2laTkJjU2JCamZFdUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Google pulls yet another Pixel AI feature that it hyped at launch  The VergeGoogle removing \u2018Camera Coach\u2019 from the Pixel 10 and 11 Camera  9to5GoogleGoogle Kills AI Camera Coach Pixel Feature  GizmodoGoogle admits defeat and kills off a major Pixel 10 and Pixel 11 feature  PhoneArenaGoogle Is Removing the \u2018Legitimately Helpful\u2019 Camera Coach From Pixel Phones  PetaPixel",
-      "published": "Wed, 30 Dec 2026 11:00:48 GMT",
-      "publisher": "The Verge",
+      "title": "iPhone attack code found on 2,000 websites, from banks to schools - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOXREZEJNZ2pabzlQd21xVlptcjJyN0c0UEpDVlcxSktuYnM4MkZjSjRRYTkzLWlsd3gzZHYzay1sT0tfUnRSVFhKWE4wb0dxYU5LVE1GMlp3RVdENjQyV3VGM3p0MFlhZ0VqWEgyNXJZdjBnR3A1ZFVwWDJ4eE9Lb1RvelV3RTA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "iPhone attack code found on 2,000 websites, from banks to schools  The Next WebMeta urges iPhone owners to update over dangerous malware  Fox NewsiPhone Stealer Hides Its Server List in Nike and Facebook Logos  iVerifyThousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos  The Hacker NewsiPhone malware hides data in big company logos  AppleInsider",
+      "published": "Wed, 30 Dec 2026 17:11:46 GMT",
+      "publisher": "The Next Web",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8409,7 +7975,7 @@
       "topic": "TECHNOLOGY",
       "title": "2026 In Miniatures - Warhammer Community",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZDJqWVZWSWpjMEJQUXl3Wjg3d0lVQWdkd3NjSFNhTUZOSDBnZWwxOGtxQWx1VXhXWkx0WHF6U1Jkc1F6a29mOHM3SkJpWlpSOU1LdUNkQUVMOHA3QWRTTDBQbnJmd01vTG9kWnd1NmRta2hUZl84bWljaDcxd0tpUFg3SDRPUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "2026 In Miniatures  Warhammer Community2026 Warhammer Year In Review  Bell of Lost Souls2026 Was A Golden Year For Warhammer 40K Games  GameSpotBrainboyz try to remember what happened in 2026 on Warhammer TV  Warhammer Community2026 In Miniatures | Warhammer+  Warhammer Community",
+      "content": "2026 In Miniatures  Warhammer Community2026 Warhammer Year In Review  Bell of Lost SoulsBrainboyz try to remember what happened in 2026 on Warhammer TV  Warhammer Community2026 In Miniatures | Warhammer+  Warhammer Community",
       "published": "Wed, 30 Dec 2026 14:22:09 GMT",
       "publisher": "Warhammer Community",
       "tags": {
@@ -8427,11 +7993,11 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "I\u2019m a tech editor \u2013 these are the 10 gadgets I can\u2019t wait to get my hands on in 2027 - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUhpMGYyMEFNaFRvRUp2bURHS196dlZ5cXRJOUFBVU5VM2R0WmlGOGFkTnVQTUlidVNsLXJTcjNhaVQzOFpTZThScENHSHVBU3F1UjRzRWpfWXlLOUZEV2dYMHctdUVpcVFrSGVPeUlCaE4xQ052Nk1icFAyYWtpNFI2ZUU2NTIxR3pvSTkwMkFDdkpsX3RhSDRyMXI?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "I\u2019m a tech editor \u2013 these are the 10 gadgets I can\u2019t wait to get my hands on in 2027  The IndependentVR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027  BBCWhat will happen in 2027?  Yahoo16 tech trends to watch in 2027, according to VCs  Business InsiderTop Tech 2027  IEEE Spectrum",
-      "published": "Wed, 30 Dec 2026 06:00:00 GMT",
-      "publisher": "The Independent",
+      "title": "NASA and Rocket Lab remain silent about GAO protest denial - SpaceNews",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX1FwMGJkQ1NEaEpnTXVmNVA4Z241SUxWdGhLcWRJNzNINFRfMnFINEdWQkZ1X1RBOGUxOHVOVzRFOVEyR0Q4bVB5M1RYUEQxTlVRM0hZUFREMDZWdGI1NjV6eHd1S3UwSnF4dllNSGdGM1FJWlNZcHZnU0tWdmF0eGk4VzF0b0NX?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "NASA and Rocket Lab remain silent about GAO protest denial  SpaceNews",
+      "published": "Tue, 29 Dec 2026 23:36:59 GMT",
+      "publisher": "SpaceNews",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8447,11 +8013,31 @@
     {
       "source": "gnews",
       "topic": "TECHNOLOGY",
-      "title": "AI money, old-school luxury watches - Axios",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRmpUaS1WYVhpXzdWSlVaUjFXc25FM08tT2tUdHI1eW1PU0o3R0ZsUDFSSHNCVTJJeXJtS3lRSkQyQW14ajAtNW9yazJqT2w1alpCQ2RzTVBmZ1dWRlhTMXQyZVEwUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "AI money, old-school luxury watches  Axios",
-      "published": "Wed, 30 Dec 2026 10:44:26 GMT",
-      "publisher": "Axios",
+      "title": "Big tech co-founder who is \u2018treated like a messiah\u2019 poised to be hit with lurid sex allegations - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTHdLQ3dKbmp5SkdxZ0RXQXl5YjVEazBWYWtHSzZtRzJfQXQtVVp0NGJJa01ySk5URzRBaUw2emdzc0swREpkd0lsSFYyWm54Um5rNnBPMVkyZU8wakp5VVpDU29HcUlHUm1kLTJPRWo0N2dxaDhnWUM4bDB6YUxma0lJTV8tTlhhb0Z5UWstSFhOR2JnbDRudEtlblZIUG1IemJtTi1OSkFCbFROeWlMTER6T0NqY3lTNkdYYjlrUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Big tech co-founder who is \u2018treated like a messiah\u2019 poised to be hit with lurid sex allegations  New York Post",
+      "published": "Wed, 30 Dec 2026 22:22:00 GMT",
+      "publisher": "New York Post",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "TECHNOLOGY",
+      "title": "Galaxy S27 Ultra called \"prehistoric\" in comparison shot against the iPhone 20 Pro - PhoneArena",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcXk5blRpNkdkNURKeHJNZEVHM2ZsSC00MXNnOHF4ekZPNGoxVzMtalRhV1JTZ1VEaFhGb3hHa1ZqRGtURmNyV3J6QTdiTUhTRWZQUFZIUFROR2FOUlRtaTIzdmVEcEVPT3pFSVZnandHZWxJWVhhU0VaNXc2S1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Galaxy S27 Ultra called \"prehistoric\" in comparison shot against the iPhone 20 Pro  PhoneArenaLatest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes  MashableNew leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs - GSMArena.com news  GSMArena.comThe Galaxy S27 Ultra's camera samples sound downright depressing  PhoneArenaGalaxy S27 Ultra Colors and Launch Date  Droid Life",
+      "published": "Tue, 29 Dec 2026 23:28:34 GMT",
+      "publisher": "PhoneArena",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8486,90 +8072,10 @@
     },
     {
       "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Man Spots Something Caught In Woodland Fence Before Discovering A Struggling Young Deer - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWtuWWlDTExfQW0wamlVUzkycU43Z0F3RzlhQmpONHBVTC0tTmxoR1hGdl9lRlFlT1RsUzVoZldJeUt3RHA3T2lKNWJlcEhEb0hNTF9qTnA3aGVrbTZMUHpleE1SaEtQdXJXSHRicXdjRkRzMmRIaWtHenpNRzNTZVVlWUQwYVgyVDlCLTdmQ01rdFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Man Spots Something Caught In Woodland Fence Before Discovering A Struggling Young Deer  Yahoo",
-      "published": "Wed, 30 Dec 2026 14:00:39 GMT",
-      "publisher": "Yahoo",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "The Latest Luxury Apartment Perk? A Celebrity Connection. - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVRXYVhqMV8xcVppR0xCXzVQa25lNTdCRXRUaFJnQzY2QkE4TWoyaHJaOWFDeEFfbXZkNThTeEhELVFoTWdCWEdaMzYydXNfd21MZFBvMGlaRDlUWEF0Wk9kS2REWEc3Wm1oNU80VHhpUkxLdUtnTkpOLU9QSjJIY0lqdG1iS3huN1hkbS15M3dpZ0NCbkkxbXNsVlllZUt1VF9UaTBn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The Latest Luxury Apartment Perk? A Celebrity Connection.  The New York Times",
-      "published": "Wed, 30 Dec 2026 10:01:59 GMT",
-      "publisher": "The New York Times",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "TECHNOLOGY",
-      "title": "Today\u2019s Top Deals: Apple Watch Series 12, Thrustmaster T248 X Racing Wheel, and MTG x Marvel Collector\u2019s Commander Decks - IGN",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIT2ktUWswb0dTVW1yV1FDUlpvdWN0NUtRcHp0dk1jZ0xuR2FLZWpEN3U5TkQ0VF9EbmRVT2VMT2ttSE9mdW5UTjdOeVhuRldDYTR6WW1GNlJpaGNFWEpkQ01iXzdiWk1Jd2tZRA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Today\u2019s Top Deals: Apple Watch Series 12, Thrustmaster T248 X Racing Wheel, and MTG x Marvel Collector\u2019s Commander Decks  IGNThe Apple Watch Series 12 is $100 Off Right Now  LifehackerApple Watch Series 12 Without the Apple Store Price Tag, Here\u2019s How to Save $100  GizmodoApple Watch year-end deals start at $199 with savings of up to $100  AppleInsiderApple Watch Series 12 deal: Save 18% on the 46mm model  Mashable",
-      "published": "Tue, 29 Dec 2026 16:25:00 GMT",
-      "publisher": "IGN",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUswUnhEZVZpMjE1VmEwRzdKajJlQXdZdE5XQWlNdW0tNzFNQVA5bU5iSTJ0VHg2YWNHVEMxRVQ3NGZjNjNzRmJDc1hwWmJyMEdjTUdhNTZCNkhjSk9sdm1xMm9hb2VhTGhEQ2dGZHJnaVlrWmdqZDBheTBlQVFEaUlCSGptbXNVWkw1NjZSeE1qZTdiTnRaeW5vbnV5STdnbHBYcUZiaVlCM3cyUG90N2RGYU5XcTR3djk0a1h2TWg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes  PBSVideo Study documents all the bugs living in our homes  ABC News - Breaking News, Latest News and VideosEnvironment Indoor Critters  The Bakersfield CalifornianFrom insects to rodents, we share our home with HOW MANY species?  KIRO 7 News SeattleStudy documents all the bugs living in our homes  Yahoo",
-      "published": "Tue, 29 Dec 2026 21:48:13 GMT",
-      "publisher": "PBS",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "gnews",
       "topic": "SCIENCE",
       "title": "Birds of a different feather photo of the day for Dec. 29, 2026 - Space",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlgyY3ZSX0pLclIzaFhpcmp2STc1Z1NQZ2M5c1J0V0p4Sy1QazFrVzhkdzRsQlFzcUhrYnVJejRHM3hoQWx1Snl1dmJraS1nTGtvQ05jRkJZS25saHNIaWdwcUFBc2MtOGFxV3FSODhsVGhSc01ieHZVclZ5RV9ncGVzSWJvVG5CSjNQTGZZd1FONlN3VE50aFo0TjFOUElvaDhpMWlfeDNzREQtUUxQVUVvTGRvZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Birds of a different feather photo of the day for Dec. 29, 2026  SpaceArtemis III SLS Short Stack Rolls to Pad for Tanking Test  NASA (.gov)Luca Parmitano says Artemis III mission next step in moon landing  BBCNASA moon rocket rolled out for launch pad fueling test  CBS NewsNASA photographer spots osprey near launch pad in Florida  Popular Science",
+      "content": "Birds of a different feather photo of the day for Dec. 29, 2026  SpaceLuca Parmitano says Artemis III mission next step in moon landing  BBCArtemis III SLS Short Stack Rolls to Pad for Tanking Test  NASA (.gov)NASA\u2019s moon rocket gets a dress rehearsal \u2014 without leaving the ground  WESHNASA rolls out Artemis 3 SLS for fueling tests as schedule pressures grow  SpaceNews",
       "published": "Tue, 29 Dec 2026 14:47:07 GMT",
       "publisher": "Space",
       "tags": {
@@ -8587,11 +8093,11 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "The moon and sun team up for another banner year of space spectaculars in 2027 - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa3NMS1ZzelJSMDBwLS1jaUpwdzV4ZGp4TlZpNldIeXNYeXo5aDNjakhZUThzRHo5VVNSeXVrTGF0c1puUm9OV0VoTmo0Uk5RZnRNSmtTeHd2Z3FkYWp1VFZNRWxHTTRRSnUxMQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The moon and sun team up for another banner year of space spectaculars in 2027  Phys.orgTop Spaceflight Missions to Watch in 2027  Sky & TelescopeMarvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial Events in 2027  Smithsonian MagazineWhat\u2019s next in space for 2027  MIT Technology ReviewDownload your free guide to the night sky in 2027  Astronomy Magazine",
-      "published": "Mon, 28 Dec 2026 20:40:01 GMT",
-      "publisher": "Phys.org",
+      "title": "The year... in space: The best space stories of 2026 - WLWT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGxOT0h4VjYxdGgtcmRRMU81QXlKRy1lTHZXVF9RQlJVWWR1bUpIY0NSSUdVemQ3dVhWLVdWZTN0NlVxT29UcWttSEpqSWFDc1RNX3U4dGYyQzNwaHpPWkI1cDlzbUJNRlRqRjV6eUIyd0pBalBqRUoyZlpWVVp1REp1cDAyMTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "The year... in space: The best space stories of 2026  WLWTThese 2026 findings are preliminary, but could have huge impacts  Science NewsSix Scientific Discoveries From 2026 That Could Lead to New Inventions  Smithsonian MagazineFrom Hubble to Roman to Webb, 2026 was the year of the space telescope  Space2026 was a wild year for science. Are you ready for 2027?  Scientific American",
+      "published": "Tue, 29 Dec 2026 18:23:00 GMT",
+      "publisher": "WLWT",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8607,11 +8113,11 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "The year... in space: The best space stories of 2026 - WISN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0MxUTFFTWFVQno2dTJlbkVtbmN4WkFtSUxRZWtvTjlERmtTNVFkZFh3S2pZemdPVlRpOGZNYnlLQ3UxWExjbTcwYWN1ajNKNE82S19NUHJydHRsOVB3dThUY1BTYk8tSm9pUzN2dHdWb19iTE9QakxwT2VNTWY3VERzcTZpM1U?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "The year... in space: The best space stories of 2026  WISNBest spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond  SpaceThese 2026 findings are preliminary, but could have huge impacts  Science NewsSix Scientific Discoveries From 2026 That Could Lead to New Inventions  Smithsonian Magazine2026 was a wild year for science. Are you ready for 2027?  Scientific American",
-      "published": "Tue, 29 Dec 2026 18:28:26 GMT",
-      "publisher": "WISN",
+      "title": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUswUnhEZVZpMjE1VmEwRzdKajJlQXdZdE5XQWlNdW0tNzFNQVA5bU5iSTJ0VHg2YWNHVEMxRVQ3NGZjNjNzRmJDc1hwWmJyMEdjTUdhNTZCNkhjSk9sdm1xMm9hb2VhTGhEQ2dGZHJnaVlrWmdqZDBheTBlQVFEaUlCSGptbXNVWkw1NjZSeE1qZTdiTnRaeW5vbnV5STdnbHBYcUZiaVlCM3cyUG90N2RGYU5XcTR3djk0a1h2TWg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes  PBSVideo Study documents all the bugs living in our homes  ABC News - Breaking News, Latest News and VideosEnvironment Indoor Critters  The Bakersfield CalifornianThousands of unique species live with us in our homes  Boing BoingStudy documents all the bugs living in our homes  Yahoo",
+      "published": "Tue, 29 Dec 2026 21:48:13 GMT",
+      "publisher": "PBS",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8627,11 +8133,11 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZdTRyQ1dfa2JuVDJfVmlhTW1WdGtHNjFrV2szb3VrcDM3djliamROdWU0QWo3M09qakJQajBBOXU1Qm8tYW9jQkJIdmdUQTBzYy1CclJpQUtNWWdyektUYUtZV2FPWVo1bEJCSEJTalA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy  Phys.orgJWST Finds Two Of The Mysterious \"Little Red Dots\" Close Together In A Single Distant Galaxy  IFLScience\u2018Little red dot\u2019 from universe\u2019s infancy could solve cosmic mystery  The Times2026: The year of the James Webb Space Telescope's Little Red Dots  SpaceJWST's Mysterious Little Red Dots May Be Young Versions of Ancient Star Clusters  Discover Magazine",
-      "published": "Mon, 28 Dec 2026 14:32:59 GMT",
-      "publisher": "Phys.org",
+      "title": "Mahi-mahi had not crossed one invisible 23-degree line in the Pacific for generations. Then the line itself began drifting north - A-Z Animals",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPR0YtczBIc2Z0SHlCZ3lSb3AyTE5nY2xBYzkyQWVoQWFXcVo5Nm5UOWNNbXoyRktQNHVJZkszSmJONmFEZ3AxLXBVdG1INlg2WktHNTg2TU96Vm9VRVhnejN0a3J3b0NqdmhhdFVKMlZ3ZGZQYV9qQ202b05ocmd6UjFNREtOUjRUNnp5a2lTQnl5OXI5Q0dteFFEMXFoSF9YV0N4NEIydFRxc0lGQlRXZ3BQR3hhZnFISjQzMmZHWTNDMGFVUEs0Z0RFenViT2VNZlFObUVURmplNFFvc28xVlRXdHp1dHh5bDVIRjJaeVBRQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Mahi-mahi had not crossed one invisible 23-degree line in the Pacific for generations. Then the line itself began drifting north  A-Z Animals",
+      "published": "Wed, 30 Dec 2026 14:51:00 GMT",
+      "publisher": "A-Z Animals",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8647,11 +8153,11 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "Scientists restored activity in dead human brains. Now they're using them to test Alzheimer's drugs - BBC Science Focus Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZoQUlBSWVqREllUC16ckpQSFFhcVRPbFk3WlVwYXlMcUtMTm96WVh0ZUF1VWNMdG9VaDlsb3JCNF9lZjJ6V2dINEVNb3dyWlNqVEdCNXNYUVhqZnZCQ3IyLTFKM1hJLXUtMm5pbHMwSFhFVGlKM3VJb212Qjd3cmxDMHJIbFZNSldjVGw2Um01Q1gyY2JoYzVGM0t6anozTGc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Scientists restored activity in dead human brains. Now they're using them to test Alzheimer's drugs  BBC Science Focus Magazine",
-      "published": "Tue, 29 Dec 2026 14:00:00 GMT",
-      "publisher": "BBC Science Focus Magazine",
+      "title": "Scientists Bring Dead Human Brain Tissue Back to Life to Test New Alzheimer\u2019s Treatments - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlFrcVM3QU5teE9vR2xheXNTSFYxOVYyVGxObnU3OWN6TXgxdUVOSUlHSWN4Wk9FYWRJcHR3ZEFWVUNXbWdjajNjaTlxTWh0RVZ6RmxrMHNEaVBMMTVhNXNjMXVCQmVlODFseFVtaVl4N01NRFVXS1FrSXdCd01rYlgwRDJwa0p5a0FfWFQ4VGllTjRqY3Nr?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Scientists Bring Dead Human Brain Tissue Back to Life to Test New Alzheimer\u2019s Treatments  Yahoo",
+      "published": "Wed, 30 Dec 2026 18:32:55 GMT",
+      "publisher": "Yahoo",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8667,11 +8173,31 @@
     {
       "source": "gnews",
       "topic": "SCIENCE",
-      "title": "6 skywatching highlights that made 2026 unforgettable - Space",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVkyV2VpNHI3UktCN24yVmZnV281TGFhVlh1V01xU080U24weXdHazgyTVIyWEpwQ2FvUmNrSFJIN2dlRWlfNnFMQ3Vya0xMTHdsWnNwVzZZQ1pwYVJoSHJ6cENDdkxvLUNXUVlfTl9IMXJrWTVtMHRzNDRtYkhUaV96SnJoZnFocU50dXU0Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "6 skywatching highlights that made 2026 unforgettable  SpaceNOAA\u2019s Most Stunning Images from 2026  National Environmental Satellite, Data, and Information Service (.gov)16 genuinely astonishing photos from 2026 everyone needs to see  BBC Science Focus MagazineTop 10 favorite EarthSky videos from 2026: Watch them here!  EarthSkyYear Ender 2026: Blood Moon, Solar Eclipse And Other Stunning Sky Events We Witnessed This Year  Times Now",
-      "published": "Thu, 24 Dec 2026 13:00:00 GMT",
-      "publisher": "Space",
+      "title": "Three Years Of Looking Up, Visualized - Hackaday",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpRHN2b3daYmEwanFoNm5JekZzeUE1cTlMNVhBWVFZNmJMbDNMM0pEU055WmllaThXSEdfUC1ESFhpV3dzNWwyUk1YcTRncmU3S0dQX2VhSl9DeThncFVFWEtnR24xTVV1bVhsN2ZWYlZUcFkzQVlLcQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "Three Years Of Looking Up, Visualized  Hackaday",
+      "published": "Wed, 30 Dec 2026 16:30:00 GMT",
+      "publisher": "Hackaday",
+      "tags": {
+        "players": [],
+        "theaters": [],
+        "incentives": [],
+        "relevance": 0,
+        "source_owner": "gnews",
+        "owner_note": "Google News \u2014 Google controls ranking and visibility"
+      },
+      "windows": [
+        "W3"
+      ]
+    },
+    {
+      "source": "gnews",
+      "topic": "SCIENCE",
+      "title": "A funnel-web spider found only around Newcastle, Australia, grows up to 3.5 inches, more than twice the Sydney funnel-web. In January 2025, scientists named it a separate species, nicknamed the 'big boy' - Futura, le m\u00e9dia qui explore le monde",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNTVBZWTVJM2RyU2lQMUVZWDJpUXFtWG15b2NmQUljN3Jxd1JseTBzd2pjR2I4TmU4cUU2WWhVYXNtdnVCTGdBcEFVME9yMnJBQTlhN28xYUMzNXhQREprZ2FYTW1yRnlRQ1YwcXh2TW5zOXVLLWxHNDRPc05vX1JISEJXeEtOLU5kb3JHMzVRckpRYnRiMTh4My1wR0VOWUZUc09yMTQwWjNyd3kwMDdHMUtnbWZ5S2JTcWNlYTNhMzdSX2FiVGNJUExOT3QycnRCSDJuSy1HVkhSYmVXMDhxQ204WC1VZTkyQ2lvaG9JWkRCWjVwOWhVS0tfVUZOQ2ljdVdnNVg1YnFxMl80bVVxOVZuVC1Gem8tM3JCakdIeTVKTThybFJFRmtKSVpvWU1ZZ1lpSWZxcktwQ1BUdVVGMDF1amJ4dThBLW40R3lIbmZvVUwy?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "content": "A funnel-web spider found only around Newcastle, Australia, grows up to 3.5 inches, more than twice the Sydney funnel-web. In January 2025, scientists named it a separate species, nicknamed the 'big boy'  Futura, le m\u00e9dia qui explore le monde",
+      "published": "Wed, 30 Dec 2026 12:40:58 GMT",
+      "publisher": "Futura, le m\u00e9dia qui explore le monde",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8705,32 +8231,12 @@
       ]
     },
     {
-      "source": "gnews",
-      "topic": "SCIENCE",
-      "title": "Geologists have finished mapping Zealandia, a continent of nearly 2 million square miles. About 95% of it lies under the Pacific Ocean - Futura, le m\u00e9dia qui explore le monde",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObXNkTWdWLXFMeHFOU1BfYzY2bW9Fd01wMThwcUhWVkpJRDhqbFo3dHdvVHlHdkZJdmJBLXdrQnotaXZhWWdWX0wyOGllNzE5Sm1hcnFNcDNRYkt5a0t1OVl4SEU2RkJkb0dYNjc4cE0yX0syVWxvZFh0QXVtQUk0TFNtWDltSWROamJaaU5hM3NqQkRSQml3YVowUFpacC1IaEd5OTZKbWtXb1dEN1BjM2FlX3FvbUtqamdSZDhpSldBU1VkbWJoelJxUjdia3NDendnMmZHc3JfYWFaalA2N2FaLXlGcWZNbnFrUHV2eXAtT2JLc3VqcERXRXhtRTFnZFRjdQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "content": "Geologists have finished mapping Zealandia, a continent of nearly 2 million square miles. About 95% of it lies under the Pacific Ocean  Futura, le m\u00e9dia qui explore le monde",
-      "published": "Mon, 28 Dec 2026 14:06:36 GMT",
-      "publisher": "Futura, le m\u00e9dia qui explore le monde",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "gnews",
-        "owner_note": "Google News \u2014 Google controls ranking and visibility"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Spain\u2019s king nominates right-wing leader to face parliamentary PM vote",
-      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-      "content": "The leader of the far-right Vox party has pledged its full support for the right-wing People\u2019s Party&#039;s candidate.",
-      "published": "Wed, 30 Dec 2026 17:42:11 +0000",
+      "title": "Why does Gadarif matter in Sudan\u2019s war?",
+      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "content": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "published": "Thu, 31 Dec 2026 00:06:23 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8746,10 +8252,10 @@
     {
       "source": "rss",
       "feed": "Al Jazeera",
-      "title": "Aston Villa vs Liverpool LIVE: Premier League",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-      "content": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
-      "published": "Wed, 30 Dec 2026 17:15:00 +0000",
+      "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "content": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#039;s dismissal late in the first half.",
+      "published": "Wed, 30 Dec 2026 22:46:57 +0000",
       "tags": {
         "players": [],
         "theaters": [],
@@ -8764,37 +8270,18 @@
     },
     {
       "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Record crises, eroding rules: Is the world becoming more unstable?",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-      "content": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-      "published": "Wed, 30 Dec 2026 17:00:00 +0000",
+      "feed": "Ars Technica",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "content": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "published": "Wed, 30 Dec 2026 21:07:58 +0000",
       "tags": {
         "players": [],
         "theaters": [],
         "incentives": [],
         "relevance": 0,
         "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Al Jazeera",
-      "title": "Tourist bypasses security and parachutes from Tower of Pisa",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
-      "content": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
-      "published": "Wed, 30 Dec 2026 14:05:55 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "rss",
-        "owner_note": "RSS (Al Jazeera) \u2014 editorial selection bias"
+        "owner_note": "RSS (Ars Technica) \u2014 editorial selection bias"
       },
       "windows": [
         "W3"
@@ -8978,44 +8465,6 @@
       "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
       "content": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
       "published": "Mon, 28 Dec 2026 12:00:05 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "rss",
-        "owner_note": "RSS (Ars Technica) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Ars Technica",
-      "title": "My smoke alarm expired like a carton of milk\u2014your holiday gadgets don\u2019t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "content": "This holiday season, give the gift of repairability.",
-      "published": "Fri, 25 Dec 2026 11:00:28 +0000",
-      "tags": {
-        "players": [],
-        "theaters": [],
-        "incentives": [],
-        "relevance": 0,
-        "source_owner": "rss",
-        "owner_note": "RSS (Ars Technica) \u2014 editorial selection bias"
-      },
-      "windows": [
-        "W3"
-      ]
-    },
-    {
-      "source": "rss",
-      "feed": "Ars Technica",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "content": "Ryan Reynolds narrates hilarious new docuseries for NatGeo\u2014a sequel of sorts to last year's <em>Underdogs</em>",
-      "published": "Thu, 24 Dec 2026 18:44:38 +0000",
       "tags": {
         "players": [],
         "theaters": [],
